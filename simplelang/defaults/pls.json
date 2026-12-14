@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "No Spuiare kunnen Schprooch uswielen.",
   "simplelang.auto.ok": "De Schprooch foljt do de Spiel-Einstellunga ({0}).",
   "simplelang.reload.ok": "{0} Schproochdateie sin widda gelaad.",
-  "simplelang.reload.denied": "Du hosch no keni Vollmacht, Schprooch widda z laad."
+  "simplelang.reload.denied": "Du hosch no keni Vollmacht, Schprooch widda z laad.",
+  "simplelang.ph.denied": "Du brauchsch die simplelang:admin-Berechtischung, um Platzhalder zu verwalde.",
+  "simplelang.ph.bad_tag": "Ungüldisches Tag: {0}.",
+  "simplelang.ph.unknown_lang": "Unbekann Schprooch „{0}\". Guck mol bei /lang list.",
+  "simplelang.ph.text_empty": "De Text is leer.",
+  "simplelang.ph.text_long": "Der Text is länger als {0} Zeiche.",
+  "simplelang.ph.added": "{0} fer {1} dazugefüchd: {2}",
+  "simplelang.ph.updated": "{0} fer {1} aktualisierd: {2}",
+  "simplelang.ph.no_text": "{0} hot kee Text fer {1}.",
+  "simplelang.ph.no_tag": "Es gebt kee Platzhalder {0}.",
+  "simplelang.ph.removed_lang": "De {0}-Text vun {1} is entfernt worre.",
+  "simplelang.ph.removed_tag": "{0} is in jeder Schprooch gelöschd worre.",
+  "simplelang.ph.list_empty": "Noch kee Platzhalder. Füch ääner dezu mit /lang placeholder add <Tag> <Schprooch> <Text>.",
+  "simplelang.ph.list_head": "Platzhalder (nimm /lang placeholder list <Tag> fer die Texte):"
 }

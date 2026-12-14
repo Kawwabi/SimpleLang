@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Kalbą gali pasirinkti tik žaidėjai.",
   "simplelang.auto.ok": "Jūsų kalba dabar seka žaidimo nustatymus ({0}).",
   "simplelang.reload.ok": "Įkelta {0} kalbos failas(-ai).",
-  "simplelang.reload.denied": "Neturite leidimo iš naujo įkelti kalbų."
+  "simplelang.reload.denied": "Neturite leidimo iš naujo įkelti kalbų.",
+  "simplelang.ph.denied": "Placeholders valdymui jums reikia simplelang:admin leidimo.",
+  "simplelang.ph.bad_tag": "Neteisinga žymė: {0}.",
+  "simplelang.ph.unknown_lang": "Nežinoma kalba „{0}\". Žr. /lang list.",
+  "simplelang.ph.text_empty": "Tekstas yra tuščias.",
+  "simplelang.ph.text_long": "Šis tekstas yra ilgesnis nei {0} simbolių.",
+  "simplelang.ph.added": "{0} pridėta kalbai {1}: {2}",
+  "simplelang.ph.updated": "{0} atnaujinta kalbai {1}: {2}",
+  "simplelang.ph.no_text": "{0} neturi teksto kalbai {1}.",
+  "simplelang.ph.no_tag": "Placeholder {0} neegzistuoja.",
+  "simplelang.ph.removed_lang": "Pašalintas {0} tekstas iš {1}.",
+  "simplelang.ph.removed_tag": "{0} ištrinta visose kalbose.",
+  "simplelang.ph.list_empty": "Placeholders dar nėra. Pridėkite vieną su /lang placeholder add <žymė> <kalba> <tekstas>.",
+  "simplelang.ph.list_head": "Placeholders (tekstams peržiūrėti naudokite /lang placeholder list <žymė>):"
 }

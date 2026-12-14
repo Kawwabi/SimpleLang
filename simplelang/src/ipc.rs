@@ -3,7 +3,7 @@
 //! Every request is a JSON object with an `"op"` field; every reply is a JSON
 //! object with `"ok": true|false`. See the README for a copy-paste client.
 
-use crate::bridge::{self, Channel};
+use crate::bridge::{self, Channel, Content};
 use crate::lang::{normalize, normalize_debug_locale};
 use crate::state;
 use serde::Deserialize;
@@ -31,6 +31,14 @@ enum Request {
         /// Force a specific language instead of resolving one for the player.
         lang: Option<String>,
     },
+    /// Expand the server's `{placeholders}` in any text, in a player's language. Use it for
+    /// things SimpleLang doesn't send itself, like an NPC's name tag.
+    Format {
+        text: String,
+        player: Option<String>,
+        client_locale: Option<String>,
+        lang: Option<String>,
+    },
     /// Which language would this player see?
     GetLang {
         player: Option<String>,
@@ -38,26 +46,46 @@ enum Request {
     },
     /// List available language codes.
     Languages,
-    /// Translate `key` into one online player's language and deliver it.
-    /// `channel`: "chat" (default), "actionbar" or "title".
+    /// Put a message in one online player's language and deliver it. Give EITHER `key` (a
+    /// translation key) OR `text` (free text; the server's `{placeholders}` and `{0}`... are filled
+    /// in for that player). `channel`: "chat" (default), "actionbar" or "title".
     Send {
         /// Exact player name.
         to: String,
-        key: String,
+        key: Option<String>,
+        text: Option<String>,
         #[serde(default)]
         args: Vec<String>,
         channel: Option<String>,
-        /// For "title": key of the subtitle line.
+        /// For "title": the subtitle line, as a key or as text.
         subtitle_key: Option<String>,
+        subtitle_text: Option<String>,
     },
     /// Same as `send`, but to everyone online - each in their own language.
     Broadcast {
-        key: String,
+        key: Option<String>,
+        text: Option<String>,
         #[serde(default)]
         args: Vec<String>,
         channel: Option<String>,
         subtitle_key: Option<String>,
+        subtitle_text: Option<String>,
     },
+}
+
+/// `key`/`text` and the optional subtitle pair, as the bridge wants them.
+fn contents<'a>(
+    key: &'a Option<String>,
+    text: &'a Option<String>,
+    subtitle_key: &'a Option<String>,
+    subtitle_text: &'a Option<String>,
+) -> Result<(Content<'a>, Option<Content<'a>>), String> {
+    let content = Content::from_parts(key.as_deref(), text.as_deref())?;
+    let subtitle = match (subtitle_key, subtitle_text) {
+        (None, None) => None,
+        (k, t) => Some(Content::from_parts(k.as_deref(), t.as_deref())?),
+    };
+    Ok((content, subtitle))
 }
 
 fn valid_namespace(ns: &str) -> bool {
@@ -105,6 +133,24 @@ pub fn handle(sender: &str, message: &[u8]) -> Result<Vec<u8>, String> {
             json!({ "ok": true, "text": text, "lang": lang })
         }
 
+        Request::Format {
+            text,
+            player,
+            client_locale,
+            lang,
+        } => {
+            let st = state::read();
+            let lang = match lang {
+                Some(l) => normalize(&l),
+                None => st.store.resolve_lang(
+                    player.as_deref(),
+                    client_locale.as_deref().map(normalize_debug_locale).as_deref(),
+                ),
+            };
+            let text = st.store.apply_placeholders(&lang, &text);
+            json!({ "ok": true, "text": text, "lang": lang })
+        }
+
         Request::GetLang {
             player,
             client_locale,
@@ -124,12 +170,15 @@ pub fn handle(sender: &str, message: &[u8]) -> Result<Vec<u8>, String> {
         Request::Send {
             to,
             key,
+            text,
             args,
             channel,
             subtitle_key,
+            subtitle_text,
         } => {
             let ch = Channel::parse(channel.as_deref());
-            match bridge::send_to_name(&to, ch, &key, &args, subtitle_key.as_deref())? {
+            let (content, subtitle) = contents(&key, &text, &subtitle_key, &subtitle_text)?;
+            match bridge::send_to_name(&to, ch, content, &args, subtitle)? {
                 true => json!({ "ok": true }),
                 false => json!({ "ok": false, "error": "player not online" }),
             }
@@ -137,15 +186,62 @@ pub fn handle(sender: &str, message: &[u8]) -> Result<Vec<u8>, String> {
 
         Request::Broadcast {
             key,
+            text,
             args,
             channel,
             subtitle_key,
+            subtitle_text,
         } => {
             let ch = Channel::parse(channel.as_deref());
-            let n = bridge::broadcast(ch, &key, &args, subtitle_key.as_deref())?;
+            let (content, subtitle) = contents(&key, &text, &subtitle_key, &subtitle_text)?;
+            let n = bridge::broadcast(ch, content, &args, subtitle)?;
             json!({ "ok": true, "delivered": n })
         }
     };
 
     serde_json::to_vec(&reply).map_err(|e| e.to_string())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn parse(json: &str) -> Request {
+        serde_json::from_str(json).unwrap()
+    }
+
+    #[test]
+    fn send_takes_a_key_or_free_text() {
+        let Request::Send { key, text, subtitle_key, subtitle_text, .. } =
+            parse(r#"{"op":"send","to":"Bob","key":"npc.hello"}"#)
+        else { panic!() };
+        assert!(contents(&key, &text, &subtitle_key, &subtitle_text).is_ok());
+
+        let Request::Send { key, text, subtitle_key, subtitle_text, .. } =
+            parse(r#"{"op":"send","to":"Bob","text":"{hello}, {0}!","args":["Bob"],"channel":"title","subtitle_text":"{hello}"}"#)
+        else { panic!() };
+        assert!(contents(&key, &text, &subtitle_key, &subtitle_text).is_ok());
+    }
+
+    #[test]
+    fn send_needs_exactly_one_of_key_and_text() {
+        for json in [
+            r#"{"op":"broadcast"}"#,
+            r#"{"op":"broadcast","key":"a","text":"b"}"#,
+        ] {
+            let Request::Broadcast { key, text, subtitle_key, subtitle_text, .. } = parse(json) else { panic!() };
+            assert!(contents(&key, &text, &subtitle_key, &subtitle_text).is_err());
+        }
+    }
+
+    /// The exact requests `simplelang-example`'s /langnote demo sends.
+    #[test]
+    fn the_example_plugins_requests_parse() {
+        assert!(matches!(
+            parse(r#"{"op":"send","to":"Bob","text":"{hello}, {0}!","args":["Bob"],"channel":"chat"}"#),
+            Request::Send { .. }
+        ));
+        assert!(matches!(parse(r#"{"op":"broadcast","text":"{hello}"}"#), Request::Broadcast { .. }));
+        assert!(matches!(parse(r#"{"op":"format","text":"{hello}"}"#), Request::Format { .. }));
+    }
 }

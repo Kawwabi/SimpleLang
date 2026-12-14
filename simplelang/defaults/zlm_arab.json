@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "ههڠڤا سجيڤا پليمي بنيوما بهاساء.",
   "simplelang.auto.ok": "بهاساء اند سكارڠ نلوتوڤ تيتمبن ريميسين اند ({0}).",
   "simplelang.reload.ok": "ديمويت منوهمولا لابيك {0} فريل بهاساء.",
-  "simplelang.reload.denied": "اند تيدق منومبوكي ايرزين ليه منوهمولا لابيك بهاساء."
+  "simplelang.reload.denied": "اند تيدق منومبوكي ايرزين ليه منوهمولا لابيك بهاساء.",
+  "simplelang.ph.denied": "اندا ڤرلو کبنرن simplelang:admin اونتوق مڠوروس placeholders.",
+  "simplelang.ph.bad_tag": "تيݢ تيدق صح: {0}.",
+  "simplelang.ph.unknown_lang": "بهاس تيدق دکنالي \"{0}\". ليهت /lang list.",
+  "simplelang.ph.text_empty": "تيکس کوسوڠ.",
+  "simplelang.ph.text_long": "تيکس اين لبيه ڤنجڠ درڤد {0} اکسارا.",
+  "simplelang.ph.added": "{0} تله دتمبه اونتوق {1}: {2}",
+  "simplelang.ph.updated": "{0} تله دکمس کيني اونتوق {1}: {2}",
+  "simplelang.ph.no_text": "{0} تيدق ممڤوڽاءي تيکس اونتوق {1}.",
+  "simplelang.ph.no_tag": "تياد placeholder {0}.",
+  "simplelang.ph.removed_lang": "تيکس {0} باݢي {1} تله دبواڠ.",
+  "simplelang.ph.removed_tag": "{0} تله دبواڠ دالم سموا بهاس.",
+  "simplelang.ph.list_empty": "بلوم اد placeholders. تمبه ساتو دڠن /lang placeholder add <تيݢ> <بهاس> <تيکس>.",
+  "simplelang.ph.list_head": "Placeholders (ݢوناکن /lang placeholder list <تيݢ> اونتوق تيکس):"
 }

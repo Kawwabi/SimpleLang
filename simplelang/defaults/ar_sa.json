@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "يمكن للاعبين فقط اختيار لغة.",
   "simplelang.auto.ok": "أصبحت لغتك تتبع إعدادات لعبتك ({0}).",
   "simplelang.reload.ok": "تمت إعادة تحميل {0} من ملفات اللغة.",
-  "simplelang.reload.denied": "ليس لديك إذن لإعادة تحميل اللغات."
+  "simplelang.reload.denied": "ليس لديك إذن لإعادة تحميل اللغات.",
+  "simplelang.ph.denied": "أنت بحاجة إلى إذن simplelang:admin لإدارة النصوص البديلة.",
+  "simplelang.ph.bad_tag": "وسم غير صالح: {0}.",
+  "simplelang.ph.unknown_lang": "لغة غير معروفة “{0}”. راجع /lang list.",
+  "simplelang.ph.text_empty": "النص فارغ.",
+  "simplelang.ph.text_long": "هذا النص أطول من {0} حرفًا.",
+  "simplelang.ph.added": "تمت إضافة {0} لـ {1}: {2}",
+  "simplelang.ph.updated": "تم تحديث {0} لـ {1}: {2}",
+  "simplelang.ph.no_text": "{0} لا يحتوي على نص لـ {1}.",
+  "simplelang.ph.no_tag": "لا يوجد نص بديل باسم {0}.",
+  "simplelang.ph.removed_lang": "تمت إزالة نص {0} الخاص بـ {1}.",
+  "simplelang.ph.removed_tag": "تم حذف {0} في جميع اللغات.",
+  "simplelang.ph.list_empty": "لا توجد نصوص بديلة بعد. أضف واحدة باستخدام /lang placeholder add <الوسم> <اللغة> <النص>.",
+  "simplelang.ph.list_head": "النصوص البديلة (استخدم /lang placeholder list <الوسم> لعرض النصوص):"
 }

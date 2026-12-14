@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Jazyk mohou vybírat pouze hráči.",
   "simplelang.auto.ok": "Tvůj jazyk nyní sleduje nastavení hry ({0}).",
   "simplelang.reload.ok": "Znovu načteno jazykových souborů: {0}.",
-  "simplelang.reload.denied": "Nemáš oprávnění znovu načítat jazyky."
+  "simplelang.reload.denied": "Nemáš oprávnění znovu načítat jazyky.",
+  "simplelang.ph.denied": "Ke správě placeholderů potřebujete oprávnění simplelang:admin.",
+  "simplelang.ph.bad_tag": "Neplatný tag: {0}.",
+  "simplelang.ph.unknown_lang": "Neznámý jazyk „{0}“. Viz /lang list.",
+  "simplelang.ph.text_empty": "Text je prázdný.",
+  "simplelang.ph.text_long": "Tento text je delší než {0} znaků.",
+  "simplelang.ph.added": "Přidán {0} pro {1}: {2}",
+  "simplelang.ph.updated": "Aktualizován {0} pro {1}: {2}",
+  "simplelang.ph.no_text": "{0} nemá pro {1} žádný text.",
+  "simplelang.ph.no_tag": "Placeholder {0} neexistuje.",
+  "simplelang.ph.removed_lang": "Text {0} pro {1} byl odstraněn.",
+  "simplelang.ph.removed_tag": "{0} byl smazán ve všech jazycích.",
+  "simplelang.ph.list_empty": "Zatím žádné placeholdery. Přidejte jeden pomocí /lang placeholder add <tag> <jazyk> <text>.",
+  "simplelang.ph.list_head": "Placeholders (použijte /lang placeholder list <tag> pro texty):"
 }

@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Csak a játékosok választhatnak nyelvet.",
   "simplelang.auto.ok": "A nyelved mostantól a játékbeállításaidat követi ({0}).",
   "simplelang.reload.ok": "{0} nyelvi fájl újratöltve.",
-  "simplelang.reload.denied": "Nincs jogosultságod a nyelvek újratöltéséhez."
+  "simplelang.reload.denied": "Nincs jogosultságod a nyelvek újratöltéséhez.",
+  "simplelang.ph.denied": "A placeholderek kezeléséhez simplelang:admin jogosultságra van szükséged.",
+  "simplelang.ph.bad_tag": "Érvénytelen címke: {0}.",
+  "simplelang.ph.unknown_lang": "Ismeretlen nyelv: „{0}”. Lásd: /lang list.",
+  "simplelang.ph.text_empty": "A szöveg üres.",
+  "simplelang.ph.text_long": "Ez a szöveg hosszabb mint {0} karakter.",
+  "simplelang.ph.added": "{0} hozzáadva ehhez: {1}: {2}",
+  "simplelang.ph.updated": "{0} frissítve ehhez: {1}: {2}",
+  "simplelang.ph.no_text": "{0} nem rendelkezik {1} szöveggel.",
+  "simplelang.ph.no_tag": "Nincs ilyen placeholder {0}.",
+  "simplelang.ph.removed_lang": "{1} {0} szövege eltávolítva.",
+  "simplelang.ph.removed_tag": "{0} minden nyelven törölve.",
+  "simplelang.ph.list_empty": "Még nincsenek placeholderek. Adj hozzá egyet a /lang placeholder add <címke> <nyelv> <szöveg> paranccsal.",
+  "simplelang.ph.list_head": "Placeholderek (a szövegekhez használd a /lang placeholder list <címke> parancsot):"
 }

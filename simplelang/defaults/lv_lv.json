@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Valodu var izvēlēties tikai spēlētāji.",
   "simplelang.auto.ok": "Jūsu valoda tagad seko jūsu spēles iestatījumiem ({0}).",
   "simplelang.reload.ok": "Ielādēti {0} valodas faili.",
-  "simplelang.reload.denied": "Jums nav atļaujas pārlādēt valodas."
+  "simplelang.reload.denied": "Jums nav atļaujas pārlādēt valodas.",
+  "simplelang.ph.denied": "Placeholders pārvaldībai jums ir nepieciešama simplelang:admin atļauja.",
+  "simplelang.ph.bad_tag": "Nederīga birka: {0}.",
+  "simplelang.ph.unknown_lang": "Nezināma valoda „{0}\". Skatiet /lang list.",
+  "simplelang.ph.text_empty": "Teksts ir tukšs.",
+  "simplelang.ph.text_long": "Šis teksts ir garāks par {0} rakstzīmēm.",
+  "simplelang.ph.added": "{0} pievienots {1}: {2}",
+  "simplelang.ph.updated": "{0} atjaunināts {1}: {2}",
+  "simplelang.ph.no_text": "{0} nav teksta {1}.",
+  "simplelang.ph.no_tag": "Placeholder {0} neeksistē.",
+  "simplelang.ph.removed_lang": "{0} teksts par {1} noņemts.",
+  "simplelang.ph.removed_tag": "{0} dzēsts visās valodās.",
+  "simplelang.ph.list_empty": "Placeholderu vēl nav. Pievienojiet vienu ar /lang placeholder add <birka> <valoda> <teksts>.",
+  "simplelang.ph.list_head": "Placeholderi (izmantojiet /lang placeholder list <birka> tekstiem):"
 }

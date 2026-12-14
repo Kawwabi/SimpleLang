@@ -1,7 +1,8 @@
 //! Pure translation logic. Nothing in here touches the Pumpkin host API,
 //! so it can be unit-tested natively, without the wasm toolchain:
-//!     rustc --edition 2024 --test src/lang.rs -o /tmp/lang_tests && /tmp/lang_tests
+//!     cargo test   (from simplelang/, with --target set to your host triple)
 
+use crate::placeholders::Placeholders;
 use std::collections::{BTreeSet, HashMap};
 
 pub const DEFAULT_LANG: &str = "en_us";
@@ -96,28 +97,58 @@ pub fn normalize_debug_locale(raw: &str) -> String {
     out
 }
 
+/// One piece of a finished message: fixed text from the translation, or a filled-in
+/// argument (so the plugin can colour variables differently from the text around them).
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub enum Part {
+    Text(String),
+    Var(String),
+}
+
 /// Replaces `{0}`, `{1}`, ... in a single pass (so an argument that itself
 /// contains `{1}` is never re-expanded). Unknown indices are left untouched.
-pub fn fill(template: &str, args: &[String]) -> String {
-    let mut out = String::with_capacity(template.len());
+pub fn fill_parts(template: &str, args: &[String]) -> Vec<Part> {
+    let mut parts = Vec::new();
+    let mut text = String::with_capacity(template.len());
     let mut rest = template;
     while let Some(start) = rest.find('{') {
-        out.push_str(&rest[..start]);
+        text.push_str(&rest[..start]);
         let after = &rest[start + 1..];
         if let Some(end) = after.find('}') {
             if let Ok(i) = after[..end].parse::<usize>() {
                 if let Some(arg) = args.get(i) {
-                    out.push_str(arg);
+                    if !text.is_empty() {
+                        parts.push(Part::Text(std::mem::take(&mut text)));
+                    }
+                    parts.push(Part::Var(arg.clone()));
                     rest = &after[end + 1..];
                     continue;
                 }
             }
         }
-        out.push('{');
+        text.push('{');
         rest = after;
     }
-    out.push_str(rest);
-    out
+    text.push_str(rest);
+    if !text.is_empty() {
+        parts.push(Part::Text(text));
+    }
+    parts
+}
+
+/// Same as [`fill_parts`], as one plain string.
+#[cfg(test)]
+pub fn fill(template: &str, args: &[String]) -> String {
+    join_parts(&fill_parts(template, args))
+}
+
+pub fn join_parts(parts: &[Part]) -> String {
+    parts
+        .iter()
+        .map(|p| match p {
+            Part::Text(s) | Part::Var(s) => s.as_str(),
+        })
+        .collect()
 }
 
 /// `Spanish (Mexico)` -> `spanish-mexico`, `Français` -> `francais`.
@@ -171,6 +202,10 @@ pub struct Store {
     /// slug of an English/native name -> code. The first entry listed wins.
     catalogue_aliases: HashMap<String, String>,
     default_lang: String,
+    /// Admin-defined `{tag}` placeholders (`placeholders.json`).
+    placeholders: Placeholders,
+    /// `ops_can_admin` from config.json: let full operators manage placeholders.
+    ops_can_admin: bool,
 }
 
 impl Store {
@@ -185,7 +220,32 @@ impl Store {
             catalogue: Vec::new(),
             catalogue_aliases: HashMap::new(),
             default_lang: DEFAULT_LANG.to_string(),
+            placeholders: Placeholders::default(),
+            ops_can_admin: false,
         }
+    }
+
+    // ---- placeholders --------------------------------------------------
+
+    pub fn placeholders(&self) -> &Placeholders {
+        &self.placeholders
+    }
+
+    pub fn placeholders_mut(&mut self) -> &mut Placeholders {
+        &mut self.placeholders
+    }
+
+    pub fn ops_can_admin(&self) -> bool {
+        self.ops_can_admin
+    }
+
+    pub fn set_ops_can_admin(&mut self, value: bool) {
+        self.ops_can_admin = value;
+    }
+
+    /// Expand `{tag}` placeholders in arbitrary text for a player's language.
+    pub fn apply_placeholders(&self, lang: &str, text: &str) -> String {
+        self.placeholders.apply(text, &self.chain(lang))
     }
 
     // ---- loading -------------------------------------------------------
@@ -598,15 +658,31 @@ impl Store {
             .map(String::as_str)
     }
 
+    /// Free text from another plugin (not a translation key): expand the server's placeholders
+    /// for `lang`, then fill `{0}`, `{1}`... from `args`.
+    pub fn format_text(&self, lang: &str, text: &str, args: &[String]) -> String {
+        let chain = self.chain(lang);
+        join_parts(&fill_parts(&self.placeholders.apply(text, &chain), args))
+    }
+
+    /// Like [`Store::translate`], but keeps text and filled-in arguments apart.
+    pub fn translate_parts(&self, lang: &str, key: &str, args: &[String]) -> Vec<Part> {
+        let chain = self.chain(lang);
+        for l in &chain {
+            if let Some(template) = self.lookup(l, key) {
+                // Placeholders first, then arguments: text a player supplied as an
+                // argument is never expanded.
+                let template = self.placeholders.apply(template, &chain);
+                return fill_parts(&template, args);
+            }
+        }
+        vec![Part::Text(key.to_string())]
+    }
+
     /// Translate with fallback. If nothing has the key, the key itself is
     /// returned so missing strings are visible instead of blank.
     pub fn translate(&self, lang: &str, key: &str, args: &[String]) -> String {
-        for l in self.chain(lang) {
-            if let Some(template) = self.lookup(&l, key) {
-                return fill(template, args);
-            }
-        }
-        key.to_string()
+        join_parts(&self.translate_parts(lang, key, args))
     }
 }
 
@@ -644,6 +720,32 @@ mod tests {
         assert_eq!(fill("{5} stays", &args), "{5} stays");
         assert_eq!(fill("no braces", &args), "no braces");
         assert_eq!(fill("dangling {", &args), "dangling {");
+    }
+
+    #[test]
+    fn free_text_gets_placeholders_then_arguments() {
+        let mut s = Store::new();
+        s.placeholders_mut().add("npc", "en_us", "Training");
+        s.placeholders_mut().add("npc", "pt_br", "Treinamento");
+        let args = vec!["{npc}".to_string()];
+        assert_eq!(s.format_text("pt_br", "{npc} diz: {0}", &args), "Treinamento diz: {npc}");
+        assert_eq!(s.format_text("en_us", "{npc} says: {0}", &args), "Training says: {npc}");
+    }
+
+    #[test]
+    fn parts_separate_text_from_arguments() {
+        let args = vec!["Ana".to_string(), "{0}".to_string()];
+        assert_eq!(
+            fill_parts("Hi {0}, bye {1}!", &args),
+            vec![
+                Part::Text("Hi ".into()),
+                Part::Var("Ana".into()),
+                Part::Text(", bye ".into()),
+                Part::Var("{0}".into()),
+                Part::Text("!".into()),
+            ]
+        );
+        assert_eq!(fill_parts("{9} stays", &args), vec![Part::Text("{9} stays".into())]);
     }
 
     #[test]
@@ -962,5 +1064,18 @@ mod tests {
         assert_eq!(s.resolve_lang(Some("p"), Some("pt_br")), "en_us"); // not chosen: default applies
         s.set_pref("p", AUTO);
         assert_eq!(s.resolve_lang(Some("p"), Some("pt_br")), "pt_br");
+    }
+
+    #[test]
+    fn placeholders_expand_in_translations_but_not_in_arguments() {
+        let mut s = Store::new();
+        s.register_raw("en_us", map(&[("greet", "Talk to {npc}, {0}!")]));
+        s.register_raw("pt_br", map(&[("greet", "Fale com {npc}, {0}!")]));
+        s.placeholders_mut().add("npc", "en_us", "Training");
+        s.placeholders_mut().add("npc", "pt_br", "Treinamento");
+        let args = vec!["{npc}".to_string()];
+        assert_eq!(s.translate("pt_br", "greet", &args), "Fale com Treinamento, {npc}!");
+        assert_eq!(s.translate("de_de", "greet", &args), "Talk to Training, {npc}!");
+        assert_eq!(s.apply_placeholders("pt_br", "[{npc}]"), "[Treinamento]");
     }
 }

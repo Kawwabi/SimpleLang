@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Sonque los jògadors pòdon causir una lenga.",
   "simplelang.auto.ok": "Vòstra lenga seguisiara ara vòstres paramètres de jòc ({0}).",
   "simplelang.reload.ok": "Recargat {0} fichièr(s) de lenga.",
-  "simplelang.reload.denied": "Avètz pas lo drech de recargar las lengas."
+  "simplelang.reload.denied": "Avètz pas lo drech de recargar las lengas.",
+  "simplelang.ph.denied": "Avètz besonh de la permission simplelang:admin per gerir los placeholders.",
+  "simplelang.ph.bad_tag": "Etiqueta invalida: {0}.",
+  "simplelang.ph.unknown_lang": "Lenga desconeguda «{0}». Vejatz /lang list.",
+  "simplelang.ph.text_empty": "Lo tèxte es void.",
+  "simplelang.ph.text_long": "Aqueste tèxte es mai long que {0} caractèrs.",
+  "simplelang.ph.added": "Apondut {0} per {1}: {2}",
+  "simplelang.ph.updated": "Mes a jorn {0} per {1}: {2}",
+  "simplelang.ph.no_text": "{0} a pas de tèxte per {1}.",
+  "simplelang.ph.no_tag": "I a pas cap de placeholder {0}.",
+  "simplelang.ph.removed_lang": "Suprimit lo tèxte {0} de {1}.",
+  "simplelang.ph.removed_tag": "{0} es estat suprimit dins totas las lengas.",
+  "simplelang.ph.list_empty": "Pas encara de placeholders. Apondètz-ne un amb /lang placeholder add <etiqueta> <lenga> <tèxte>.",
+  "simplelang.ph.list_head": "Placeholders (utilizatz /lang placeholder list <etiqueta> pels tèxtes):"
 }

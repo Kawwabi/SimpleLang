@@ -1,6 +1,6 @@
 # Translating SimpleLang
 
-SimpleLang's own messages are **13 short strings** in
+SimpleLang's own messages are **25 short strings** in
 [`simplelang/defaults/en_us.json`](simplelang/defaults/en_us.json). Translating them lets
 players who pick your language see `/lang` in it. No Rust needed, only Python 3 (standard
 library) for the checking tools. Languages without a translation still work: they fall back to English.
@@ -38,35 +38,38 @@ The language code is the one in
 
 ## Option 2: translate with a local model (or any LLM)
 
-The tool builds one ready-to-paste prompt per language, then validates the replies:
+One prompt file, one answers file:
 
 ```bash
-# 1. one prompt per language that still needs a translation
-python3 tools/translations.py prompt --missing --out tools/work/prompts
+# 1. write tools/work/prompt.md: the rules, the English text and the language list, once
+python3 tools/translations.py prompt --missing     # languages with no file yet
+python3 tools/translations.py prompt --new-keys    # existing languages that lack new keys
+python3 tools/translations.py prompt nl_nl pt_pt   # or pick languages by code
 
-# 2. run your model on each prompt and save its reply as <code>.json.
-#    Example with Ollama (any model or runner works, as long as the reply lands in the file):
-mkdir -p tools/work/answers
-for f in tools/work/prompts/*.txt; do
-  code=$(basename "$f" .txt)
-  ollama run YOUR_MODEL < "$f" > "tools/work/answers/$code.json"
-done
+# 2. give tools/work/prompt.md to your model; save its reply as tools/work/answers.json
+#    (one JSON object: {"de_de": {...}, "fr_fr": {...}})
 
 # 3. validate and add everything that passes
-python3 tools/translations.py import tools/work/answers
+python3 tools/translations.py import               # after --missing or codes
+python3 tools/translations.py import --merge       # after --new-keys
 ```
 
-- The prompt tells the model to reply `{"skip": true}` if it can't do a language reliably.
-  `import` then skips it instead of adding a bad file. Small models usually can't handle rare or
-  constructed languages (Klingon, Quenya, Lojban, Talossan, Viossa, ...), so expect skips there.
-- `import` extracts the JSON even if the model wraps it in code fences or chatter, and rejects
-  anything with broken placeholders or missing keys. It lists every rejection with the reason.
-- **It can check the format, not the quality.** Skim results for languages you can read, and
-  prefer big models for languages with few speakers. Existing translations are never replaced
-  unless you pass `--overwrite`.
-- `tools/work/` is git-ignored; nothing in it ends up in the repo.
+The reply can also be split into several files (or a folder of `<code>.json` files):
+`import FILE_OR_FOLDER...`.
 
-To redo only some languages, pass codes: `python3 tools/translations.py prompt nl_nl pt_pt`.
+- The prompt tells the model to give `{"skip": true}` for a language it can't do reliably.
+  `import` then skips it. Small models usually can't handle rare or constructed languages
+  (Klingon, Quenya, Lojban, Talossan, Viossa, ...), so expect skips there.
+- `import` extracts the JSON even if the model wraps it in code fences or chatter, and rejects
+  anything with broken placeholders or missing keys, listing each rejection with the reason.
+  Rejected languages don't affect the others: fix or redo just those and import again.
+- `import --merge` only adds the keys a language is missing and never touches its existing
+  translations. Without it, existing languages are left alone unless you pass `--overwrite`.
+- **Upside Down English (`en_ud`) is made by a script, not a model**: run
+  `python3 tools/translations.py upside-down` to fill its missing keys. The prompt leaves it out.
+- **It can check the format, not the quality.** Skim results for languages you can read, and
+  prefer big models for languages with few speakers.
+- `tools/work/` is git-ignored; nothing in it ends up in the repo.
 
 ## Regional variants
 
@@ -80,10 +83,17 @@ tools never ask for these.
 | Command | What it does |
 |---|---|
 | `python3 tools/translations.py status [--write]` | Coverage summary (`--write` refreshes TRANSLATIONS.md) |
-| `python3 tools/translations.py prompt CODE... \| --missing [--out DIR]` | Build LLM prompts |
-| `python3 tools/translations.py import PATH... [--code CODE] [--overwrite]` | Validate and add translations |
+| `python3 tools/translations.py prompt CODE... \| --missing \| --new-keys [--out FILE]` | Write the single LLM prompt (`tools/work/prompt.md`) |
+| `python3 tools/translations.py import [PATH...] [--merge] [--overwrite] [--code CODE]` | Validate and add translations (default `tools/work/answers.json`) |
+| `python3 tools/translations.py upside-down` | Fill `en_ud`'s missing keys |
 | `python3 tools/translations.py sync [--check]` | Update the Rust list of bundled languages (`--check` is what CI runs) |
 | `python3 .github/scripts/check_lang_files.py` | Validate every language file against English |
 
 After adding or editing files by hand, run `sync` (the list in `simplelang/src/storage.rs` is
 generated, don't edit it directly) and `status --write` (to refresh TRANSLATIONS.md).
+
+
+## When en_us.json gains new keys
+
+Add the keys to `en_us.json`, then run `prompt --new-keys`, give the prompt to your model, and
+`import --merge` (see Option 2). Run `upside-down` for `en_ud`.

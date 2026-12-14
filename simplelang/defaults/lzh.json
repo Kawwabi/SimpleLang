@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "唯播放器得擇其言。",
   "simplelang.auto.ok": "汝之言今從汝之遊戲之設（{0}）。",
   "simplelang.reload.ok": "重載 {0} 言文之卷。",
-  "simplelang.reload.denied": "汝無重載諸言之權。"
+  "simplelang.reload.denied": "汝無重載諸言之權。",
+  "simplelang.ph.denied": "欲理占位符者，必先具 simplelang:admin 之權。",
+  "simplelang.ph.bad_tag": "籤名不合：{0}。",
+  "simplelang.ph.unknown_lang": "未知之言「{0}」。可覽 /lang list。",
+  "simplelang.ph.text_empty": "文辭空無。",
+  "simplelang.ph.text_long": "此文逾 {0} 字矣。",
+  "simplelang.ph.added": "已為 {1} 增 {0}：{2}",
+  "simplelang.ph.updated": "已為 {1} 更 {0}：{2}",
+  "simplelang.ph.no_text": "{0} 無 {1} 之文。",
+  "simplelang.ph.no_tag": "無占位符 {0}。",
+  "simplelang.ph.removed_lang": "已去 {1} 之 {0} 文。",
+  "simplelang.ph.removed_tag": "已於諸言盡刪 {0}。",
+  "simplelang.ph.list_empty": "尚無占位符。可以 /lang placeholder add <籤> <言> <文> 增之。",
+  "simplelang.ph.list_head": "占位符（欲覽其文，用 /lang placeholder list <籤>）："
 }

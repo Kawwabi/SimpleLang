@@ -7,7 +7,7 @@ Regional variants marked ↪ are served by their main language and don't need th
 **All translations so far are machine-generated and haven't been reviewed by native
 speakers.** Corrections are very welcome. See [TRANSLATING.md](TRANSLATING.md).
 
-**115 of 129** languages have their own translation; 0 still needed.
+**131 of 146** languages have their own translation; 0 still needed.
 
 | Code | Language | Native name | Status |
 |---|---|---|---|
@@ -18,12 +18,15 @@ speakers.** Corrections are very welcome. See [TRANSLATING.md](TRANSLATING.md).
 | `ba_ru` | Bashkir | Башҡортса | ✅ |
 | `bar` | Bavarian | Boarisch | ✅ |
 | `be_by` | Belarusian | Беларуская | ✅ |
+| `be_latn` | Belarusian (Latin) | Biełaruskaja | ✅ |
 | `bg_bg` | Bulgarian | Български | ✅ |
 | `br_fr` | Breton | Brezhoneg | ✅ |
 | `brb` | Brabantian | Brabants | ✅ |
 | `bs_ba` | Bosnian | Bosanski | ✅ |
 | `ca_es` | Catalan | Català | ✅ |
+| `cbk_zam` | Zamboanga Chavacano | Chavacano de Zamboanga | ✅ |
 | `cs_cz` | Czech | Čeština | ✅ |
+| `cv_cu` | Chuvash | Чӑвашла | ✅ |
 | `cy_gb` | Welsh | Cymraeg | ✅ |
 | `da_dk` | Danish | Dansk | ✅ |
 | `de_de` | German | Deutsch | ✅ |
@@ -56,15 +59,20 @@ speakers.** Corrections are very welcome. See [TRANSLATING.md](TRANSLATING.md).
 | `fo_fo` | Faroese | Føroyskt | ✅ |
 | `fr_fr` | French | Français | ✅ |
 | `fr_ca` | French (Canada) | Français (Canada) | ↪ uses `fr_fr` |
+| `fr_ch` | French (Switzerland) | Français (Suisse) | ↪ uses `fr_fr` |
 | `fra_de` | East Franconian | Fränggisch | ✅ |
 | `fur_it` | Friulian | Furlan | ✅ |
 | `fy_nl` | Frisian | Frysk | ✅ |
 | `ga_ie` | Irish | Gaeilge | ✅ |
 | `gd_gb` | Scottish Gaelic | Gàidhlig | ✅ |
 | `gl_es` | Galician | Galego | ✅ |
+| `go_fr` | Gallo | Galo | ✅ |
+| `got_de` | Gothic | 𐌲𐌿𐍄𐍂𐌰𐌶𐌳𐌰 | ✅ |
+| `hal_ua` | Halychian | Галицка | ✅ |
 | `haw_us` | Hawaiian | ʻŌlelo Hawaiʻi | ✅ |
 | `he_il` | Hebrew | עברית | ✅ |
 | `hi_in` | Hindi | हिन्दी | ✅ |
+| `hn_no` | High Norwegian | Høgnorsk | ✅ |
 | `hr_hr` | Croatian | Hrvatski | ✅ |
 | `hu_hu` | Hungarian | Magyar | ✅ |
 | `hy_am` | Armenian | Հայերեն | ✅ |
@@ -76,12 +84,14 @@ speakers.** Corrections are very welcome. See [TRANSLATING.md](TRANSLATING.md).
 | `it_it` | Italian | Italiano | ✅ |
 | `ja_jp` | Japanese | 日本語 | ✅ |
 | `jbo_en` | Lojban |  | ✅ |
+| `jv_id` | Javanese | Basa Jawa | ✅ |
 | `ka_ge` | Georgian | ქართული | ✅ |
 | `kk_kz` | Kazakh | Қазақша | ✅ |
 | `kn_in` | Kannada | ಕನ್ನಡ | ✅ |
 | `ko_kr` | Korean | 한국어 | ✅ |
 | `ksh` | Ripuarian | Kölsch | ✅ |
 | `kw_gb` | Cornish | Kernewek | ✅ |
+| `ky_kg` | Kyrgyz | Кыргызча | ✅ |
 | `la_la` | Latin | Latina | ✅ |
 | `lb_lu` | Luxembourgish | Lëtzebuergesch | ✅ |
 | `li_li` | Limburgish | Limburgs | ✅ |
@@ -107,9 +117,12 @@ speakers.** Corrections are very welcome. See [TRANSLATING.md](TRANSLATING.md).
 | `pls` | Palatine German | Pfälzisch | ✅ |
 | `pt_br` | Portuguese (Brazil) | Português (Brasil) | ✅ |
 | `pt_pt` | Portuguese (Portugal) | Português (Portugal) | ✅ |
+| `qcb_es` | Cantabrian | Cántabru | ✅ |
+| `qid` | Indonesian (Pre-reform spelling) | Bahasa Indonesia edjaän lama | ✅ |
 | `qya_aa` | Quenya | Quenya | ✅ |
 | `ro_ro` | Romanian | Română | ✅ |
 | `ru_ru` | Russian | Русский | ✅ |
+| `rpr` | Russian (Pre-revolutionary) | Русскій дореформенный | ✅ |
 | `ry_ua` | Rusyn | Русиньскый | ✅ |
 | `sah_sah` | Yakut | Саха тыла | ✅ |
 | `se_no` | Northern Sami | Davvisámegiella | ✅ |
@@ -118,6 +131,7 @@ speakers.** Corrections are very welcome. See [TRANSLATING.md](TRANSLATING.md).
 | `so_so` | Somali | Soomaaliga | ✅ |
 | `sq_al` | Albanian | Shqip | ✅ |
 | `sr_sp` | Serbian | Српски | ✅ |
+| `sr_cs` | Serbian (Latin) | Srpski | ✅ |
 | `sv_se` | Swedish | Svenska | ✅ |
 | `sxu` | Upper Saxon | Sächsisch | ✅ |
 | `szl` | Silesian | Ślōnskŏ | ✅ |
@@ -128,11 +142,14 @@ speakers.** Corrections are very welcome. See [TRANSLATING.md](TRANSLATING.md).
 | `tok` | Toki Pona | toki pona | ✅ |
 | `tr_tr` | Turkish | Türkçe | ✅ |
 | `tt_ru` | Tatar | Татарча | ✅ |
+| `tzo_mx` | Tzotzil | Bats'i k'op | ✅ |
 | `tzl_tzl` | Talossan | Talossan | ✅ |
 | `uk_ua` | Ukrainian | Українська | ✅ |
+| `uz_uz` | Uzbek | O'zbekcha | ✅ |
 | `val_es` | Valencian | Valencià | ✅ |
 | `vec_it` | Venetian | Vèneto | ✅ |
 | `vi_vn` | Vietnamese | Tiếng Việt | ✅ |
+| `vro` | Võro | Võro | ✅ |
 | `vp_vl` | Viossa | Viossa | ✅ |
 | `yi_de` | Yiddish | ייִדיש | ✅ |
 | `yo_ng` | Yoruba | Yorùbá | ✅ |

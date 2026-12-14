@@ -16,9 +16,9 @@ jobs:
 
       - name: Unit tests (translation logic)
         working-directory: simplelang
+        # The crate builds for wasm by default, so test for the runner's own target.
         run: |
-          rustc --edition 2024 --test src/lang.rs -o /tmp/lang_tests
-          /tmp/lang_tests
+          cargo test --target "$(rustc -vV | sed -n 's/^host: //p')"
 
       - name: Check language files
         run: python3 .github/scripts/check_lang_files.py
@@ -39,7 +39,7 @@ jobs:
 
       - uses: dtolnay/rust-toolchain@stable
         with:
-          targets: wasm32-wasip2
+          targets: wasm32-wasip3
 
       - uses: Swatinem/rust-cache@v2
         with:
@@ -53,5 +53,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: ${{ matrix.crate }}-wasm
-          path: ${{ matrix.crate }}/target/wasm32-wasip2/release/*.wasm
+          path: ${{ matrix.crate }}/target/wasm32-wasip3/release/*.wasm
           if-no-files-found: error

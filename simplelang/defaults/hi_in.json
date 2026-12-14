@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "केवल खिलाड़ी ही भाषा चुन सकते हैं।",
   "simplelang.auto.ok": "आपकी भाषा अब आपके गेम सेटिंग्स का पालन करती है ({0})।",
   "simplelang.reload.ok": "{0} भाषा फ़ाइल(ें) फिर से लोड की गईं।",
-  "simplelang.reload.denied": "आपके पास भाषाएँ फिर से लोड करने की अनुमति नहीं है।"
+  "simplelang.reload.denied": "आपके पास भाषाएँ फिर से लोड करने की अनुमति नहीं है।",
+  "simplelang.ph.denied": "प्लेसहोल्डर प्रबंधित करने के लिए simplelang:admin अनुमति चाहिए।",
+  "simplelang.ph.bad_tag": "अमान्य टैग: {0}।",
+  "simplelang.ph.unknown_lang": "अज्ञात भाषा “{0}”। /lang list देखें।",
+  "simplelang.ph.text_empty": "टेक्स्ट खाली है।",
+  "simplelang.ph.text_long": "यह टेक्स्ट {0} वर्णों से लंबा है।",
+  "simplelang.ph.added": "{1} के लिए {0} जोड़ा गया: {2}",
+  "simplelang.ph.updated": "{1} के लिए {0} अपडेट किया गया: {2}",
+  "simplelang.ph.no_text": "{0} के पास {1} के लिए कोई टेक्स्ट नहीं है।",
+  "simplelang.ph.no_tag": "कोई placeholder {0} मौजूद नहीं है।",
+  "simplelang.ph.removed_lang": "{1} का {0} टेक्स्ट हटा दिया गया।",
+  "simplelang.ph.removed_tag": "{0} सभी भाषाओं में हटा दिया गया।",
+  "simplelang.ph.list_empty": "अभी तक कोई placeholders नहीं हैं। /lang placeholder add <टैग> <भाषा> <टेक्स्ट> का उपयोग करके एक जोड़ें।",
+  "simplelang.ph.list_head": "Placeholders (टेक्स्ट के लिए /lang placeholder list <टैग> का उपयोग करें):"
 }

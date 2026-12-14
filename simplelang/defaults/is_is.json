@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Aðeins leikmenn geta valið tungumál.",
   "simplelang.auto.ok": "Tungumálið þitt fylgir nú leikjastillingum þínum ({0}).",
   "simplelang.reload.ok": "Endurhlaðið {0} tungumálaskrár.",
-  "simplelang.reload.denied": "Þú hefur ekki heimild til að endurhlaða tungumál."
+  "simplelang.reload.denied": "Þú hefur ekki heimild til að endurhlaða tungumál.",
+  "simplelang.ph.denied": "Þú þarft simplelang:admin leyfi til að stýra placeholders.",
+  "simplelang.ph.bad_tag": "Ógilt merki: {0}.",
+  "simplelang.ph.unknown_lang": "Óþekkt tungumál „{0}“. Sjá /lang list.",
+  "simplelang.ph.text_empty": "Textinn er tómur.",
+  "simplelang.ph.text_long": "Þessi texti er lengri en {0} stafir.",
+  "simplelang.ph.added": "Bætt við {0} fyrir {1}: {2}",
+  "simplelang.ph.updated": "Uppfært {0} fyrir {1}: {2}",
+  "simplelang.ph.no_text": "{0} hefur engan texta fyrir {1}.",
+  "simplelang.ph.no_tag": "Ekkert placeholder {0} til.",
+  "simplelang.ph.removed_lang": "Fjarlægði {0}-textann fyrir {1}.",
+  "simplelang.ph.removed_tag": "{0} eytt í öllum tungumálum.",
+  "simplelang.ph.list_empty": "Engir placeholders enn. Bættu við einum með /lang placeholder add <merki> <tungumál> <texti>.",
+  "simplelang.ph.list_head": "Placeholders (notaðu /lang placeholder list <merki> fyrir textana):"
 }

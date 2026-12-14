@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "onley pleyers can choose a langwage",
   "simplelang.auto.ok": "ur langwage now folows ur game settings ({0})",
   "simplelang.reload.ok": "reloaded {0} langwage file(s)",
-  "simplelang.reload.denied": "u dont have permission to reload langwages"
+  "simplelang.reload.denied": "u dont have permission to reload langwages",
+  "simplelang.ph.denied": "u need simplelang:admin permishun to boss placeholders around",
+  "simplelang.ph.bad_tag": "bad tag, no cheezburger: {0}",
+  "simplelang.ph.unknown_lang": "unknow langwage \"{0}\". check /lang list",
+  "simplelang.ph.text_empty": "teh text iz empty!!",
+  "simplelang.ph.text_long": "that text iz longer than {0} letterz, tl;dr",
+  "simplelang.ph.added": "added {0} for {1}: {2}",
+  "simplelang.ph.updated": "updated {0} for {1}: {2}",
+  "simplelang.ph.no_text": "{0} haz no text for {1}",
+  "simplelang.ph.no_tag": "no can haz placeholder {0}",
+  "simplelang.ph.removed_lang": "kicked out teh {0} text of {1}",
+  "simplelang.ph.removed_tag": "bai bai {0} in evry langwage",
+  "simplelang.ph.list_empty": "no placeholders yet. add one wif /lang placeholder add <tag> <langwage> <text>",
+  "simplelang.ph.list_head": "placeholders (use /lang placeholder list <tag> for teh texts):"
 }

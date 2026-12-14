@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Samo gronicy mogą jech język wybrać.",
   "simplelang.auto.ok": "Twój język teraz idze za ugustowaniami gry ({0}).",
   "simplelang.reload.ok": "Przeładowano {0} plik(i) językowy.",
-  "simplelang.reload.denied": "Ni masz uprawnień, żeby przeładować języki."
+  "simplelang.reload.denied": "Ni masz uprawnień, żeby przeładować języki.",
+  "simplelang.ph.denied": "Potrzebujecie uprawniynio simplelang:admin do zarzōndzanio placeholderami.",
+  "simplelang.ph.bad_tag": "Felerowy tag: {0}.",
+  "simplelang.ph.unknown_lang": "Nieznany jynzyk „{0}\". Zobocz /lang list.",
+  "simplelang.ph.text_empty": "Tekst je prōzny.",
+  "simplelang.ph.text_long": "Tyn tekst je dugszy niż {0} znakōw.",
+  "simplelang.ph.added": "Dodano {0} do {1}: {2}",
+  "simplelang.ph.updated": "Zaktualizowano {0} do {1}: {2}",
+  "simplelang.ph.no_text": "{0} niy mo tekstu do {1}.",
+  "simplelang.ph.no_tag": "Niy ma placeholdera {0}.",
+  "simplelang.ph.removed_lang": "Usuniynto tekst {0} do {1}.",
+  "simplelang.ph.removed_tag": "{0} ôstało usuniynte we wszystkich jynzykach.",
+  "simplelang.ph.list_empty": "Niy ma jeszcze placeholderōw. Dodej jedyn bez /lang placeholder add <tag> <jynzyk> <tekst>.",
+  "simplelang.ph.list_head": "Placeholdery (użyj /lang placeholder list <tag> do tekstōw):"
 }

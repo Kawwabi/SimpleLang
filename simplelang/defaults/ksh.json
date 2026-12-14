@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Nur Spällere kënn je Sprakch uswielen.",
   "simplelang.auto.ok": "Der Sprakch geet jetzt den Späll-Instellonge nach ({0}).",
   "simplelang.reload.ok": "{0} Sprakch-Dateie sin wiider gelade.",
-  "simplelang.reload.denied": "Do häst kein Rechd, Sprakch wiider loaze."
+  "simplelang.reload.denied": "Do häst kein Rechd, Sprakch wiider loaze.",
+  "simplelang.ph.denied": "Do bruchs de simplelang:admin-Rechte, öm Platzhalder ze verwalte.",
+  "simplelang.ph.bad_tag": "Onjültich Tag: {0}.",
+  "simplelang.ph.unknown_lang": "Onbekannte Sproch „{0}\". Loor bei /lang list.",
+  "simplelang.ph.text_empty": "Dä Tex es leer.",
+  "simplelang.ph.text_long": "Dä Tex es länger wie {0} Zeiche.",
+  "simplelang.ph.added": "{0} för {1} dozojedon: {2}",
+  "simplelang.ph.updated": "{0} för {1} opfrisch: {2}",
+  "simplelang.ph.no_text": "{0} hät keine Tex för {1}.",
+  "simplelang.ph.no_tag": "Et jitt keine Platzhalder {0}.",
+  "simplelang.ph.removed_lang": "Dä {0}-Tex vun {1} wood fottjenomme.",
+  "simplelang.ph.removed_tag": "{0} wood en jeder Sproch jelösch.",
+  "simplelang.ph.list_empty": "Noch kein Platzhalder. Don eine dozo met /lang placeholder add <Tag> <Sproch> <Tex>.",
+  "simplelang.ph.list_head": "Platzhalder (nemm /lang placeholder list <Tag> för de Texte):"
 }

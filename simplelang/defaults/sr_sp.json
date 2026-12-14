@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Само играчи могу да изаберу језик.",
   "simplelang.auto.ok": "Ваш језик сада прати подешавања игре ({0}).",
   "simplelang.reload.ok": "Поново учитао {0} датотека(и) језика.",
-  "simplelang.reload.denied": "Немате дозволе да поново учитате језике."
+  "simplelang.reload.denied": "Немате дозволе да поново учитате језике.",
+  "simplelang.ph.denied": "Потребна вам је дозвола simplelang:admin за управљање плејсхолдерима.",
+  "simplelang.ph.bad_tag": "Неважећи таг: {0}.",
+  "simplelang.ph.unknown_lang": "Непознат језик „{0}\". Погледајте /lang list.",
+  "simplelang.ph.text_empty": "Текст је празан.",
+  "simplelang.ph.text_long": "Овај текст је дужи од {0} знакова.",
+  "simplelang.ph.added": "Додато {0} за {1}: {2}",
+  "simplelang.ph.updated": "Ажурирано {0} за {1}: {2}",
+  "simplelang.ph.no_text": "{0} нема текста за {1}.",
+  "simplelang.ph.no_tag": "Плејсхолдер {0} не постоји.",
+  "simplelang.ph.removed_lang": "Уклоњен текст {0} за {1}.",
+  "simplelang.ph.removed_tag": "{0} је обрисан на свим језицима.",
+  "simplelang.ph.list_empty": "Још нема плејсхолдера. Додајте један са /lang placeholder add <таг> <језик> <текст>.",
+  "simplelang.ph.list_head": "Плејсхолдери (искористите /lang placeholder list <таг> за текстове):"
 }

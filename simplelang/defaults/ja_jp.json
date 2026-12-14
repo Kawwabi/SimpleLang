@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "言語を選択できるのはプレイヤーだけです。",
   "simplelang.auto.ok": "あなたの言語は、ゲームの設定（{0}）に従います。",
   "simplelang.reload.ok": "{0} 個の言語ファイルを再読み込みしました。",
-  "simplelang.reload.denied": "言語を再読み込みする権限がありません。"
+  "simplelang.reload.denied": "言語を再読み込みする権限がありません。",
+  "simplelang.ph.denied": "プレースホルダーを管理するには simplelang:admin 権限が必要です。",
+  "simplelang.ph.bad_tag": "無効なタグです: {0}。",
+  "simplelang.ph.unknown_lang": "不明な言語「{0}」。/lang list をご覧ください。",
+  "simplelang.ph.text_empty": "テキストは空です。",
+  "simplelang.ph.text_long": "そのテキストは {0} 文字を超えています。",
+  "simplelang.ph.added": "{0} を {1} に追加しました: {2}",
+  "simplelang.ph.updated": "{0} を {1} に更新しました: {2}",
+  "simplelang.ph.no_text": "{0} には {1} 用のテキストがありません。",
+  "simplelang.ph.no_tag": "プレースホルダー {0} は存在しません。",
+  "simplelang.ph.removed_lang": "{1} の {0} テキストが削除されました。",
+  "simplelang.ph.removed_tag": "{0} はすべての言語から削除されました。",
+  "simplelang.ph.list_empty": "まだプレースホルダーはありません。/lang placeholder add <タグ> <言語> <テキスト> で追加してください。",
+  "simplelang.ph.list_head": "プレースホルダー（テキストは /lang placeholder list <タグ> でご覧ください）:"
 }

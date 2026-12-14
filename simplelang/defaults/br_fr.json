@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Ne c'hall ket ar c'hoarierien nemetken dibab ur yezh.",
   "simplelang.auto.ok": "Hoc'h yezh heuilh ho lemmelioù c'hoari bremañ ({0}).",
   "simplelang.reload.ok": "Adlennet {0} restr yezh.",
-  "simplelang.reload.denied": "N'oc'h ket aotreet adlenn yezhoù."
+  "simplelang.reload.denied": "N'oc'h ket aotreet adlenn yezhoù.",
+  "simplelang.ph.denied": "Ezhomm hoc'h eus eus an aotre simplelang:admin evit merañ ar placeholders.",
+  "simplelang.ph.bad_tag": "Tikedenn direizh: {0}.",
+  "simplelang.ph.unknown_lang": "Yezh dianav « {0} ». Gwelet /lang list.",
+  "simplelang.ph.text_empty": "Goullo eo an destenn.",
+  "simplelang.ph.text_long": "Hiroc'h eo an destenn-mañ eget {0} arouezenn.",
+  "simplelang.ph.added": "Ouzhpennet {0} evit {1}: {2}",
+  "simplelang.ph.updated": "Hizivaet {0} evit {1}: {2}",
+  "simplelang.ph.no_text": "N'eus testenn ebet gant {0} evit {1}.",
+  "simplelang.ph.no_tag": "N'eus placeholder {0} ebet.",
+  "simplelang.ph.removed_lang": "Dilamet testenn {0} {1}.",
+  "simplelang.ph.removed_tag": "Dilamet eo bet {0} e pep yezh.",
+  "simplelang.ph.list_empty": "Placeholder ebet c'hoazh. Ouzhpennit unan gant /lang placeholder add <tikedenn> <yezh> <testenn>.",
+  "simplelang.ph.list_head": "Placeholders (implijit /lang placeholder list <tikedenn> evit an testennoù):"
 }

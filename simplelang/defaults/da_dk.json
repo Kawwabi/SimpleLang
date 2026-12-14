@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Kun spillere kan vælge et sprog.",
   "simplelang.auto.ok": "Dit sprog følger nu dine spilindstillinger ({0}).",
   "simplelang.reload.ok": "Genindlæste {0} sprogfil(er).",
-  "simplelang.reload.denied": "Du har ikke tilladelse til at genindlæse sprog."
+  "simplelang.reload.denied": "Du har ikke tilladelse til at genindlæse sprog.",
+  "simplelang.ph.denied": "Du har brug for simplelang:admin-tilladelsen for at administrere placeholders.",
+  "simplelang.ph.bad_tag": "Ugyldigt tag: {0}.",
+  "simplelang.ph.unknown_lang": "Ukendt sprog “{0}”. Se /lang list.",
+  "simplelang.ph.text_empty": "Teksten er tom.",
+  "simplelang.ph.text_long": "Den tekst er længere end {0} tegn.",
+  "simplelang.ph.added": "Tilføjet {0} for {1}: {2}",
+  "simplelang.ph.updated": "Opdateret {0} for {1}: {2}",
+  "simplelang.ph.no_text": "{0} har ingen tekst for {1}.",
+  "simplelang.ph.no_tag": "Der findes ingen placeholder {0}.",
+  "simplelang.ph.removed_lang": "Fjernede {0}-teksten for {1}.",
+  "simplelang.ph.removed_tag": "{0} er slettet på alle sprog.",
+  "simplelang.ph.list_empty": "Ingen placeholders endnu. Tilføj en med /lang placeholder add <tag> <sprog> <tekst>.",
+  "simplelang.ph.list_head": "Placeholders (brug /lang placeholder list <tag> for teksterne):"
 }

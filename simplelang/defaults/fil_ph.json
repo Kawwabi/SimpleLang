@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Mga manlalaro lang ang puwedeng pumili ng wika.",
   "simplelang.auto.ok": "Sinusundan na ngayon ng wika mo ang mga setting ng laro ({0}).",
   "simplelang.reload.ok": "Na-reload ang {0} language file.",
-  "simplelang.reload.denied": "Wala kang pahintulot na i-reload ang mga wika."
+  "simplelang.reload.denied": "Wala kang pahintulot na i-reload ang mga wika.",
+  "simplelang.ph.denied": "Kailangan mo ng simplelang:admin na pahintulot upang pamahalaan ang placeholders.",
+  "simplelang.ph.bad_tag": "Invalid na tag: {0}.",
+  "simplelang.ph.unknown_lang": "Hindi kilalang wika “{0}”. Tingnan ang /lang list.",
+  "simplelang.ph.text_empty": "Walang laman ang teksto.",
+  "simplelang.ph.text_long": "Ang tekstong ito ay mas mahaba sa {0} na karakter.",
+  "simplelang.ph.added": "Nagdagdag ng {0} para sa {1}: {2}",
+  "simplelang.ph.updated": "Ni-update ang {0} para sa {1}: {2}",
+  "simplelang.ph.no_text": "Walang teksto ang {0} para sa {1}.",
+  "simplelang.ph.no_tag": "Walang placeholder na {0}.",
+  "simplelang.ph.removed_lang": "Binura ang tekstong {0} ng {1}.",
+  "simplelang.ph.removed_tag": "{0} ay nabura sa lahat ng wika.",
+  "simplelang.ph.list_empty": "Wala pang placeholders. Magdagdag ng isa gamit ang /lang placeholder add <tag> <wika> <teksto>.",
+  "simplelang.ph.list_head": "Placeholders (gamitin ang /lang placeholder list <tag> para sa mga teksto):"
 }

@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Bara spelare kan välja språk.",
   "simplelang.auto.ok": "Din språk följer nu din spelinställninga ({0}).",
   "simplelang.reload.ok": "Laddade om {0} språkfil(ar).",
-  "simplelang.reload.denied": "Du har icke rätt att ladda om språk."
+  "simplelang.reload.denied": "Du har icke rätt att ladda om språk.",
+  "simplelang.ph.denied": "Du byöver simplelang:admin-lov för att styra yvyr placeholders.",
+  "simplelang.ph.bad_tag": "Ogiltugt märktjä: {0}.",
+  "simplelang.ph.unknown_lang": "Ukänd mųol „{0}\". Sjå /lang list.",
+  "simplelang.ph.text_empty": "Tekkstn ir tuom.",
+  "simplelang.ph.text_long": "An dar tekkstn ir langger eld {0} båokstaver.",
+  "simplelang.ph.added": "Lagt til {0} för {1}: {2}",
+  "simplelang.ph.updated": "Updaterat {0} för {1}: {2}",
+  "simplelang.ph.no_text": "{0} ar inggan tekkst för {1}.",
+  "simplelang.ph.no_tag": "Eð finns inggan placeholder {0}.",
+  "simplelang.ph.removed_lang": "Taðet bort {0}-tekkstn för {1}.",
+  "simplelang.ph.removed_tag": "{0} ir slettað å ollum mųolum.",
+  "simplelang.ph.list_empty": "Ingger placeholders än. Lagg til ien min /lang placeholder add <märktjä> <mųol> <tekkst>.",
+  "simplelang.ph.list_head": "Placeholders (bruk /lang placeholder list <märktjä> för tekkster):"
 }

@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "lo nu ifri'u .i lo nu se ce'u lo gismu",
   "simplelang.auto.ok": "lo nu do ciste zo'o do ciksi ({0})",
   "simplelang.reload.ok": "lo nu se no'i lo {0} lo gismu datci",
-  "simplelang.reload.denied": "do na'e smuni fe'i lo nu se no'i le gismu"
+  "simplelang.reload.denied": "do na'e smuni fe'i lo nu se no'i le gismu",
+  "simplelang.ph.denied": "do nitcu lo nu la'o zoi. simplelang:admin .zoi cu curmi lo nu do jitro lo'i tcita",
+  "simplelang.ph.bad_tag": "na'e drani tcita: {0}.",
+  "simplelang.ph.unknown_lang": "naldjuno bangu lu {0} li'u .i ko zgana la'o zoi. /lang list .zoi",
+  "simplelang.ph.text_empty": "lo lerpoi cu kunti",
+  "simplelang.ph.text_long": "ta'e lerpoi cu clani zmadu lo lerfu be li {0}",
+  "simplelang.ph.added": "pu jmina lo {0} pe lo {1}: {2}",
+  "simplelang.ph.updated": "pu cnino galfi lo {0} pe lo {1}: {2}",
+  "simplelang.ph.no_text": "lo {0} na ponse lo lerpoi pe lo {1}",
+  "simplelang.ph.no_tag": "no tcita po'u {0} cu zasti",
+  "simplelang.ph.removed_lang": "pu vimcu lo {0} lerpoi pe lo {1}",
+  "simplelang.ph.removed_tag": "pu vimcu lo {0} ro lo bangu",
+  "simplelang.ph.list_empty": "na ku zasti fa lo tcita .i ko jmina fi /lang placeholder add <tcita> <bangu> <lerpoi>",
+  "simplelang.ph.list_head": "lo'i tcita (ko pilno /lang placeholder list <tcita> te zu'e lo lerpoi):"
 }

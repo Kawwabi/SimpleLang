@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Einans leikarar kunnu velja mál.",
   "simplelang.auto.ok": "Tín mál fylgja nú spælisettingunum tínum ({0}).",
   "simplelang.reload.ok": "{0} málaskjøl endanýggjast.",
-  "simplelang.reload.denied": "Tú hevur ikki loyvi at endanýggja mál."
+  "simplelang.reload.denied": "Tú hevur ikki loyvi at endanýggja mál.",
+  "simplelang.ph.denied": "Tú tørvar simplelang:admin-loyvi til at umsita placeholders.",
+  "simplelang.ph.bad_tag": "Ógiltigt frámerki: {0}.",
+  "simplelang.ph.unknown_lang": "Ókent mál \"{0}\". Sí /lang list.",
+  "simplelang.ph.text_empty": "Teksturin er tómur.",
+  "simplelang.ph.text_long": "Hesin teksturin er longri enn {0} tekn.",
+  "simplelang.ph.added": "Lagt {0} afturat fyri {1}: {2}",
+  "simplelang.ph.updated": "Dagført {0} fyri {1}: {2}",
+  "simplelang.ph.no_text": "{0} hevur ongan tekst fyri {1}.",
+  "simplelang.ph.no_tag": "Ongin placeholder {0} er til.",
+  "simplelang.ph.removed_lang": "Strikti {0}-tekstin hjá {1}.",
+  "simplelang.ph.removed_tag": "{0} er strikað á øllum málum.",
+  "simplelang.ph.list_empty": "Ongi placeholders enn. Legg eitt afturat við /lang placeholder add <frámerki> <mál> <tekstur>.",
+  "simplelang.ph.list_head": "Placeholders (brúka /lang placeholder list <frámerki> til tekstirnar):"
 }

@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Endast spelare kan välja språk.",
   "simplelang.auto.ok": "Ditt språk följer nu dina spelinställningar ({0}).",
   "simplelang.reload.ok": "Laddade {0} språkfil(er) på nytt.",
-  "simplelang.reload.denied": "Du har inte tillåtelse att ladda språk på nytt."
+  "simplelang.reload.denied": "Du har inte tillåtelse att ladda språk på nytt.",
+  "simplelang.ph.denied": "Du behöver behörigheten simplelang:admin för att hantera placeholders.",
+  "simplelang.ph.bad_tag": "Ogiltig tagg: {0}.",
+  "simplelang.ph.unknown_lang": "Okänt språk \"{0}\". Se /lang list.",
+  "simplelang.ph.text_empty": "Texten är tom.",
+  "simplelang.ph.text_long": "Den här texten är längre än {0} tecken.",
+  "simplelang.ph.added": "Tillagt {0} för {1}: {2}",
+  "simplelang.ph.updated": "Uppdaterat {0} för {1}: {2}",
+  "simplelang.ph.no_text": "{0} har ingen text för {1}.",
+  "simplelang.ph.no_tag": "Det finns ingen placeholder {0}.",
+  "simplelang.ph.removed_lang": "Tog bort {0}-texten för {1}.",
+  "simplelang.ph.removed_tag": "{0} är borttagen på alla språk.",
+  "simplelang.ph.list_empty": "Inga placeholders ännu. Lägg till en med /lang placeholder add <tag> <språk> <text>.",
+  "simplelang.ph.list_head": "Placeholders (använd /lang placeholder list <tag> för texter):"
 }

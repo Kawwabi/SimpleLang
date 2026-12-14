@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Nëmme Spiller kënnen eng Sprooch wielen.",
   "simplelang.auto.ok": "Är Sprooch follegt elo Äre Spill-Estellunge ({0}).",
   "simplelang.reload.ok": "{0} Sproochdatef(iller) nei geluede.",
-  "simplelang.reload.denied": "Dir hutt keng Erlaabnes, Sproochen nei ze lueden."
+  "simplelang.reload.denied": "Dir hutt keng Erlaabnes, Sproochen nei ze lueden.",
+  "simplelang.ph.denied": "Du brauchs d'simplelang:admin-Berechtegung, fir Placeholders ze verwalten.",
+  "simplelang.ph.bad_tag": "Ongültegen Tag: {0}.",
+  "simplelang.ph.unknown_lang": "Onbekannt Sprooch „{0}\". Kuckt /lang list.",
+  "simplelang.ph.text_empty": "Den Text ass eidel.",
+  "simplelang.ph.text_long": "Dësen Text ass méi laang wéi {0} Zeechen.",
+  "simplelang.ph.added": "{0} fir {1} bäigefüügt: {2}",
+  "simplelang.ph.updated": "{0} fir {1} aktualiséiert: {2}",
+  "simplelang.ph.no_text": "{0} huet keen Text fir {1}.",
+  "simplelang.ph.no_tag": "Et gëtt kee Placeholder {0}.",
+  "simplelang.ph.removed_lang": "Den {0}-Text vu(n) {1} gouf ewechgeholl.",
+  "simplelang.ph.removed_tag": "{0} gouf an all Sprooch geläscht.",
+  "simplelang.ph.list_empty": "Nach keng Placeholders. Füügt een derbäi mat /lang placeholder add <Tag> <Sprooch> <Text>.",
+  "simplelang.ph.list_head": "Placeholders (benotzt /lang placeholder list <Tag> fir d'Texter):"
 }

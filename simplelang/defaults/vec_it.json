@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Ti i giocator i pò vèder na lengua.",
   "simplelang.auto.ok": "Vossa lengua la ghe ghè i vostri parametri dal giocho ({0}).",
   "simplelang.reload.ok": "Cargade de gnove {0} file de lengua.",
-  "simplelang.reload.denied": "Voi no ghè le permission par tornar a caregà le lengue."
+  "simplelang.reload.denied": "Voi no ghè le permission par tornar a caregà le lengue.",
+  "simplelang.ph.denied": "Te serve el permesso simplelang:admin par gestir i placeholder.",
+  "simplelang.ph.bad_tag": "Eticheta mìa vàlida: {0}.",
+  "simplelang.ph.unknown_lang": "Lengua no cognossuda \"{0}\". Varda /lang list.",
+  "simplelang.ph.text_empty": "El testo el xe vodo.",
+  "simplelang.ph.text_long": "Sto testo el xe pì longo de {0} caràteri.",
+  "simplelang.ph.added": "Zontà {0} par {1}: {2}",
+  "simplelang.ph.updated": "Agiornà {0} par {1}: {2}",
+  "simplelang.ph.no_text": "{0} no'l ga testo par {1}.",
+  "simplelang.ph.no_tag": "No ghe xe nissun placeholder {0}.",
+  "simplelang.ph.removed_lang": "Cavà el testo {0} de {1}.",
+  "simplelang.ph.removed_tag": "{0} el xe stà scancelà in tute le lengue.",
+  "simplelang.ph.list_empty": "Ancora nissun placeholder. Zònteghene uno co /lang placeholder add <eticheta> <lengua> <testo>.",
+  "simplelang.ph.list_head": "Placeholder (dòpara /lang placeholder list <eticheta> par i testi):"
 }

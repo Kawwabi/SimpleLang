@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Keelt saavad valida ainult mängijad.",
   "simplelang.auto.ok": "Sinu keel järgib nüüd mängu seadeid ({0}).",
   "simplelang.reload.ok": "Laaditi uuesti {0} keelefaili.",
-  "simplelang.reload.denied": "Sul pole luba keeli uuesti laadida."
+  "simplelang.reload.denied": "Sul pole luba keeli uuesti laadida.",
+  "simplelang.ph.denied": "Placeholderite haldamiseks on vaja simplelang:admin õigust.",
+  "simplelang.ph.bad_tag": "Vigane silt: {0}.",
+  "simplelang.ph.unknown_lang": "Tundmatu keel „{0}“. Vt /lang list.",
+  "simplelang.ph.text_empty": "Tekst on tühi.",
+  "simplelang.ph.text_long": "See tekst on pikem kui {0} märki.",
+  "simplelang.ph.added": "Lisatud {0} jaoks {1}: {2}",
+  "simplelang.ph.updated": "Uuendatud {0} jaoks {1}: {2}",
+  "simplelang.ph.no_text": "{0}-l puudub tekst {1} jaoks.",
+  "simplelang.ph.no_tag": "Placeholder {0} puudub.",
+  "simplelang.ph.removed_lang": "{0} tekst {1} jaoks eemaldatud.",
+  "simplelang.ph.removed_tag": "{0} kustutatud igas keeles.",
+  "simplelang.ph.list_empty": "Placeholdereid pole veel. Lisa üks käsuga /lang placeholder add <silt> <keel> <tekst>.",
+  "simplelang.ph.list_head": "Placeholderid (kasuta /lang placeholder list <silt> tekstide jaoks):"
 }

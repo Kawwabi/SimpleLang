@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Тел һайлауҙы тик уйынсы ғына эшләй ала.",
   "simplelang.auto.ok": "Һеҙҙең теле хәҙер ойын ҡулайламаларына бәйле ({0}).",
   "simplelang.reload.ok": "{0} тел файлы ҡайтанан уҡылды.",
-  "simplelang.reload.denied": "Һеҙҙең телдәрҙе ҡайтанан уҡыу өсөн рөхсәтегеҙ юҡ."
+  "simplelang.reload.denied": "Һеҙҙең телдәрҙе ҡайтанан уҡыу өсөн рөхсәтегеҙ юҡ.",
+  "simplelang.ph.denied": "Плейсхолдерҙар менән идара итеү өсөн һеҙгә simplelang:admin рөхсәте кәрәк.",
+  "simplelang.ph.bad_tag": "Дөрөҫ булмаған тег: {0}.",
+  "simplelang.ph.unknown_lang": "Билдәһеҙ тел «{0}». /lang list ҡарағыҙ.",
+  "simplelang.ph.text_empty": "Текст буш.",
+  "simplelang.ph.text_long": "Был текст {0} символдан оҙонораҡ.",
+  "simplelang.ph.added": "{1} өсөн {0} өҫтәлде: {2}",
+  "simplelang.ph.updated": "{1} өсөн {0} яңыртылды: {2}",
+  "simplelang.ph.no_text": "{0} өсөн {1} тексты юҡ.",
+  "simplelang.ph.no_tag": "{0} плейсхолдеры юҡ.",
+  "simplelang.ph.removed_lang": "{1} өсөн {0} тексты алынды.",
+  "simplelang.ph.removed_tag": "{0} бөтә телдәрҙә лә юйылды.",
+  "simplelang.ph.list_empty": "Әлегә плейсхолдерҙар юҡ. /lang placeholder add <тег> <тел> <текст> менән өҫтәгеҙ.",
+  "simplelang.ph.list_head": "Плейсхолдерҙар (текстар өсөн /lang placeholder list <тег> ҡулланығыҙ):"
 }

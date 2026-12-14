@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Doar jucătorii pot alege o limbă.",
   "simplelang.auto.ok": "Limba dvs. urmează acum setările jocului ({0}).",
   "simplelang.reload.ok": "S-au reîncărcat {0} fișier(e) de limbă.",
-  "simplelang.reload.denied": "Nu aveți permisiunea de a reîncărca limbile."
+  "simplelang.reload.denied": "Nu aveți permisiunea de a reîncărca limbile.",
+  "simplelang.ph.denied": "Aveți nevoie de permisiunea simplelang:admin pentru a gestiona placeholders.",
+  "simplelang.ph.bad_tag": "Etichetă invalidă: {0}.",
+  "simplelang.ph.unknown_lang": "Limbă necunoscută „{0}\". Consultați /lang list.",
+  "simplelang.ph.text_empty": "Textul este gol.",
+  "simplelang.ph.text_long": "Acest text are mai mult de {0} caractere.",
+  "simplelang.ph.added": "Adăugat {0} pentru {1}: {2}",
+  "simplelang.ph.updated": "Actualizat {0} pentru {1}: {2}",
+  "simplelang.ph.no_text": "{0} nu are text pentru {1}.",
+  "simplelang.ph.no_tag": "Nu există niciun placeholder {0}.",
+  "simplelang.ph.removed_lang": "Textul {0} al lui {1} a fost eliminat.",
+  "simplelang.ph.removed_tag": "{0} a fost șters în toate limbile.",
+  "simplelang.ph.list_empty": "Încă nu există placeholders. Adăugați unul cu /lang placeholder add <etichetă> <limbă> <text>.",
+  "simplelang.ph.list_head": "Placeholders (folosiți /lang placeholder list <etichetă> pentru texte):"
 }

@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Allenn Spillers können een Sprook uskören.",
   "simplelang.auto.ok": "Din Sprook folgt nu de Spill-Einstellungen ({0}).",
   "simplelang.reload.ok": "{0} Sprook-Datei(en) weer laadt.",
-  "simplelang.reload.denied": "Du hesch nich de Rechter, Sprooken weer to laad."
+  "simplelang.reload.denied": "Du hesch nich de Rechter, Sprooken weer to laad.",
+  "simplelang.ph.denied": "Du brauchst de simplelang:admin-Berechtichung, um Bladzhalder ze verwaltn.",
+  "simplelang.ph.bad_tag": "Ungültsches Tag: {0}.",
+  "simplelang.ph.unknown_lang": "Unbekannte Sprooch „{0}\". Gugg ma bei /lang list.",
+  "simplelang.ph.text_empty": "Dor Texd is leer.",
+  "simplelang.ph.text_long": "Dor Texd is länger als {0} Zeechen.",
+  "simplelang.ph.added": "{0} for {1} dazugefücht: {2}",
+  "simplelang.ph.updated": "{0} for {1} aktualisiert: {2}",
+  "simplelang.ph.no_text": "{0} hat keen Texd for {1}.",
+  "simplelang.ph.no_tag": "Es gibt keen Bladzhalder {0}.",
+  "simplelang.ph.removed_lang": "Dor {0}-Texd von {1} wurde entfernt.",
+  "simplelang.ph.removed_tag": "{0} wurde in jeder Sprooch gelöscht.",
+  "simplelang.ph.list_empty": "Noch keene Bladzhalder. Füch een dazu mit /lang placeholder add <Tag> <Sprooch> <Texd>.",
+  "simplelang.ph.list_head": "Bladzhalder (nutze /lang placeholder list <Tag> for de Texde):"
 }

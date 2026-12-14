@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Solum ludentes linguam eligere possunt.",
   "simplelang.auto.ok": "Tua lingua nunc tuis optionibus ludendi subicitur ({0}).",
   "simplelang.reload.ok": "{0} tabulae linguarum denovo conlatae sunt.",
-  "simplelang.reload.denied": "Non habes potestatem linguas denovo conlerere."
+  "simplelang.reload.denied": "Non habes potestatem linguas denovo conlerere.",
+  "simplelang.ph.denied": "Ad administrandos placeholders opus est tibi permissione simplelang:admin.",
+  "simplelang.ph.bad_tag": "Signum invalidum: {0}.",
+  "simplelang.ph.unknown_lang": "Lingua ignota \"{0}\". Vide /lang list.",
+  "simplelang.ph.text_empty": "Textus vacuus est.",
+  "simplelang.ph.text_long": "Hic textus longior est quam {0} litterae.",
+  "simplelang.ph.added": "{0} pro {1} additus est: {2}",
+  "simplelang.ph.updated": "{0} pro {1} emendatus est: {2}",
+  "simplelang.ph.no_text": "{0} nullum textum pro {1} habet.",
+  "simplelang.ph.no_tag": "Nullus est placeholder {0}.",
+  "simplelang.ph.removed_lang": "Textus {0} de {1} ablatus est.",
+  "simplelang.ph.removed_tag": "{0} in omnibus linguis deletus est.",
+  "simplelang.ph.list_empty": "Nondum placeholders sunt. Adde unum cum /lang placeholder add <signum> <lingua> <textus>.",
+  "simplelang.ph.list_head": "Placeholders (ute /lang placeholder list <signum> pro textibus):"
 }

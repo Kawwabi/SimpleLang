@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Jezik lahko izberejo samo igralci.",
   "simplelang.auto.ok": "Vaš jezik zdaj sledi nastavitvam igre ({0}).",
   "simplelang.reload.ok": "Ponovno naloženo {0} datotek(e) jezika.",
-  "simplelang.reload.denied": "Nimate dovoljenja za ponovno nalaganje jezikov."
+  "simplelang.reload.denied": "Nimate dovoljenja za ponovno nalaganje jezikov.",
+  "simplelang.ph.denied": "Za upravljanje placeholders potrebujete dovoljenje simplelang:admin.",
+  "simplelang.ph.bad_tag": "Neveljaven tag: {0}.",
+  "simplelang.ph.unknown_lang": "Neznan jezik „{0}\". Poglejte /lang list.",
+  "simplelang.ph.text_empty": "Tekst je prazen.",
+  "simplelang.ph.text_long": "Ta tekst je daljši od {0} znakov.",
+  "simplelang.ph.added": "Dodano {0} za {1}: {2}",
+  "simplelang.ph.updated": "Posodobljeno {0} za {1}: {2}",
+  "simplelang.ph.no_text": "{0} nima teksta za {1}.",
+  "simplelang.ph.no_tag": "Placeholder {0} ne obstaja.",
+  "simplelang.ph.removed_lang": "Odstranjen je tekst {0} za {1}.",
+  "simplelang.ph.removed_tag": "{0} je izbrisan v vseh jezikih.",
+  "simplelang.ph.list_empty": "Še ni placeholders. Dodajte enega s /lang placeholder add <tag> <jezik> <tekst>.",
+  "simplelang.ph.list_head": "Placeholders (uporabite /lang placeholder list <tag> za tekste):"
 }

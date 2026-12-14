@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Apenas jogadores podem escolher um idioma.",
   "simplelang.auto.ok": "Seu idioma agora segue as configurações do seu jogo ({0}).",
   "simplelang.reload.ok": "{0} arquivo(s) de idioma recarregado(s).",
-  "simplelang.reload.denied": "Você não tem permissão para recarregar os idiomas."
+  "simplelang.reload.denied": "Você não tem permissão para recarregar os idiomas.",
+  "simplelang.ph.denied": "Você precisa da permissão simplelang:admin para gerenciar placeholders.",
+  "simplelang.ph.bad_tag": "Tag inválida: {0}.",
+  "simplelang.ph.unknown_lang": "Idioma desconhecido “{0}”. Veja /lang list.",
+  "simplelang.ph.text_empty": "O texto está vazio.",
+  "simplelang.ph.text_long": "Esse texto tem mais de {0} caracteres.",
+  "simplelang.ph.added": "{0} adicionado para {1}: {2}",
+  "simplelang.ph.updated": "{0} atualizado para {1}: {2}",
+  "simplelang.ph.no_text": "{0} não tem texto para {1}.",
+  "simplelang.ph.no_tag": "Não existe o placeholder {0}.",
+  "simplelang.ph.removed_lang": "Texto de {1} em {0} removido.",
+  "simplelang.ph.removed_tag": "{0} apagado em todos os idiomas.",
+  "simplelang.ph.list_empty": "Ainda não há placeholders. Adicione um com /lang placeholder add <tag> <idioma> <texto>.",
+  "simplelang.ph.list_head": "Placeholders (use /lang placeholder list <tag> para ver os textos):"
 }

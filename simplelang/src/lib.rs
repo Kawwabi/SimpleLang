@@ -1,8 +1,10 @@
 mod bridge;
 mod catalogue;
+mod chat;
 mod host;
 mod ipc;
 mod lang;
+mod placeholders;
 mod state;
 mod storage;
 
@@ -23,14 +25,14 @@ impl Plugin for SimpleLang {
             name: "simplelang".into(),
             version: env!("CARGO_PKG_VERSION").into(),
             authors: vec!["SimpleLang".into()],
-            description: "Per-player language selection with English fallback".into(),
+            description: "Per-player language selection with English fallback, plus server-defined placeholders".into(),
             dependencies: vec![],
             // Needed to read/write the plugin's private data folder.
             permissions: vec!["fs.read.data".into(), "fs.write.data".into()],
         }
     }
 
-    fn on_load(&self, context: Context) -> pumpkin_plugin_api::Result<()> {
+    async fn on_load(&self, context: Context) -> pumpkin_plugin_api::Result<()> {
         let dir = PathBuf::from(context.get_data_folder());
 
         storage::seed_defaults(&dir);
@@ -57,9 +59,13 @@ impl Plugin for SimpleLang {
             st.store.set_aliases(storage::load_aliases(&dir));
             // 3) saved player choices
             st.store.set_prefs(storage::load_prefs(&dir));
+            // 4) admin-defined placeholders
+            st.store
+                .placeholders_mut()
+                .set_all(storage::load_placeholders(&dir));
         }
 
-        // 4) config.json: the server-wide default language. Applied after the languages
+        // 5) config.json: the server-wide default language. Applied after the languages
         // are loaded so names like "portuguese" can be resolved. Logged outside the lock.
         let problems = {
             let config = storage::load_config(&dir);
@@ -84,7 +90,8 @@ impl Plugin for SimpleLang {
         // [F] Server handle for the send/broadcast bridge.
         state::set_server(context.get_server());
 
-        host::register(&context)?;
+        host::register(&context).await?;
+        chat::register(&context);
 
         info!(
             "SimpleLang ready: {} language(s) loaded",
@@ -93,7 +100,7 @@ impl Plugin for SimpleLang {
         Ok(())
     }
 
-    fn handle_ipc_message(
+    async fn handle_ipc_message(
         &self,
         sender: String,
         message: Vec<u8>,

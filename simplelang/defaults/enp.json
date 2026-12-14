@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Nisht bicgu scipon þæt spaeca cysan.",
   "simplelang.auto.ok": "Þin spræc gecyþð nu þin spel-setl ({0}).",
   "simplelang.reload.ok": "{0} spræc-bōcas geondnimen.",
-  "simplelang.reload.denied": "Þu nisht geceaht speca onniman."
+  "simplelang.reload.denied": "Þu nisht geceaht speca onniman.",
+  "simplelang.ph.denied": "You need the simplelang:admin leave to wield steadholders.",
+  "simplelang.ph.bad_tag": "Wrong mark: {0}.",
+  "simplelang.ph.unknown_lang": "Unknown tongue \"{0}\". See /lang list.",
+  "simplelang.ph.text_empty": "The word-hoard is empty.",
+  "simplelang.ph.text_long": "That word-hoard is longer than {0} letters.",
+  "simplelang.ph.added": "Added {0} for {1}: {2}",
+  "simplelang.ph.updated": "Updated {0} for {1}: {2}",
+  "simplelang.ph.no_text": "{0} has no word-hoard for {1}.",
+  "simplelang.ph.no_tag": "There is no steadholder {0}.",
+  "simplelang.ph.removed_lang": "Took out the {0} word-hoard of {1}.",
+  "simplelang.ph.removed_tag": "{0} was taken out in every tongue.",
+  "simplelang.ph.list_empty": "No steadholders yet. Add one with /lang placeholder add <mark> <tongue> <word-hoard>.",
+  "simplelang.ph.list_head": "Steadholders (use /lang placeholder list <mark> for the word-hoards):"
 }

@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "רק שחקנים יכולים לבחור שפה.",
   "simplelang.auto.ok": "השפה שלך עוקבת עכשיו אחר הגדרות המשחק ({0}).",
   "simplelang.reload.ok": "נטענו מחדש {0} קבצי שפה.",
-  "simplelang.reload.denied": "אין לך הרשאה לטעון שפות מחדש."
+  "simplelang.reload.denied": "אין לך הרשאה לטעון שפות מחדש.",
+  "simplelang.ph.denied": "דרושה לך הרשאת simplelang:admin כדי לנהל placeholders.",
+  "simplelang.ph.bad_tag": "תג לא חוקי: {0}.",
+  "simplelang.ph.unknown_lang": "שפה לא מוכרת “{0}”. ראה /lang list.",
+  "simplelang.ph.text_empty": "הטקסט ריק.",
+  "simplelang.ph.text_long": "הטקסט הזה ארוך מ־{0} תווים.",
+  "simplelang.ph.added": "נוסף {0} עבור {1}: {2}",
+  "simplelang.ph.updated": "עודכן {0} עבור {1}: {2}",
+  "simplelang.ph.no_text": "לא קיים טקסט עבור {1} ב־{0}.",
+  "simplelang.ph.no_tag": "אין placeholder בשם {0}.",
+  "simplelang.ph.removed_lang": "הוסר הטקסט {0} של {1}.",
+  "simplelang.ph.removed_tag": "{0} נמחק בכל השפות.",
+  "simplelang.ph.list_empty": "אין עדיין placeholders. הוסף אחד עם /lang placeholder add <תג> <שפה> <טקסט>.",
+  "simplelang.ph.list_head": "Placeholders (השתמש ב־/lang placeholder list <תג> עבור הטקסטים):"
 }

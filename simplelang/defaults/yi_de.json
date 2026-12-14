@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "נאָר שפּילער קענען טהאַנען אַ שפּראַך.",
   "simplelang.auto.ok": "דײַן שפּראַך פֿאָלגט נון די נעמען פֿונעם שפּיל ({0}).",
   "simplelang.reload.ok": "{0} שפּראַך־פֿאַйлען זענען בלעצ־פֿאַרגלײַכט געוואָרן.",
-  "simplelang.reload.denied": "דו האָסט קיין פּערמיסיע נישט צו בלעצ־פֿאַרגלײַכן שפּראַכען."
+  "simplelang.reload.denied": "דו האָסט קיין פּערמיסיע נישט צו בלעצ־פֿאַרגלײַכן שפּראַכען.",
+  "simplelang.ph.denied": "איר דאַרפֿט די simplelang:admin דערלויבעניש צו פֿאַרוואַלטן placeholders.",
+  "simplelang.ph.bad_tag": "אומגילטיקער טעג: {0}.",
+  "simplelang.ph.unknown_lang": "אומבאַקאַנטע שפּראַך \"{0}\". זעט /lang list.",
+  "simplelang.ph.text_empty": "דער טעקסט איז ליידיק.",
+  "simplelang.ph.text_long": "דער טעקסט איז לענגער פֿון {0} צייכנס.",
+  "simplelang.ph.added": "צוגעלייגט {0} פֿאַר {1}: {2}",
+  "simplelang.ph.updated": "דערהײַנטיקט {0} פֿאַר {1}: {2}",
+  "simplelang.ph.no_text": "{0} האָט נישט קיין טעקסט פֿאַר {1}.",
+  "simplelang.ph.no_tag": "נישטאָ קיין placeholder {0}.",
+  "simplelang.ph.removed_lang": "אַראָפּגענומען דעם {0}-טעקסט פֿון {1}.",
+  "simplelang.ph.removed_tag": "{0} איז אויסגעמעקט געוואָרן אין אַלע שפּראַכן.",
+  "simplelang.ph.list_empty": "נאָך נישטאָ קיין placeholders. לייגט צו איינעם מיט /lang placeholder add <טעג> <שפּראַך> <טעקסט>.",
+  "simplelang.ph.list_head": "Placeholders (ניצט /lang placeholder list <טעג> פֿאַר די טעקסטן):"
 }

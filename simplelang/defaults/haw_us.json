@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Nā pāʻani wale nō e hiki ai ke koho ʻōlelo.",
   "simplelang.auto.ok": "E likeʻai nei kou ʻōlelo i kou hōʻano pāʻani ({0}).",
   "simplelang.reload.ok": "Ua lilo hou ʻia {0} papa (āʻike) ʻōlelo.",
-  "simplelang.reload.denied": "ʻAʻohe hāʻawina e hoʻi hou ai i nā ʻōlelo."
+  "simplelang.reload.denied": "ʻAʻohe hāʻawina e hoʻi hou ai i nā ʻōlelo.",
+  "simplelang.ph.denied": "Pono ʻoe i ka ʻae simplelang:admin no ka hoʻoponopono ʻana i nā placeholder.",
+  "simplelang.ph.bad_tag": "Hōʻailona kūpono ʻole: {0}.",
+  "simplelang.ph.unknown_lang": "ʻŌlelo ʻike ʻole \"{0}\". E nānā i /lang list.",
+  "simplelang.ph.text_empty": "He hakahaka ke kikokikona.",
+  "simplelang.ph.text_long": "Ua lōʻihi aʻe kēlā kikokikona ma mua o {0} hua.",
+  "simplelang.ph.added": "Ua hoʻohui ʻia ʻo {0} no {1}: {2}",
+  "simplelang.ph.updated": "Ua hoʻohou ʻia ʻo {0} no {1}: {2}",
+  "simplelang.ph.no_text": "ʻAʻohe kikokikona o {0} no {1}.",
+  "simplelang.ph.no_tag": "ʻAʻohe placeholder {0}.",
+  "simplelang.ph.removed_lang": "Ua wehe ʻia ke kikokikona {0} o {1}.",
+  "simplelang.ph.removed_tag": "Ua holoi ʻia ʻo {0} ma nā ʻōlelo a pau.",
+  "simplelang.ph.list_empty": "ʻAʻohe placeholder i kēia manawa. E hoʻohui me /lang placeholder add <hōʻailona> <ʻōlelo> <kikokikona>.",
+  "simplelang.ph.list_head": "Nā placeholder (e hoʻohana i /lang placeholder list <hōʻailona> no nā kikokikona):"
 }

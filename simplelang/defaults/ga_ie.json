@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Ní féidir le cluichitheoirí amháin theanga a roghnú.",
   "simplelang.auto.ok": "Leanann do theanga do shocruithe cluiche anois ({0}).",
   "simplelang.reload.ok": "Athlódáladh {0} comhad teanga.",
-  "simplelang.reload.denied": "Níl cead agat teangacha a athlódáil."
+  "simplelang.reload.denied": "Níl cead agat teangacha a athlódáil.",
+  "simplelang.ph.denied": "Teastaíonn an cead simplelang:admin uait chun placeholders a bhainistiú.",
+  "simplelang.ph.bad_tag": "Clib neamhbhailí: {0}.",
+  "simplelang.ph.unknown_lang": "Teanga anaithnid \"{0}\". Féach /lang list.",
+  "simplelang.ph.text_empty": "Tá an téacs folamh.",
+  "simplelang.ph.text_long": "Tá an téacs seo níos faide ná {0} carachtar.",
+  "simplelang.ph.added": "Cuireadh {0} leis do {1}: {2}",
+  "simplelang.ph.updated": "Nuashonraíodh {0} do {1}: {2}",
+  "simplelang.ph.no_text": "Níl aon téacs ag {0} do {1}.",
+  "simplelang.ph.no_tag": "Níl aon placeholder {0} ann.",
+  "simplelang.ph.removed_lang": "Baineadh an téacs {0} de {1}.",
+  "simplelang.ph.removed_tag": "Scriosadh {0} i ngach teanga.",
+  "simplelang.ph.list_empty": "Níl aon placeholders ann fós. Cuir ceann leis le /lang placeholder add <clib> <teanga> <téacs>.",
+  "simplelang.ph.list_head": "Placeholders (úsáid /lang placeholder list <clib> do na téacsanna):"
 }

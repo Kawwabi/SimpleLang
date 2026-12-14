@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Det ander kin nen taol kiesse.",
   "simplelang.auto.ok": "Dijn taol volg nu jeuw spelinstellings ({0}).",
   "simplelang.reload.ok": "{0} taolbestandje opnuuj gelaadjen.",
-  "simplelang.reload.denied": "Dij habs kèk veurtaol om taole opnuuj te laode."
+  "simplelang.reload.denied": "Dij habs kèk veurtaol om taole opnuuj te laode.",
+  "simplelang.ph.denied": "Doe höbs de simplelang:admin-permissie nudig om placeholders te behere.",
+  "simplelang.ph.bad_tag": "Óngeljige tag: {0}.",
+  "simplelang.ph.unknown_lang": "Onbekinde taol \"{0}\". Zuuch /lang list.",
+  "simplelang.ph.text_empty": "De teks is laeg.",
+  "simplelang.ph.text_long": "Deze teks is langer es {0} teikes.",
+  "simplelang.ph.added": "{0} toegeveug veur {1}: {2}",
+  "simplelang.ph.updated": "{0} biejgewèrk veur {1}: {2}",
+  "simplelang.ph.no_text": "{0} haet geine teks veur {1}.",
+  "simplelang.ph.no_tag": "D'r is geine placeholder {0}.",
+  "simplelang.ph.removed_lang": "De {0}-teks van {1} is eweggehaold.",
+  "simplelang.ph.removed_tag": "{0} is in jedere taol gewis.",
+  "simplelang.ph.list_empty": "Nog gein placeholders. Veug d'r ein toe mit /lang placeholder add <tag> <taol> <teks>.",
+  "simplelang.ph.list_head": "Placeholders (gebroek /lang placeholder list <tag> veur de tekste):"
 }

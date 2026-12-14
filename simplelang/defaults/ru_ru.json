@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Только игроки могут выбрать язык.",
   "simplelang.auto.ok": "Ваш язык теперь следует настройкам игры ({0}).",
   "simplelang.reload.ok": "Перезагружено файлов языка: {0}.",
-  "simplelang.reload.denied": "У вас нет прав для перезагрузки языков."
+  "simplelang.reload.denied": "У вас нет прав для перезагрузки языков.",
+  "simplelang.ph.denied": "Вам нужно право simplelang:admin для управления плейсхолдерами.",
+  "simplelang.ph.bad_tag": "Неверный тег: {0}.",
+  "simplelang.ph.unknown_lang": "Неизвестный язык «{0}». См. /lang list.",
+  "simplelang.ph.text_empty": "Текст пуст.",
+  "simplelang.ph.text_long": "Этот текст длиннее {0} символов.",
+  "simplelang.ph.added": "{0} для {1} добавлен: {2}",
+  "simplelang.ph.updated": "{0} для {1} обновлён: {2}",
+  "simplelang.ph.no_text": "У {0} нет текста для {1}.",
+  "simplelang.ph.no_tag": "Плейсхолдера {0} не существует.",
+  "simplelang.ph.removed_lang": "Текст {0} для {1} удалён.",
+  "simplelang.ph.removed_tag": "{0} удалён во всех языках.",
+  "simplelang.ph.list_empty": "Плейсхолдеров пока нет. Добавьте один через /lang placeholder add <тег> <язык> <текст>.",
+  "simplelang.ph.list_head": "Плейсхолдеры (используйте /lang placeholder list <тег> для текстов):"
 }

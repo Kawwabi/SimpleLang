@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Domand i gjocjadôrs a pues scuerzi une lenghe.",
   "simplelang.auto.ok": "La tô lenghe cumò e siguis lis toorets dal gjûc ({0}).",
   "simplelang.reload.ok": "Sona risâiât {0} file di lenghe.",
-  "simplelang.reload.denied": "No tu âs permision par risâiâ lis lenghis."
+  "simplelang.reload.denied": "No tu âs permision par risâiâ lis lenghis.",
+  "simplelang.ph.denied": "Ti covente il permès simplelang:admin par gjestî i placeholder.",
+  "simplelang.ph.bad_tag": "Etichete no valide: {0}.",
+  "simplelang.ph.unknown_lang": "Lenghe no cognossude \"{0}\". Viôt /lang list.",
+  "simplelang.ph.text_empty": "Il test al è vueit.",
+  "simplelang.ph.text_long": "Chest test al è plui lunc di {0} caratars.",
+  "simplelang.ph.added": "Zontât {0} par {1}: {2}",
+  "simplelang.ph.updated": "Inzornât {0} par {1}: {2}",
+  "simplelang.ph.no_text": "{0} nol à test par {1}.",
+  "simplelang.ph.no_tag": "Nol esist nissun placeholder {0}.",
+  "simplelang.ph.removed_lang": "Gjavât il test {0} di {1}.",
+  "simplelang.ph.removed_tag": "{0} al è stât eliminât in ogni lenghe.",
+  "simplelang.ph.list_empty": "Ancjemò nissun placeholder. Zontine un cun /lang placeholder add <etichete> <lenghe> <test>.",
+  "simplelang.ph.list_head": "Placeholder (dopre /lang placeholder list <etichete> pai tescj):"
 }

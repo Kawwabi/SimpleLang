@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Sadece oyuncular dil seçebilir.",
   "simplelang.auto.ok": "Diliniz artık oyun ayarlarınızı izliyor ({0}).",
   "simplelang.reload.ok": "{0} dil dosyası yeniden yüklendi.",
-  "simplelang.reload.denied": "Dilleri yeniden yükleme izniniz yok."
+  "simplelang.reload.denied": "Dilleri yeniden yükleme izniniz yok.",
+  "simplelang.ph.denied": "Placeholder'ları yönetmek için simplelang:admin iznine ihtiyacınız var.",
+  "simplelang.ph.bad_tag": "Geçersiz etiket: {0}.",
+  "simplelang.ph.unknown_lang": "Bilinmeyen dil \"{0}\". /lang list'e bakın.",
+  "simplelang.ph.text_empty": "Metin boş.",
+  "simplelang.ph.text_long": "Bu metin {0} karakterden uzun.",
+  "simplelang.ph.added": "{0} {1} için eklendi: {2}",
+  "simplelang.ph.updated": "{0} {1} için güncellendi: {2}",
+  "simplelang.ph.no_text": "{0} için {1} metni yok.",
+  "simplelang.ph.no_tag": "{0} adlı placeholder yok.",
+  "simplelang.ph.removed_lang": "{1} öğesinin {0} metni kaldırıldı.",
+  "simplelang.ph.removed_tag": "{0} her dilde silindi.",
+  "simplelang.ph.list_empty": "Henüz placeholder yok. Eklemek için /lang placeholder add <etiket> <dil> <metin> komutunu kullanın.",
+  "simplelang.ph.list_head": "Placeholders (metinler için /lang placeholder list <etiket> komutunu kullanın):"
 }

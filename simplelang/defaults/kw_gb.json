@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Kowolyssow dewys yth bo.",
   "simplelang.auto.ok": "Ydhel dy yeth dh'agsyow gwelyow hydhel ({0}).",
   "simplelang.reload.ok": "Kerludhyow {0} myskok yeth.",
-  "simplelang.reload.denied": "Nag os permyssyon rag kerludhy ythow."
+  "simplelang.reload.denied": "Nag os permyssyon rag kerludhy ythow.",
+  "simplelang.ph.denied": "Res yw dhis an kummyas simplelang:admin rag dyghtya placeholders.",
+  "simplelang.ph.bad_tag": "Merk drog: {0}.",
+  "simplelang.ph.unknown_lang": "Yeth ankoth \"{0}\". Gwel /lang list.",
+  "simplelang.ph.text_empty": "Gwag yw an tekst.",
+  "simplelang.ph.text_long": "An tekst ma yw hirra es {0} lytherennow.",
+  "simplelang.ph.added": "Keworrys {0} rag {1}: {2}",
+  "simplelang.ph.updated": "Nowedhys {0} rag {1}: {2}",
+  "simplelang.ph.no_text": "{0} nyns eus tekst dhodho rag {1}.",
+  "simplelang.ph.no_tag": "Nyns eus placeholder {0}.",
+  "simplelang.ph.removed_lang": "Diles yw an tekst {0} a {1}.",
+  "simplelang.ph.removed_tag": "Diles yw {0} yn pub yeth.",
+  "simplelang.ph.list_empty": "Nyns eus placeholders hwath. Keworr onan gans /lang placeholder add <merk> <yeth> <tekst>.",
+  "simplelang.ph.list_head": "Placeholders (devnydh /lang placeholder list <merk> rag an tekstow):"
 }

@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "In achiuhque nomanchi nimanqui amohecanica.",
   "simplelang.auto.ok": "Tlen amohecanica nochan tlamatia cahuac in tequiya ({0}).",
   "simplelang.reload.ok": "Amo tlahtōpāhuiti {0} amohecanica pappaitl.",
-  "simplelang.reload.denied": "Mal nictlahtōpāque amohecanica."
+  "simplelang.reload.denied": "Mal nictlahtōpāque amohecanica.",
+  "simplelang.ph.denied": "Tinequi in simplelang:admin tlatlanequiliztli inic tiquinpachoz placeholders.",
+  "simplelang.ph.bad_tag": "Amo cualli machiyotl: {0}.",
+  "simplelang.ph.unknown_lang": "Amo iximachoni tlahtolli \"{0}\". Xiquitta /lang list.",
+  "simplelang.ph.text_empty": "In tlahcuilolli ahtle quipiya.",
+  "simplelang.ph.text_long": "Inin tlahcuilolli ocachi hueyac que {0} tlahcuilolmachiyotl.",
+  "simplelang.ph.added": "Omotlanepano {0} ipampa {1}: {2}",
+  "simplelang.ph.updated": "Omoyancuili {0} ipampa {1}: {2}",
+  "simplelang.ph.no_text": "{0} amo quipiya tlahcuilolli ipampa {1}.",
+  "simplelang.ph.no_tag": "Ahtle placeholder {0}.",
+  "simplelang.ph.removed_lang": "Omopoloh in {0} tlahcuilolli itech {1}.",
+  "simplelang.ph.removed_tag": "{0} omopoloh ipan nochi tlahtolli.",
+  "simplelang.ph.list_empty": "Ayamo onca placeholders. Xictlali ce ica /lang placeholder add <machiyotl> <tlahtolli> <tlahcuilolli>.",
+  "simplelang.ph.list_head": "Placeholders (xiquitta /lang placeholder list <machiyotl> ipampa in tlahcuilolli):"
 }

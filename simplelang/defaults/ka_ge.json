@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "ენის არჩევა მხოლოდ მოთამაშეებს შეუძლიათ.",
   "simplelang.auto.ok": "თქვენი ენა ახლა თამაშის პარამეტრებს მოჰყვება ({0}).",
   "simplelang.reload.ok": "{0} ენის ფაილი(ები) ხელახლა ჩატვირთულაა.",
-  "simplelang.reload.denied": "თქვენ არ გაქვთ უფლება ენების ხელახლა ჩატვირთვისთვის."
+  "simplelang.reload.denied": "თქვენ არ გაქვთ უფლება ენების ხელახლა ჩატვირთვისთვის.",
+  "simplelang.ph.denied": "პლეისჰოლდერების სამართავად გჭირდებათ simplelang:admin ნებართვა.",
+  "simplelang.ph.bad_tag": "არასწორი ტეგი: {0}.",
+  "simplelang.ph.unknown_lang": "უცნობი ენა „{0}\". იხილეთ /lang list.",
+  "simplelang.ph.text_empty": "ტექსტი ცარიელია.",
+  "simplelang.ph.text_long": "ეს ტექსტი {0} სიმბოლოზე გრძელია.",
+  "simplelang.ph.added": "{1}-სთვის დაემატა {0}: {2}",
+  "simplelang.ph.updated": "{1}-სთვის განახლდა {0}: {2}",
+  "simplelang.ph.no_text": "{0}-ს არ აქვს ტექსტი {1}-სთვის.",
+  "simplelang.ph.no_tag": "პლეისჰოლდერი {0} არ არსებობს.",
+  "simplelang.ph.removed_lang": "{1}-ის {0} ტექსტი წაიშალა.",
+  "simplelang.ph.removed_tag": "{0} ყველა ენაში წაიშალა.",
+  "simplelang.ph.list_empty": "პლეისჰოლდერები ჯერ არ არის. დაამატეთ ბრძანებით /lang placeholder add <ტეგი> <ენა> <ტექსტი>.",
+  "simplelang.ph.list_head": "პლეისჰოლდერები (ტექსტებისთვის გამოიყენეთ /lang placeholder list <ტეგი>):"
 }

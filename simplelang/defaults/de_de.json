@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Nur Spieler können eine Sprache wählen.",
   "simplelang.auto.ok": "Deine Sprache folgt jetzt deinen Spieleinstellungen ({0}).",
   "simplelang.reload.ok": "{0} Sprachdatei(en) neu geladen.",
-  "simplelang.reload.denied": "Du hast keine Berechtigung, Sprachen neu zu laden."
+  "simplelang.reload.denied": "Du hast keine Berechtigung, Sprachen neu zu laden.",
+  "simplelang.ph.denied": "Du brauchst die simplelang:admin-Berechtigung, um Platzhalter zu verwalten.",
+  "simplelang.ph.bad_tag": "Ungültiges Tag: {0}.",
+  "simplelang.ph.unknown_lang": "Unbekannte Sprache „{0}“. Siehe /lang list.",
+  "simplelang.ph.text_empty": "Der Text ist leer.",
+  "simplelang.ph.text_long": "Dieser Text ist länger als {0} Zeichen.",
+  "simplelang.ph.added": "{0} für {1} hinzugefügt: {2}",
+  "simplelang.ph.updated": "{0} für {1} aktualisiert: {2}",
+  "simplelang.ph.no_text": "{0} hat keinen Text für {1}.",
+  "simplelang.ph.no_tag": "Es gibt keinen Platzhalter {0}.",
+  "simplelang.ph.removed_lang": "Der {0}-Text von {1} wurde entfernt.",
+  "simplelang.ph.removed_tag": "{0} wurde in jeder Sprache gelöscht.",
+  "simplelang.ph.list_empty": "Noch keine Platzhalter. Füge einen hinzu mit /lang placeholder add <Tag> <Sprache> <Text>.",
+  "simplelang.ph.list_head": "Platzhalter (verwende /lang placeholder list <Tag> für die Texte):"
 }

@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Зөвхөн тоглогчид л хэл сонгох боломжтой.",
   "simplelang.auto.ok": "Таны хэл одоо тоглоомын тохиргоог дагаж байна ({0}).",
   "simplelang.reload.ok": "{0} хэлийн файл(нууд) дахин ачааллаа.",
-  "simplelang.reload.denied": "Хэлүүдийг дахин ачаалах эрх танд байхгүй."
+  "simplelang.reload.denied": "Хэлүүдийг дахин ачаалах эрх танд байхгүй.",
+  "simplelang.ph.denied": "Placeholder удирдахын тулд танд simplelang:admin эрх хэрэгтэй.",
+  "simplelang.ph.bad_tag": "Буруу шошго: {0}.",
+  "simplelang.ph.unknown_lang": "Тодорхойгүй хэл «{0}». /lang list харна уу.",
+  "simplelang.ph.text_empty": "Текст хоосон байна.",
+  "simplelang.ph.text_long": "Энэ текст {0} тэмдэгтээс урт байна.",
+  "simplelang.ph.added": "{1}-д {0} нэмлээ: {2}",
+  "simplelang.ph.updated": "{1}-д {0} шинэчиллээ: {2}",
+  "simplelang.ph.no_text": "{0}-д {1}-ийн текст алга.",
+  "simplelang.ph.no_tag": "{0} placeholder байхгүй байна.",
+  "simplelang.ph.removed_lang": "{1}-ийн {0} текстийг устгалаа.",
+  "simplelang.ph.removed_tag": "{0}-г бүх хэлнээс устгалаа.",
+  "simplelang.ph.list_empty": "Placeholder хараахан алга. /lang placeholder add <шошго> <хэл> <текст>-ээр нэмнэ үү.",
+  "simplelang.ph.list_head": "Placeholders (текстүүдийг харах бол /lang placeholder list <шошго> ашиглана уу):"
 }

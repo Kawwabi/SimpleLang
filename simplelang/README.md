@@ -2,13 +2,13 @@
 
 Per-player language selection for a [Pumpkin](https://pumpkinmc.org) server, with English fallback. Other plugins can use it too.
 
-Built against `pumpkin-plugin-api` 0.2.x (0.2.0+26.3-26.51). Needs Rust 1.85+ and the `wasm32-wasip2` target (`rustup target add wasm32-wasip2`).
+Built against `pumpkin-plugin-api` 0.3.0+26.4-26.70. Needs a current stable Rust with the `wasm32-wasip3` target (`rustup target add wasm32-wasip3`). Pumpkin 0.3 only runs plugins built for `wasm32-wasip3`; a `wasm32-wasip2` build fails to load with a `wasi:io/poll` error.
 
 ## Build and install
 
 ```bash
 cargo build --release
-cp target/wasm32-wasip2/release/simplelang.wasm /path/to/server/plugins/
+cp target/wasm32-wasip3/release/simplelang.wasm /path/to/server/plugins/
 ```
 
 On first start it creates `plugins/simplelang/` (the plugin's data folder) containing:
@@ -19,6 +19,7 @@ On first start it creates `plugins/simplelang/` (the plugin's data folder) conta
 | `seeded.json` | Bookkeeping: lets a plugin update refresh translation files you never touched, without ever overwriting ones you edited. |
 | `aliases.json` | Optional. You create it to add custom `/lang` names (see below). |
 | `config.json` | Server settings: `default_language` and `supported_languages` (see [Server configuration](#server-configuration)). Created on first start. |
+| `placeholders.json` | The placeholders admins define with `/lang placeholder` (tag → language → text). Created when you add the first one; you may edit it by hand, then `/lang reload`. |
 | `players.json` | Each player's explicit choice, including `"auto"` for "follow my game's language". Written automatically. |
 
 Language files are flat `{ "key": "text" }` objects. Placeholders are `{0}`, `{1}`, ...
@@ -33,7 +34,12 @@ Language files are flat `{ "key": "text" }` objects. Placeholders are `{0}`, `{1
 | `/lang list` | Every language that has translations (the hint runs this when clicked) |
 | `/lang <language>` | Choose a language by code (`pt_br`, `pt-BR`) **or by name** (`english`, `portugues`, `deutsch`, `brasil`, `pt`) |
 | `/lang auto` | Follow the game's language setting, even if the server has a different default |
-| `/lang reload` | Re-read `translations/*.json` (permission `simplelang:reload`, console always allowed) |
+| `/lang reload` | Re-read `translations/*.json`, `placeholders.json`, aliases and config (permission `simplelang:reload` or `simplelang:admin`; console always allowed) |
+| `/lang placeholder add <tag> <language> <text>` | Add or replace one language's text of a placeholder (`simplelang:admin`) |
+| `/lang placeholder delete <tag> [language]` | Remove one language of a placeholder, or the whole tag (`simplelang:admin`) |
+| `/lang placeholder list [tag]` | List placeholders, or one tag's texts (`simplelang:admin`) |
+
+Placeholders (`{hello}` that shows a different text per language) are explained in the [main README](../README.md#placeholders).
 
 Which language a player sees: **their `/lang` choice → the server's default language (if you set one) → their game's language setting → English.**
 
@@ -44,7 +50,9 @@ Which language a player sees: **their `/lang` choice → the server's default la
 ```json
 {
   "default_language": "auto",
-  "supported_languages": "all"
+  "supported_languages": "all",
+  "placeholders": { "braces": true, "percent": false, "chat": "off", "commands": true },
+  "ops_can_admin": false
 }
 ```
 
@@ -61,6 +69,13 @@ A fixed default is a starting point, not a lock. Players can still pick another 
 or `/lang auto` to follow their own game's language. Edit the file, then run `/lang reload` (no restart).
 The value is a code or any name `/lang` accepts, and an unknown one is logged and ignored.
 It also applies to plugins that ask SimpleLang for a player's language (`get_lang`, `translate`, `send`, `broadcast`).
+
+### `placeholders` and `ops_can_admin`
+
+`placeholders.braces` (default `true`) enables `{tag}`; `placeholders.percent` (default `false`)
+enables `%tag%`. `chat` is `off` (default), `each_player` or `sender`; `commands` is `true` (expand in `say`, `me`, `msg`, `tell`, `w`, `teammsg`, `tm`, `title`), `false`, or a list of command names. `ops_can_admin` (default `false`) lets full operators (level 4) use
+`/lang placeholder` and `/lang reload` without the `simplelang:admin` permission. Both are optional in
+an existing `config.json`. See the main README's Placeholders section.
 
 ### `supported_languages`
 
@@ -93,7 +108,7 @@ Edit the file, then `/lang reload`.
 
 Unless the server owner limits them with [`supported_languages`](#supported_languages), players can select
 **any Minecraft language** with `/lang`, by code or by name, even when nobody has translated SimpleLang into it: `/lang tlh_aa`, `/lang francais`, `/lang spanish-mexico`.
-129 languages are built in (see `defaults/minecraft_languages.json`).
+146 languages are built in (see `defaults/minecraft_languages.json`).
 
 There are two different things here:
 
@@ -152,38 +167,39 @@ guarantee, register your strings lazily (retry until it succeeds). **Read the ex
 [`simplelang-example/src/lib.rs`](../simplelang-example/src/lib.rs) is a complete, heavily
 commented plugin doing exactly this.
 
-Note: `ipc::send_ipc_message` returns a nested `Result<Result<Vec<u8>, String>, ()>`: the outer error means the call never reached the plugin, the inner one is the plugin's own reply.
+Note: `ipc::send_ipc_message` is `async` (take owned `String` and `Vec<u8>` arguments and `.await` it) and returns a nested `Result<Result<Vec<u8>, String>, ()>`: the outer error means the call never reached the plugin, the inner one is the plugin's own reply.
 
 ```rust
 use pumpkin_plugin_api::{Player, ipc};
 use serde_json::{Value, json};
 
-/// Register your strings once, in on_load. Keys become "<namespace>.<key>".
-pub fn register_strings() {
+/// Register your strings in on_load. Keys become "<namespace>.<key>".
+pub async fn register_strings() {
     let req = json!({
         "op": "register", "namespace": "myplugin", "lang": "en_us",
         "entries": { "welcome": "Welcome, {0}!" }
     });
-    let _ = ipc::send_ipc_message("simplelang", &serde_json::to_vec(&req).unwrap());
+    let _ = ipc::send_ipc_message("simplelang".to_string(), serde_json::to_vec(&req).unwrap()).await;
     // repeat with "lang": "de_de", ... or just ship translations/*.json entries on disk
 }
 
 /// Translate for a specific player.
-pub fn tr(player: &Player, key: &str, args: &[&str]) -> String {
+pub async fn tr(player: &Player, key: &str, args: &[&str]) -> String {
     let req = json!({
         "op": "translate", "key": key, "args": args,
         "player": format!("{:?}", player.get_id()),
         "client_locale": format!("{:?}", player.get_locale()),
     });
-    ipc::send_ipc_message("simplelang", &serde_json::to_vec(&req).unwrap())
-        .ok()                      // outer Result: did the call reach SimpleLang?
+    ipc::send_ipc_message("simplelang".to_string(), serde_json::to_vec(&req).unwrap())
+        .await
+        .ok()                         // outer Result: did the call reach SimpleLang?
         .and_then(|reply| reply.ok()) // inner Result: SimpleLang's own reply
         .and_then(|bytes| serde_json::from_slice::<Value>(&bytes).ok())
         .and_then(|v| v["text"].as_str().map(String::from))
         .unwrap_or_else(|| key.to_string())
 }
 
-// player.send_system_message(TextComponent::text(&tr(&player, "myplugin.welcome", &["Steve"])), false);
+// player.send_system_message(TextComponent::text(&tr(&player, "myplugin.welcome", &["Steve"]).await), false);
 ```
 
 ### The send bridge
@@ -191,36 +207,43 @@ pub fn tr(player: &Player, key: &str, args: &[&str]) -> String {
 Instead of translating and delivering yourself, ask SimpleLang to do both:
 
 ```rust
-fn send(to: &str, key: &str, args: &[&str], channel: &str) {
+async fn send(to: &str, key: &str, args: &[&str], channel: &str) {
     let req = json!({ "op": "send", "to": to, "key": key, "args": args, "channel": channel });
-    let _ = ipc::send_ipc_message("simplelang", &serde_json::to_vec(&req).unwrap());
+    let _ = ipc::send_ipc_message("simplelang".to_string(), serde_json::to_vec(&req).unwrap()).await;
 }
 
-send("Steve", "myplugin.welcome", &["Steve"], "chat");        // chat (default)
-send("Steve", "myplugin.low_hp", &[], "actionbar");           // above the hotbar
+async fn demo2() {
+    send("Steve", "myplugin.welcome", &["Steve"], "chat").await;     // chat (default)
+    send("Steve", "myplugin.low_hp", &[], "actionbar").await;       // above the hotbar
 
-// everyone online, each in their own language:
-let req = json!({ "op": "broadcast", "key": "myplugin.restart", "args": ["5"], "channel": "title",
-                  "subtitle_key": "myplugin.restart_sub" });
+    // everyone online, each in their own language:
+    let req = json!({ "op": "broadcast", "key": "myplugin.restart", "args": ["5"], "channel": "title",
+                      "subtitle_key": "myplugin.restart_sub" });
+    let _ = ipc::send_ipc_message("simplelang".to_string(), serde_json::to_vec(&req).unwrap()).await;
+}
 ```
 
 `send` replies `{"ok":false,"error":"player not online"}` if the name isn't online; `broadcast` replies `{"ok":true,"delivered":N}`.
 Messages are plain text for now (no JSON/tellraw components).
 `args` must be JSON strings (`["5"]`, not `[5]`), or the request is rejected.
 
+`send` and `broadcast` take free `"text"` instead of `"key"` for text that isn't in a language file (an NPC's dialogue, say): SimpleLang fills in the server's placeholders and `{0}`... for each player. `format` returns that finished string instead. See [Showing admin-written text](../README.md#showing-admin-written-text-from-your-plugin).
+
 Other ops: `get_lang` (which language would this player see), `languages` (list codes). You can also pass `"lang": "de_de"` to `translate` to force a language.
 `register` for the reserved `simplelang` namespace is rejected.
 
 ## Limits
 
-- **Vanilla and third-party messages are not intercepted.** SimpleLang translates strings that go through it: its own `/lang` output and any plugin that calls it (including via the send bridge). Pumpkin's plugin API has no hook that lets a plugin rewrite arbitrary outgoing chat per viewer.
+- **Vanilla and third-party output is not intercepted in general.** SimpleLang translates strings that go through it: its own `/lang` output and any plugin that calls it (including via the send bridge). Pumpkin 0.3's plugin API has no hook that lets a plugin rewrite arbitrary outgoing messages per viewer.
+- **Placeholders are the partial exception:** a few vanilla commands (`say`, `me`, `msg`, `tell`, `w`, `teammsg`, `tm`, `title`) and, if you turn it on, player chat can expand `{tags}`. `/msg`, `/tell` and `/w` use the reader's language; `/say`, `/me` and `/title` use the typist's, and chat can be per player. See the [main README](../README.md#placeholders).
 - Broadcast events (e.g. the join message) carry a single text for everyone, so they can't be per-viewer either.
-- Tab-completion for `/lang <code>` isn't wired up.
+- Tab-completion for `/lang <code>` and for placeholder tags isn't wired up.
 
 ## Tests
 
-The pure logic (fallback chain, placeholders, precedence) has unit tests and needs no wasm toolchain:
+The logic (fallback chain, placeholders, precedence, config parsing, IPC requests) has unit tests that run natively, with no wasm toolchain. The project builds for `wasm32-wasip3` by default, so run the tests for your own machine's target:
 
 ```bash
-rustc --edition 2024 --test src/lang.rs -o /tmp/lang_tests && /tmp/lang_tests
+cd simplelang
+cargo test --target "$(rustc -vV | sed -n 's/^host: //p')"
 ```

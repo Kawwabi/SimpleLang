@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Dušše spievllimat vuođđut gii gielddav.",
   "simplelang.auto.ok": "Duh gieldda vuordá dál spievllamehtttuid ({0}).",
   "simplelang.reload.ok": "Ođđasit lahkan {0} gielddafuolahat.",
-  "simplelang.reload.denied": "Don ii vuit ođđasit dahkat gielddaid."
+  "simplelang.reload.denied": "Don ii vuit ođđasit dahkat gielddaid.",
+  "simplelang.ph.denied": "Don dárbbašat simplelang:admin-lobi hálddašit placeholders.",
+  "simplelang.ph.bad_tag": "Gustohis mearka: {0}.",
+  "simplelang.ph.unknown_lang": "Amas giella \"{0}\". Geahča /lang list.",
+  "simplelang.ph.text_empty": "Teaksta lea guoros.",
+  "simplelang.ph.text_long": "Dat teaksta lea guhkit go {0} mearkka.",
+  "simplelang.ph.added": "Lasihuvvon {0} gillii {1}: {2}",
+  "simplelang.ph.updated": "Ođasmahttojuvvon {0} gillii {1}: {2}",
+  "simplelang.ph.no_text": "{0}:s ii leat teaksta gillii {1}.",
+  "simplelang.ph.no_tag": "Ii gávdno placeholder {0}.",
+  "simplelang.ph.removed_lang": "Sihkkojuvvon {0}-teaksta {1}:s.",
+  "simplelang.ph.removed_tag": "{0} lea sihkkojuvvon juohke gielas.",
+  "simplelang.ph.list_empty": "Eai leat vel placeholders. Lasit ovtta /lang placeholder add <mearka> <giella> <teaksta> bokte.",
+  "simplelang.ph.list_head": "Placeholders (geavat /lang placeholder list <mearka> teavsttaide):"
 }

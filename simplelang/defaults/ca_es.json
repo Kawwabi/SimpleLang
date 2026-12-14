@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Només els jugadors poden triar un idioma.",
   "simplelang.auto.ok": "El teu idioma ara segueix la configuració del joc ({0}).",
   "simplelang.reload.ok": "S'han tornat a carregar {0} fitxer(s) d'idioma.",
-  "simplelang.reload.denied": "No tens permís per tornar a carregar els idiomes."
+  "simplelang.reload.denied": "No tens permís per tornar a carregar els idiomes.",
+  "simplelang.ph.denied": "Necessiteu el permís simplelang:admin per gestionar placeholders.",
+  "simplelang.ph.bad_tag": "Etiqueta no vàlida: {0}.",
+  "simplelang.ph.unknown_lang": "Idioma desconegut «{0}». Consulteu /lang list.",
+  "simplelang.ph.text_empty": "El text és buit.",
+  "simplelang.ph.text_long": "Aquest text té més de {0} caràcters.",
+  "simplelang.ph.added": "Afegit {0} per {1}: {2}",
+  "simplelang.ph.updated": "Actualitzat {0} per {1}: {2}",
+  "simplelang.ph.no_text": "{0} no té text per {1}.",
+  "simplelang.ph.no_tag": "No existeix cap placeholder {0}.",
+  "simplelang.ph.removed_lang": "S'ha eliminat el text {0} de {1}.",
+  "simplelang.ph.removed_tag": "{0} s'ha esborrat en tots els idiomes.",
+  "simplelang.ph.list_empty": "Encara no hi ha placeholders. Afegiu-ne un amb /lang placeholder add <etiqueta> <idioma> <text>.",
+  "simplelang.ph.list_head": "Placeholders (useu /lang placeholder list <etiqueta> per als textos):"
 }

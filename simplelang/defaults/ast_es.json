@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Namái los xugadores pueden escoyer una llingua.",
   "simplelang.auto.ok": "La to llingua agora sigue los to axustes de xuegu ({0}).",
   "simplelang.reload.ok": "Se recargaron {0} ficheru(s) de llingua.",
-  "simplelang.reload.denied": "Nun tienes permisu pa recargar llingües."
+  "simplelang.reload.denied": "Nun tienes permisu pa recargar llingües.",
+  "simplelang.ph.denied": "Necesites el permisu simplelang:admin pa xestionar marcadores.",
+  "simplelang.ph.bad_tag": "Etiqueta inválida: {0}.",
+  "simplelang.ph.unknown_lang": "Llingua desconocida «{0}». Mira /lang list.",
+  "simplelang.ph.text_empty": "El testu ta vacíu.",
+  "simplelang.ph.text_long": "Esi testu ye más llargo de {0} carauteres.",
+  "simplelang.ph.added": "Amestáu {0} pa {1}: {2}",
+  "simplelang.ph.updated": "Actualizáu {0} pa {1}: {2}",
+  "simplelang.ph.no_text": "{0} nun tien testu pa {1}.",
+  "simplelang.ph.no_tag": "Nun hai nengún marcador {0}.",
+  "simplelang.ph.removed_lang": "Esanicióse'l testu {0} de {1}.",
+  "simplelang.ph.removed_tag": "{0} desaniciáu en toles llingües.",
+  "simplelang.ph.list_empty": "Entá nun hai marcadores. Amesta unu con /lang placeholder add <etiqueta> <llingua> <testu>.",
+  "simplelang.ph.list_head": "Marcadores (usa /lang placeholder list <etiqueta> pa los testos):"
 }

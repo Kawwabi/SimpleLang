@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Naanị ndị na-ama egwuregwu nwere ike ịhọrọ asụsụ.",
   "simplelang.auto.ok": "Asụsụ gị ugbu a na-ejide n'ajụ aghụghụ ihicha egwuregwu gị ({0}).",
   "simplelang.reload.ok": "E wedara {0} faịlụ asụsụ ọzọ.",
-  "simplelang.reload.denied": "Ị nweghị ikike ịweta asụsụ ọzọ."
+  "simplelang.reload.denied": "Ị nweghị ikike ịweta asụsụ ọzọ.",
+  "simplelang.ph.denied": "Ị chọrọ ikike simplelang:admin iji jikwaa placeholders.",
+  "simplelang.ph.bad_tag": "Mkpa akara adịghị mma: {0}.",
+  "simplelang.ph.unknown_lang": "Asụsụ amaghị \"{0}\". Hụ /lang list.",
+  "simplelang.ph.text_empty": "Ederede tọgbọ chakoo.",
+  "simplelang.ph.text_long": "Ederede ahụ karịrị mkpụrụedemede {0}.",
+  "simplelang.ph.added": "Etinyere {0} maka {1}: {2}",
+  "simplelang.ph.updated": "Emelitere {0} maka {1}: {2}",
+  "simplelang.ph.no_text": "{0} enweghị ederede maka {1}.",
+  "simplelang.ph.no_tag": "Enweghị placeholder {0}.",
+  "simplelang.ph.removed_lang": "Ewepụla ederede {0} nke {1}.",
+  "simplelang.ph.removed_tag": "Ehichapụla {0} n'asụsụ niile.",
+  "simplelang.ph.list_empty": "Enweghị placeholders ugbu a. Tinye otu na /lang placeholder add <akara> <asụsụ> <ederede>.",
+  "simplelang.ph.list_head": "Placeholders (jiri /lang placeholder list <akara> maka ederede):"
 }

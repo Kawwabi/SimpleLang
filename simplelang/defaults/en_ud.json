@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "˙ǝƃɐnƃuɐl ɐ ǝsooɥɔ uɐɔ sɹǝʎɐld ʎluO",
   "simplelang.auto.ok": "˙({0}) sƃuᴉʇʇǝs ǝɯɐƃ ɹnoʎ sʍolloɟ ʍou ǝƃɐnƃuɐl ɹno⅄",
   "simplelang.reload.ok": "˙(s)ǝlᴉɟ ǝƃɐnƃuɐl {0} pǝpɐolǝᴚ",
-  "simplelang.reload.denied": "˙sǝƃɐnƃuɐl pɐolǝɹ oʇ uoᴉssᴉɯɹǝd ǝʌɐɥ ʇ,uop no⅄"
+  "simplelang.reload.denied": "˙sǝƃɐnƃuɐl pɐolǝɹ oʇ uoᴉssᴉɯɹǝd ǝʌɐɥ ʇ,uop no⅄",
+  "simplelang.ph.denied": "˙sɹǝploɥǝɔɐld ǝƃɐuɐɯ oʇ uoᴉssᴉɯɹǝd simplelang:admin ǝɥʇ pǝǝu no⅄",
+  "simplelang.ph.bad_tag": "˙{0} :ƃɐʇ pᴉlɐʌuI",
+  "simplelang.ph.unknown_lang": "˙/lang list ǝǝS ˙„{0}„ ǝƃɐnƃuɐl uʍouʞu∩",
+  "simplelang.ph.text_empty": "˙ʎʇdɯǝ sᴉ ʇxǝʇ ǝɥ┴",
+  "simplelang.ph.text_long": "˙sɹǝʇɔɐɹɐɥɔ {0} uɐɥʇ ɹǝƃuol sᴉ ʇxǝʇ ʇɐɥ┴",
+  "simplelang.ph.added": "{2} :{1} ɹoɟ {0} pǝpp∀",
+  "simplelang.ph.updated": "{2} :{1} ɹoɟ {0} pǝʇɐpd∩",
+  "simplelang.ph.no_text": "˙{1} ɹoɟ ʇxǝʇ ou sɐɥ {0}",
+  "simplelang.ph.no_tag": "˙{0} ɹǝploɥǝɔɐld ou sᴉ ǝɹǝɥ┴",
+  "simplelang.ph.removed_lang": "˙{1} ɟo ʇxǝʇ {0} ǝɥʇ pǝʌoɯǝᴚ",
+  "simplelang.ph.removed_tag": "˙ǝƃɐnƃuɐl ʎɹǝʌǝ uᴉ {0} pǝʇǝlǝp",
+  "simplelang.ph.list_empty": "˙<ʇxǝʇ> <ǝƃɐnƃuɐl> <ƃɐʇ> /lang placeholder add ɥʇᴉʍ ǝuo pp∀ ˙ʇǝʎ sɹǝploɥǝɔɐld oN",
+  "simplelang.ph.list_head": ":(sʇxǝʇ ǝɥʇ ɹoɟ <ƃɐʇ> /lang placeholder list ǝsn) sɹǝploɥǝɔɐlԀ"
 }

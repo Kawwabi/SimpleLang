@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Alleen sjpèëlere kune ’n taal kieze.",
   "simplelang.auto.ok": "Je taal sjteek nu op je sjpèel-instellinge ({0}).",
   "simplelang.reload.ok": "{0} taalbestand(en) weer gelaeje.",
-  "simplelang.reload.denied": "Jij haats keni macht um talen weer te laoge."
+  "simplelang.reload.denied": "Jij haats keni macht um talen weer te laoge.",
+  "simplelang.ph.denied": "Ge het de simplelang:admin-permissie nodig om placeholders te behere.",
+  "simplelang.ph.bad_tag": "Ongeldige tag: {0}.",
+  "simplelang.ph.unknown_lang": "Onbekend taal \"{0}\". Kiek bij /lang list.",
+  "simplelang.ph.text_empty": "De tekst is leeg.",
+  "simplelang.ph.text_long": "Dieje tekst is langer dan {0} tekens.",
+  "simplelang.ph.added": "{0} toegevoegd veur {1}: {2}",
+  "simplelang.ph.updated": "{0} bijgewerkt veur {1}: {2}",
+  "simplelang.ph.no_text": "{0} het geen tekst veur {1}.",
+  "simplelang.ph.no_tag": "D'r is geen placeholder {0}.",
+  "simplelang.ph.removed_lang": "De {0}-tekst van {1} is weggehaald.",
+  "simplelang.ph.removed_tag": "{0} is in elke taal weggehaald.",
+  "simplelang.ph.list_empty": "Nog geen placeholders. Voeg d'r een toe mee /lang placeholder add <tag> <taal> <tekst>.",
+  "simplelang.ph.list_head": "Placeholders (gebruk /lang placeholder list <tag> veur de tekste):"
 }

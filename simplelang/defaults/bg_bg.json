@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Само играчите могат да избират език.",
   "simplelang.auto.ok": "Езикът ви вече следва настройките на играта ({0}).",
   "simplelang.reload.ok": "Презаредени езикови файлове: {0}.",
-  "simplelang.reload.denied": "Нямате право да презареждате езиците."
+  "simplelang.reload.denied": "Нямате право да презареждате езиците.",
+  "simplelang.ph.denied": "Трябва ви разрешението simplelang:admin, за да управлявате placeholders.",
+  "simplelang.ph.bad_tag": "Невалиден таг: {0}.",
+  "simplelang.ph.unknown_lang": "Непознат език „{0}“. Вижте /lang list.",
+  "simplelang.ph.text_empty": "Текстът е празен.",
+  "simplelang.ph.text_long": "Този текст е по-дълъг от {0} символа.",
+  "simplelang.ph.added": "Добавено {0} за {1}: {2}",
+  "simplelang.ph.updated": "Актуализирано {0} за {1}: {2}",
+  "simplelang.ph.no_text": "{0} няма текст за {1}.",
+  "simplelang.ph.no_tag": "Няма placeholder {0}.",
+  "simplelang.ph.removed_lang": "Премахнат е {0} текстът на {1}.",
+  "simplelang.ph.removed_tag": "{0} е изтрит на всички езици.",
+  "simplelang.ph.list_empty": "Няма placeholders още. Добавете един с /lang placeholder add <таг> <език> <текст>.",
+  "simplelang.ph.list_head": "Placeholders (използвайте /lang placeholder list <таг> за текстовете):"
 }

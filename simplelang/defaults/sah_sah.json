@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Оонньуур эрэ тылы ылары кыаһаллар.",
   "simplelang.auto.ok": "Эһиги тылыгытын ол сытыы оонньуу фермоһууттаргар сөбүлүүс ({0}).",
   "simplelang.reload.ok": "{0} тыл талба(тара) табыллан биллэн кэтилиннэ.",
-  "simplelang.reload.denied": "Эһиги тыллары табыллан биллэриигитин дириэмэйдээхпит."
+  "simplelang.reload.denied": "Эһиги тыллары табыллан биллэриигитин дириэмэйдээхпит.",
+  "simplelang.ph.denied": "Плейсхолдердары салайарга simplelang:admin көҥүл наада.",
+  "simplelang.ph.bad_tag": "Сыыһа бэлиэ: {0}.",
+  "simplelang.ph.unknown_lang": "Биллибэт тыл «{0}». /lang list көр.",
+  "simplelang.ph.text_empty": "Тиэкис кураанах.",
+  "simplelang.ph.text_long": "Бу тиэкис {0} буукубатан уһун.",
+  "simplelang.ph.added": "{1} иһин {0} эбилиннэ: {2}",
+  "simplelang.ph.updated": "{1} иһин {0} саҥардылынна: {2}",
+  "simplelang.ph.no_text": "{0} {1} иһин тиэкиһэ суох.",
+  "simplelang.ph.no_tag": "{0} плейсхолдер суох.",
+  "simplelang.ph.removed_lang": "{1} {0} тиэкиһэ сотулунна.",
+  "simplelang.ph.removed_tag": "{0} бары тылларга сотулунна.",
+  "simplelang.ph.list_empty": "Плейсхолдердар суохтар. /lang placeholder add <бэлиэ> <тыл> <тиэкис> көмөтүнэн эп.",
+  "simplelang.ph.list_head": "Плейсхолдердар (тиэкистэри көрөргө /lang placeholder list <бэлиэ> туһан):"
 }

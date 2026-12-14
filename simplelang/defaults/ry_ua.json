@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Тылько игроки можуть обрать язык.",
   "simplelang.auto.ok": "Ваш язык мать наслухує настройкы иры ({0}).",
   "simplelang.reload.ok": "Знова зарене {0} файл(ы) языка.",
-  "simplelang.reload.denied": "Не маєте права знова зарити языкы."
+  "simplelang.reload.denied": "Не маєте права знова зарити языкы.",
+  "simplelang.ph.denied": "Вам потребне поволїня simplelang:admin про справованя плейсхолдерів.",
+  "simplelang.ph.bad_tag": "Неплатный тег: {0}.",
+  "simplelang.ph.unknown_lang": "Невідомый язык «{0}». Посмотьте /lang list.",
+  "simplelang.ph.text_empty": "Текст є порожнїй.",
+  "simplelang.ph.text_long": "Тот текст є довшый як {0} знаків.",
+  "simplelang.ph.added": "Придано {0} про {1}: {2}",
+  "simplelang.ph.updated": "Обновлено {0} про {1}: {2}",
+  "simplelang.ph.no_text": "{0} не мать тексту про {1}.",
+  "simplelang.ph.no_tag": "Плейсхолдер {0} не екзістує.",
+  "simplelang.ph.removed_lang": "Одстранїный текст {0} про {1}.",
+  "simplelang.ph.removed_tag": "{0} змазано во вшыткых языках.",
+  "simplelang.ph.list_empty": "Іщі не суть плейсхолдеры. Придайте єден через /lang placeholder add <тег> <язык> <текст>.",
+  "simplelang.ph.list_head": "Плейсхолдеры (употребяйте /lang placeholder list <тег> про тексты):"
 }

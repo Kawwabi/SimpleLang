@@ -64,7 +64,7 @@ jobs:
         if: steps.check.outputs.update == 'true'
         uses: dtolnay/rust-toolchain@stable
         with:
-          targets: wasm32-wasip2
+          targets: wasm32-wasip3
 
       - name: Point both plugins at the new release, bump versions and build
         if: steps.check.outputs.update == 'true'
@@ -92,7 +92,11 @@ jobs:
           echo "versions=${versions%, }" >> "$GITHUB_OUTPUT"
           for crate in simplelang simplelang-example; do
             echo "::group::Build $crate"
-            ( cd "$crate" && cargo update -p pumpkin-plugin-api && cargo build --release ) || ok=false
+            if ! ( cd "$crate" && cargo update -p pumpkin-plugin-api && cargo build --release ) 2>&1 | tee "$RUNNER_TEMP/build-$crate.log"; then
+              ok=false
+              # keep the compiler errors (not the download noise) for the pull request
+              { echo "### $crate"; grep -E '^(error|warning: unused)' -A8 "$RUNNER_TEMP/build-$crate.log" | head -n 60; } >> "$RUNNER_TEMP/build-errors.txt"
+            fi
             echo "::endgroup::"
           done
           echo "ok=$ok" >> "$GITHUB_OUTPUT"
@@ -131,13 +135,39 @@ jobs:
 
           _Opened by the \`Track Pumpkin releases\` workflow._"
 
+          if [ "$BUILD_OK" != "true" ] && [ -s "$RUNNER_TEMP/build-errors.txt" ]; then
+            ERRS=$(head -c 6000 "$RUNNER_TEMP/build-errors.txt")
+            BODY="$BODY
+
+          <details><summary>Compiler errors (first lines)</summary>
+
+          \`\`\`
+          $ERRS
+          \`\`\`
+          </details>"
+          fi
+
           BASE=$(gh repo view --json defaultBranchRef --jq .defaultBranchRef.name)
           EXISTING=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number // empty')
+          TITLE="Update Pumpkin API to $LATEST"
+          set +e
           if [ -n "$EXISTING" ]; then
-            gh pr edit "$EXISTING" --title "Update Pumpkin API to $LATEST" --body "$BODY"
+            gh pr edit "$EXISTING" --title "$TITLE" --body "$BODY"
+            RC=$?
             if [ "$BUILD_OK" = "true" ]; then gh pr ready "$EXISTING" || true; else gh pr ready "$EXISTING" --undo || true; fi
           elif [ "$BUILD_OK" = "true" ]; then
-            gh pr create --base "$BASE" --head "$BRANCH" --title "Update Pumpkin API to $LATEST" --body "$BODY"
+            gh pr create --base "$BASE" --head "$BRANCH" --title "$TITLE" --body "$BODY"
+            RC=$?
           else
-            gh pr create --draft --base "$BASE" --head "$BRANCH" --title "Update Pumpkin API to $LATEST" --body "$BODY"
+            gh pr create --draft --base "$BASE" --head "$BRANCH" --title "$TITLE" --body "$BODY"
+            RC=$?
+          fi
+          set -e
+
+          if [ "$RC" -ne 0 ]; then
+            COMPARE="https://github.com/${GITHUB_REPOSITORY}/compare/${BASE}...${BRANCH}?expand=1"
+            MSG="The branch $BRANCH was pushed, but the pull request could not be created. Open it yourself: $COMPARE . To let this workflow do it next time: Settings > Actions > General > Workflow permissions > tick \"Allow GitHub Actions to create and approve pull requests\"."
+            echo "::error::$MSG"
+            { echo "## Pull request not created"; echo; echo "$MSG"; } >> "$GITHUB_STEP_SUMMARY"
+            exit 1
           fi

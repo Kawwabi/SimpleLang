@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "ແມ່ນພຽງແຕ່ຜູ້ຫຼິ້ນເທົ່ານັ້ນທີ່ເລືອກພາສາໄດ້.",
   "simplelang.auto.ok": "ພາສາຂອງທ່ານດຽວນີ້ຕິດຕາມການຕັ້ງຄ່າເກມຂອງທ່ານ ({0}).",
   "simplelang.reload.ok": "ໂຫຼດ {0} ໄຟລ໌ພາສາໃໝ່.",
-  "simplelang.reload.denied": "ທ່ານບໍ່ມີສິດໂຫຼດພາສາໃໝ່."
+  "simplelang.reload.denied": "ທ່ານບໍ່ມີສິດໂຫຼດພາສາໃໝ່.",
+  "simplelang.ph.denied": "ທ່ານຕ້ອງການສິດ simplelang:admin ເພື່ອຈັດການ placeholders.",
+  "simplelang.ph.bad_tag": "ແທັກບໍ່ຖືກຕ້ອງ: {0}.",
+  "simplelang.ph.unknown_lang": "ພາສາບໍ່ຮູ້ຈັກ \"{0}\". ເບິ່ງ /lang list.",
+  "simplelang.ph.text_empty": "ຂໍ້ຄວາມວ່າງເປົ່າ.",
+  "simplelang.ph.text_long": "ຂໍ້ຄວາມນີ້ຍາວກວ່າ {0} ຕົວອັກສອນ.",
+  "simplelang.ph.added": "ເພີ່ມ {0} ສຳລັບ {1} ແລ້ວ: {2}",
+  "simplelang.ph.updated": "ອັບເດດ {0} ສຳລັບ {1} ແລ້ວ: {2}",
+  "simplelang.ph.no_text": "{0} ບໍ່ມີຂໍ້ຄວາມສຳລັບ {1}.",
+  "simplelang.ph.no_tag": "ບໍ່ມີ placeholder {0}.",
+  "simplelang.ph.removed_lang": "ລຶບຂໍ້ຄວາມ {0} ຂອງ {1} ແລ້ວ.",
+  "simplelang.ph.removed_tag": "ລຶບ {0} ໃນທຸກພາສາແລ້ວ.",
+  "simplelang.ph.list_empty": "ຍັງບໍ່ມີ placeholders ເທື່ອ. ເພີ່ມດ້ວຍ /lang placeholder add <ແທັກ> <ພາສາ> <ຂໍ້ຄວາມ>.",
+  "simplelang.ph.list_head": "Placeholders (ໃຊ້ /lang placeholder list <ແທັກ> ສຳລັບຂໍ້ຄວາມ):"
 }

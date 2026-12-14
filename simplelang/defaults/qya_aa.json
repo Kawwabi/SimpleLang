@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Laimi cendí amma melmë isilyat.",
   "simplelang.auto.ok": "Melmëa nú lindala línë limëra ({0}).",
   "simplelang.reload.ok": "Alya-lyanya {0} pelimwarwi melma.",
-  "simplelang.reload.denied": "Alca minalya alya-lyanya lmëli."
+  "simplelang.reload.denied": "Alca minalya alya-lyanya lmëli.",
+  "simplelang.ph.denied": "Mauya tyen simplelang:admin lertë ter i placeholders.",
+  "simplelang.ph.bad_tag": "Úmara téma: {0}.",
+  "simplelang.ph.unknown_lang": "Úsintë lambë \"{0}\". Ceno /lang list.",
+  "simplelang.ph.text_empty": "I quettar ná lusta.",
+  "simplelang.ph.text_long": "Tana quettar ná anda lá {0} tengwar.",
+  "simplelang.ph.added": "Antanë {0} an {1}: {2}",
+  "simplelang.ph.updated": "Vinyanë {0} an {1}: {2}",
+  "simplelang.ph.no_text": "{0} lá samë quettar an {1}.",
+  "simplelang.ph.no_tag": "Ui placeholder {0} ëa.",
+  "simplelang.ph.removed_lang": "Hehtanë i {0} quettar {1}-o.",
+  "simplelang.ph.removed_tag": "{0} vanwa ilya lambissen.",
+  "simplelang.ph.list_empty": "Lá ëar placeholders tenna. Anta minë /lang placeholder add <téma> <lambë> <quettar>.",
+  "simplelang.ph.list_head": "Placeholders (yuhta /lang placeholder list <téma> i quettaron):"
 }

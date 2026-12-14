@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Nur ludantoj povas elekti lingvon.",
   "simplelang.auto.ok": "Via lingvo nun sekvas viajn ludajn agordojn ({0}).",
   "simplelang.reload.ok": "Reŝarĝis {0} lingvodosierojn.",
-  "simplelang.reload.denied": "Vi ne havas permeson reŝarĝi lingvojn."
+  "simplelang.reload.denied": "Vi ne havas permeson reŝarĝi lingvojn.",
+  "simplelang.ph.denied": "Vi bezonas la simplelang:admin-permeson por administradi placeholders.",
+  "simplelang.ph.bad_tag": "Nevalida etikedo: {0}.",
+  "simplelang.ph.unknown_lang": "Nekonata lingvo \"{0}\". Vidu /lang list.",
+  "simplelang.ph.text_empty": "La teksto estas malplena.",
+  "simplelang.ph.text_long": "Tiu teksto estas pli longa ol {0} signoj.",
+  "simplelang.ph.added": "Aldonita {0} por {1}: {2}",
+  "simplelang.ph.updated": "Ĝisdatigita {0} por {1}: {2}",
+  "simplelang.ph.no_text": "{0} ne havas tekston por {1}.",
+  "simplelang.ph.no_tag": "Ne ekzistas placeholder {0}.",
+  "simplelang.ph.removed_lang": "La {0} teksto de {1} estis forigita.",
+  "simplelang.ph.removed_tag": "{0} estis forigita en ĉiuj lingvoj.",
+  "simplelang.ph.list_empty": "Ankoraŭ ne ekzistas placeholders. Aldonu unu per /lang placeholder add <etikedo> <lingvo> <teksto>.",
+  "simplelang.ph.list_head": "Placeholders (uzu /lang placeholder list <etikedo> por la tekstoj):"
 }

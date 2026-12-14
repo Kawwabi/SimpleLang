@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Solo los xuexos pueden escuexer lengua.",
   "simplelang.auto.ok": "Tu lengua agor sigue las tuendencias de tu xuego ({0}).",
   "simplelang.reload.ok": "Se atriolgaron {0} archibu(s) de lengua.",
-  "simplelang.reload.denied": "Tú no tien permiso pa atriolgar lenguas."
+  "simplelang.reload.denied": "Tú no tien permiso pa atriolgar lenguas.",
+  "simplelang.ph.denied": "Necesitas el permiso simplelang:admin p'á gestioná los placeholders.",
+  "simplelang.ph.bad_tag": "Etiqueta no vália: {0}.",
+  "simplelang.ph.unknown_lang": "Lengua desconoía «{0}». Mira /lang list.",
+  "simplelang.ph.text_empty": "El texto está vacío.",
+  "simplelang.ph.text_long": "Ese texto ta más largo de {0} caracteres.",
+  "simplelang.ph.added": "Añío {0} pa {1}: {2}",
+  "simplelang.ph.updated": "Actualíao {0} pa {1}: {2}",
+  "simplelang.ph.no_text": "{0} no tiene texto pa {1}.",
+  "simplelang.ph.no_tag": "No hay na placeholder {0}.",
+  "simplelang.ph.removed_lang": "Quitáo el texto {0} de {1}.",
+  "simplelang.ph.removed_tag": "{0} borráo en tolos idiomas.",
+  "simplelang.ph.list_empty": "No hay placeholders aún. Añade uno con /lang placeholder add <etiqueta> <lengua> <texto>.",
+  "simplelang.ph.list_head": "Placeholders (usa /lang placeholder list <etiqueta> pa los textos):"
 }

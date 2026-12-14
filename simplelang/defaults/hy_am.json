@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Լեզու կարող են ընտրել միայն խաղացողները։",
   "simplelang.auto.ok": "Ձեր լեզուն այժմ հետևում է խաղի կարգավորումներին ({0})։",
   "simplelang.reload.ok": "Վերաբեռնվեց {0} լեզվի ֆայլ։",
-  "simplelang.reload.denied": "Դուք թույլտվություն չունեք լեզուները վերաբեռնելու համար։"
+  "simplelang.reload.denied": "Դուք թույլտվություն չունեք լեզուները վերաբեռնելու համար։",
+  "simplelang.ph.denied": "Placeholder-ները կառավարելու համար անհրաժեշտ է simplelang:admin թույլտվությունը։",
+  "simplelang.ph.bad_tag": "Անվավեր պիտակ՝ {0}։",
+  "simplelang.ph.unknown_lang": "Անհայտ լեզու «{0}»։ Տես՝ /lang list։",
+  "simplelang.ph.text_empty": "Տեքստը դատարկ է։",
+  "simplelang.ph.text_long": "Այդ տեքստը {0} նիշից երկար է։",
+  "simplelang.ph.added": "{1}-ի համար ավելացվել է {0}՝ {2}",
+  "simplelang.ph.updated": "{1}-ի համար թարմացվել է {0}՝ {2}",
+  "simplelang.ph.no_text": "{0}-ը {1}-ի համար տեքստ չունի։",
+  "simplelang.ph.no_tag": "{0} placeholder-ը գոյություն չունի։",
+  "simplelang.ph.removed_lang": "{1}-ի {0} տեքստը հեռացվել է։",
+  "simplelang.ph.removed_tag": "{0}-ը ջնջվել է բոլոր լեզուներում։",
+  "simplelang.ph.list_empty": "Դեռ placeholder-ներ չկան։ Ավելացրեք մեկը /lang placeholder add <պիտակ> <լեզու> <տեքստ> հրամանով։",
+  "simplelang.ph.list_head": "Placeholder-ներ (տեքստերի համար օգտագործեք /lang placeholder list <պիտակ>)՝"
 }

@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Телне бары тик уенчылар гына сайлый ала.",
   "simplelang.auto.ok": "Сез телегез хәзер уен көйләүләреңне тәкъдим итә ({0}).",
   "simplelang.reload.ok": "{0} тел файлы(лары) яңадан йөкләнде.",
-  "simplelang.reload.denied": "Сездә телләрне яңадан йөкләү өчен рөхсәт юк."
+  "simplelang.reload.denied": "Сездә телләрне яңадан йөкләү өчен рөхсәт юк.",
+  "simplelang.ph.denied": "Плейсхолдерлар белән идарә итү өчен сезгә simplelang:admin рөхсәте кирәк.",
+  "simplelang.ph.bad_tag": "Ялгыш тег: {0}.",
+  "simplelang.ph.unknown_lang": "Билгесез тел \"{0}\". /lang list карагыз.",
+  "simplelang.ph.text_empty": "Текст буш.",
+  "simplelang.ph.text_long": "Бу текст {0} символдан озынрак.",
+  "simplelang.ph.added": "{1} өчен {0} өстәлде: {2}",
+  "simplelang.ph.updated": "{1} өчен {0} яңартылды: {2}",
+  "simplelang.ph.no_text": "{0} өчен {1} тексты юк.",
+  "simplelang.ph.no_tag": "{0} плейсхолдеры юк.",
+  "simplelang.ph.removed_lang": "{1} өчен {0} тексты алынды.",
+  "simplelang.ph.removed_tag": "{0} барлык телләрдә дә бетерелде.",
+  "simplelang.ph.list_empty": "Әлегә плейсхолдерлар юк. /lang placeholder add <тег> <тел> <текст> белән өстәгез.",
+  "simplelang.ph.list_head": "Плейсхолдерлар (текстлар өчен /lang placeholder list <тег> кулланыгыз):"
 }

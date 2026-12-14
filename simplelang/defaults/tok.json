@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "jan pimeja la, ona li ken ante e nasin toki.",
   "simplelang.auto.ok": "nasin toki ni li kama jo e pona pi lipu pimeja ({0}).",
   "simplelang.reload.ok": "mi lukin sin e lipu nasin toki {0}.",
-  "simplelang.reload.denied": "sina kute ala e ante pi nasin toki."
+  "simplelang.reload.denied": "sina kute ala e ante pi nasin toki.",
+  "simplelang.ph.denied": "sina wile e ken simplelang:admin tawa lawa pi nimi ante.",
+  "simplelang.ph.bad_tag": "nimi lili li pona ala: {0}.",
+  "simplelang.ph.unknown_lang": "mi sona ala e toki \"{0}\". o lukin e /lang list.",
+  "simplelang.ph.text_empty": "toki ni li jo ala e ijo.",
+  "simplelang.ph.text_long": "toki ni li suli tawa sitelen {0}.",
+  "simplelang.ph.added": "mi pana e {0} tawa {1}: {2}",
+  "simplelang.ph.updated": "mi ante e {0} tawa {1}: {2}",
+  "simplelang.ph.no_text": "{0} li jo ala e toki tawa {1}.",
+  "simplelang.ph.no_tag": "nimi {0} li lon ala.",
+  "simplelang.ph.removed_lang": "mi weka e toki {0} pi {1}.",
+  "simplelang.ph.removed_tag": "mi weka e {0} lon toki ale.",
+  "simplelang.ph.list_empty": "nimi ante li lon ala. o pana e wan kepeken /lang placeholder add <nimi> <toki> <sitelen>.",
+  "simplelang.ph.list_head": "nimi ante (o kepeken /lang placeholder list <nimi> tawa toki):"
 }

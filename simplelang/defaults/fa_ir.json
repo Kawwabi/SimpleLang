@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "فقط بازیکنان می‌توانند زبان انتخاب کنند.",
   "simplelang.auto.ok": "زبان شما اکنون از تنظیمات بازی پیروی می‌کند ({0}).",
   "simplelang.reload.ok": "{0} فایل زبان دوباره بارگذاری شد.",
-  "simplelang.reload.denied": "شما اجازهٔ بارگذاری مجدد زبان‌ها را ندارید."
+  "simplelang.reload.denied": "شما اجازهٔ بارگذاری مجدد زبان‌ها را ندارید.",
+  "simplelang.ph.denied": "شما نیاز به دسترسی simplelang:admin برای مدیریت placeholderها دارید.",
+  "simplelang.ph.bad_tag": "تگ نامعتبر: {0}.",
+  "simplelang.ph.unknown_lang": "زبان ناشناخته «{0}». به /lang list مراجعه کنید.",
+  "simplelang.ph.text_empty": "متن خالی است.",
+  "simplelang.ph.text_long": "این متن بلندتر از {0} کاراکتر است.",
+  "simplelang.ph.added": "{0} برای {1} اضافه شد: {2}",
+  "simplelang.ph.updated": "{0} برای {1} به‌روزرسانی شد: {2}",
+  "simplelang.ph.no_text": "{0} متنی برای {1} ندارد.",
+  "simplelang.ph.no_tag": "هیچ placeholderی با نام {0} وجود ندارد.",
+  "simplelang.ph.removed_lang": "متن {0} مربوط به {1} حذف شد.",
+  "simplelang.ph.removed_tag": "{0} در تمام زبان‌ها حذف شد.",
+  "simplelang.ph.list_empty": "هنوز placeholderی وجود ندارد. یکی را با /lang placeholder add <تگ> <زبان> <متن> اضافه کنید.",
+  "simplelang.ph.list_head": "placeholderها (از /lang placeholder list <تگ> برای متن‌ها استفاده کنید):"
 }

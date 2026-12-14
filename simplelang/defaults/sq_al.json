@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Vetëm lojtarët mund të zgjedhin gjuhë.",
   "simplelang.auto.ok": "Gjuha juaj tani ndjek cilësimet e lojës suaj ({0}).",
   "simplelang.reload.ok": "U riboaduan {0} skedarë gjuhe.",
-  "simplelang.reload.denied": "Nuk keni leje për të riboadur gjuhët."
+  "simplelang.reload.denied": "Nuk keni leje për të riboadur gjuhët.",
+  "simplelang.ph.denied": "Ju duhet leja simplelang:admin për të menaxhuar placeholders.",
+  "simplelang.ph.bad_tag": "Etiketë e pavlefshme: {0}.",
+  "simplelang.ph.unknown_lang": "Gjuhë e panjohur \"{0}\". Shihni /lang list.",
+  "simplelang.ph.text_empty": "Teksti është bosh.",
+  "simplelang.ph.text_long": "Ky tekst është më i gjatë se {0} karaktere.",
+  "simplelang.ph.added": "Shtuar {0} për {1}: {2}",
+  "simplelang.ph.updated": "Përditësuar {0} për {1}: {2}",
+  "simplelang.ph.no_text": "{0} nuk ka tekst për {1}.",
+  "simplelang.ph.no_tag": "Nuk ekziston asnjë placeholder {0}.",
+  "simplelang.ph.removed_lang": "U hoq teksti {0} i {1}.",
+  "simplelang.ph.removed_tag": "{0} është fshirë në të gjitha gjuhët.",
+  "simplelang.ph.list_empty": "S'ka ende placeholders. Shtoni një me /lang placeholder add <tag> <gjuhë> <tekst>.",
+  "simplelang.ph.list_head": "Placeholders (përdorni /lang placeholder list <tag> për tekste):"
 }

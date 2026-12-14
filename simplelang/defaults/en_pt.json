@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Only players can choose a langwidge, matey.",
   "simplelang.auto.ok": "Yer langwidge now follows yer gime settinks ({0}).",
   "simplelang.reload.ok": "Reloaded {0} langwidge file(s), matey.",
-  "simplelang.reload.denied": "Ye be lackin' the permission to reload langwidges."
+  "simplelang.reload.denied": "Ye be lackin' the permission to reload langwidges.",
+  "simplelang.ph.denied": "Ye need the simplelang:admin permission to manage placeholders, arr.",
+  "simplelang.ph.bad_tag": "Blimey, invalid tag: {0}.",
+  "simplelang.ph.unknown_lang": "Unknow langwidge \"{0}\". See /lang list, matey.",
+  "simplelang.ph.text_empty": "The text be empty.",
+  "simplelang.ph.text_long": "That text be longer than {0} characters.",
+  "simplelang.ph.added": "Added {0} for {1}: {2}",
+  "simplelang.ph.updated": "Updated {0} for {1}: {2}",
+  "simplelang.ph.no_text": "{0} be havin' no text for {1}.",
+  "simplelang.ph.no_tag": "There be no placeholder {0}.",
+  "simplelang.ph.removed_lang": "Scrubbed the {0} text of {1}.",
+  "simplelang.ph.removed_tag": "Deleted {0} in every langwidge.",
+  "simplelang.ph.list_empty": "No placeholders yet, arr. Add one with /lang placeholder add <tag> <langwidge> <text>.",
+  "simplelang.ph.list_head": "Placeholders (use /lang placeholder list <tag> for the texts):"
 }

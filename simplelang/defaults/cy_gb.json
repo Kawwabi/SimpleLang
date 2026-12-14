@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Dim ond chwaraewyr sy'n gallu dewis iaith.",
   "simplelang.auto.ok": "Mae eich iaith nawr yn dilyn eich gosodiadau gêm ({0}).",
   "simplelang.reload.ok": "Ail-lwythwyd {0} ffeil iaith.",
-  "simplelang.reload.denied": "Nay gennych ganiatâd i ail-lwytho ieithoedd."
+  "simplelang.reload.denied": "Nay gennych ganiatâd i ail-lwytho ieithoedd.",
+  "simplelang.ph.denied": "Mae angen y caniatâd simplelang:admin arnoch i reoli placeholders.",
+  "simplelang.ph.bad_tag": "Tag annilys: {0}.",
+  "simplelang.ph.unknown_lang": "Iaith anhysbys \"{0}\". Gweler /lang list.",
+  "simplelang.ph.text_empty": "Mae'r testun yn wag.",
+  "simplelang.ph.text_long": "Mae'r testun hwn yn hirach na {0} o nodau.",
+  "simplelang.ph.added": "Ychwanegwyd {0} ar gyfer {1}: {2}",
+  "simplelang.ph.updated": "Diweddarwyd {0} ar gyfer {1}: {2}",
+  "simplelang.ph.no_text": "Nid oes gan {0} destun ar gyfer {1}.",
+  "simplelang.ph.no_tag": "Nid oes placeholder {0}.",
+  "simplelang.ph.removed_lang": "Tynnwyd testun {0} ar gyfer {1}.",
+  "simplelang.ph.removed_tag": "Dilëwyd {0} ym mhob iaith.",
+  "simplelang.ph.list_empty": "Dim placeholders eto. Ychwanegwch un gyda /lang placeholder add <tag> <iaith> <testun>.",
+  "simplelang.ph.list_head": "Placeholders (defnyddiwch /lang placeholder list <tag> ar gyfer y testunau):"
 }

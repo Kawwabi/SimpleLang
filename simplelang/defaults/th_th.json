@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "เฉพาะผู้เล่นเท่านั้นที่เลือกภาษาได้",
   "simplelang.auto.ok": "ภาษาของคุณยึดตามการตั้งค่าเกมของคุณแล้ว ({0})",
   "simplelang.reload.ok": "โหลดภาษาไฟล์ {0} ใหม่แล้ว",
-  "simplelang.reload.denied": "คุณไม่มีสิทธิ์โหลดภาษาใหม่"
+  "simplelang.reload.denied": "คุณไม่มีสิทธิ์โหลดภาษาใหม่",
+  "simplelang.ph.denied": "คุณต้องมีสิทธิ์ simplelang:admin เพื่อจัดการ placeholders",
+  "simplelang.ph.bad_tag": "แท็กไม่ถูกต้อง: {0}",
+  "simplelang.ph.unknown_lang": "ภาษาที่ไม่รู้จัก \"{0}\" ดู /lang list",
+  "simplelang.ph.text_empty": "ข้อความว่างเปล่า",
+  "simplelang.ph.text_long": "ข้อความนี้ยาวกว่า {0} ตัวอักษร",
+  "simplelang.ph.added": "เพิ่ม {0} สำหรับ {1}: {2}",
+  "simplelang.ph.updated": "อัปเดต {0} สำหรับ {1}: {2}",
+  "simplelang.ph.no_text": "{0} ไม่มีข้อความสำหรับ {1}",
+  "simplelang.ph.no_tag": "ไม่มี placeholder {0}",
+  "simplelang.ph.removed_lang": "ลบข้อความ {0} ของ {1} แล้ว",
+  "simplelang.ph.removed_tag": "ลบ {0} ในทุกภาษาแล้ว",
+  "simplelang.ph.list_empty": "ยังไม่มี placeholders เพิ่มหนึ่งรายการด้วย /lang placeholder add <แท็ก> <ภาษา> <ข้อความ>",
+  "simplelang.ph.list_head": "Placeholders (ใช้ /lang placeholder list <แท็ก> สำหรับข้อความ):"
 }

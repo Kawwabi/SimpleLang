@@ -38,14 +38,14 @@ jobs:
 
       - uses: dtolnay/rust-toolchain@stable
         with:
-          targets: wasm32-wasip2
+          targets: wasm32-wasip3
 
       # Same checks as CI, so a broken tag never produces a release.
       - name: Unit tests
         working-directory: simplelang
+        # The crate builds for wasm by default, so test for the runner's own target.
         run: |
-          rustc --edition 2024 --test src/lang.rs -o /tmp/lang_tests
-          /tmp/lang_tests
+          cargo test --target "$(rustc -vV | sed -n 's/^host: //p')"
 
       - name: Check language files
         run: python3 .github/scripts/check_lang_files.py
@@ -64,8 +64,8 @@ jobs:
       - name: Collect files
         run: |
           mkdir dist
-          cp simplelang/target/wasm32-wasip2/release/simplelang.wasm dist/
-          cp simplelang-example/target/wasm32-wasip2/release/simplelang_example.wasm dist/
+          cp simplelang/target/wasm32-wasip3/release/simplelang.wasm dist/
+          cp simplelang-example/target/wasm32-wasip3/release/simplelang_example.wasm dist/
           cd dist && sha256sum *.wasm > SHA256SUMS.txt && cat SHA256SUMS.txt
 
       - name: Publish release

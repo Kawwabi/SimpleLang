@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Ẹni tí ó ń tẹ̀lé nìkan ni ó le yan èdè.",
   "simplelang.auto.ok": "Èdè rẹ ó ń tẹ̀lé àwọn ohun-ini oriṣiṣe rẹ bẹ́ẹ̀ ni ({0}).",
   "simplelang.reload.ok": "A tún kó {0} èdè (sì) padà.",
-  "simplelang.reload.denied": "Kò sí àjọṣe láti tún kó àwọn èdè."
+  "simplelang.reload.denied": "Kò sí àjọṣe láti tún kó àwọn èdè.",
+  "simplelang.ph.denied": "O nílò àṣẹ simplelang:admin láti ṣàkóso àwọn placeholder.",
+  "simplelang.ph.bad_tag": "Àmì tí kò tọ́: {0}.",
+  "simplelang.ph.unknown_lang": "Èdè tí a kò mọ \"{0}\". Wo /lang list.",
+  "simplelang.ph.text_empty": "Ọ̀rọ̀ náà ṣófo.",
+  "simplelang.ph.text_long": "Ọ̀rọ̀ yìí gùn ju lẹ́tà {0} lọ.",
+  "simplelang.ph.added": "A ti fi {0} kún fún {1}: {2}",
+  "simplelang.ph.updated": "A ti ṣe àtúnṣe {0} fún {1}: {2}",
+  "simplelang.ph.no_text": "{0} kò ní ọ̀rọ̀ fún {1}.",
+  "simplelang.ph.no_tag": "Kò sí placeholder {0}.",
+  "simplelang.ph.removed_lang": "A ti yọ ọ̀rọ̀ {0} ti {1} kúrò.",
+  "simplelang.ph.removed_tag": "A ti pa {0} rẹ́ ní gbogbo èdè.",
+  "simplelang.ph.list_empty": "Kò sí placeholders síbẹ̀. Fi ọ̀kan kún pẹ̀lú /lang placeholder add <àmì> <èdè> <ọ̀rọ̀>.",
+  "simplelang.ph.list_head": "Àwọn placeholder (lo /lang placeholder list <àmì> fún àwọn ọ̀rọ̀):"
 }

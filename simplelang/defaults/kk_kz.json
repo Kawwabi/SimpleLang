@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Тілді тек ойыншылар ғана таңдай алады.",
   "simplelang.auto.ok": "Сіздің тіліңіз қазір ойын баптауларына бағынады ({0}).",
   "simplelang.reload.ok": "{0} тіл файл(дары) қайта жүктелді.",
-  "simplelang.reload.denied": "Тілдерді қайта жүктеуге рұқсатыңыз жоқ."
+  "simplelang.reload.denied": "Тілдерді қайта жүктеуге рұқсатыңыз жоқ.",
+  "simplelang.ph.denied": "Плейсхолдерлерді басқару үшін simplelang:admin рұқсаты қажет.",
+  "simplelang.ph.bad_tag": "Жарамсыз тег: {0}.",
+  "simplelang.ph.unknown_lang": "Белгісіз тіл «{0}». /lang list қараңыз.",
+  "simplelang.ph.text_empty": "Мәтін бос.",
+  "simplelang.ph.text_long": "Бұл мәтін {0} таңбадан ұзын.",
+  "simplelang.ph.added": "{1} үшін {0} қосылды: {2}",
+  "simplelang.ph.updated": "{1} үшін {0} жаңартылды: {2}",
+  "simplelang.ph.no_text": "{0} үшін {1} мәтіні жоқ.",
+  "simplelang.ph.no_tag": "{0} плейсхолдері жоқ.",
+  "simplelang.ph.removed_lang": "{1} үшін {0} мәтіні өшірілді.",
+  "simplelang.ph.removed_tag": "{0} барлық тілдерде жойылды.",
+  "simplelang.ph.list_empty": "Әзірге плейсхолдерлер жоқ. /lang placeholder add <тег> <тіл> <мәтін> арқылы қосыңыз.",
+  "simplelang.ph.list_head": "Плейсхолдерлер (мәтіндер үшін /lang placeholder list <тег> қолданыңыз):"
 }

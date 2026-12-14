@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Hanya pemain boleh memilih bahasa.",
   "simplelang.auto.ok": "Bahasa anda sekarang mengikut tetapan permainan anda ({0}).",
   "simplelang.reload.ok": "Dimuat semula {0} fail bahasa.",
-  "simplelang.reload.denied": "Anda tidak mempunyai kebenaran untuk memuat semula bahasa."
+  "simplelang.reload.denied": "Anda tidak mempunyai kebenaran untuk memuat semula bahasa.",
+  "simplelang.ph.denied": "Anda perlu kebenaran simplelang:admin untuk mengurus placeholders.",
+  "simplelang.ph.bad_tag": "Tag tidak sah: {0}.",
+  "simplelang.ph.unknown_lang": "Bahasa tidak dikenali \"{0}\". Lihat /lang list.",
+  "simplelang.ph.text_empty": "Teks kosong.",
+  "simplelang.ph.text_long": "Teks ini lebih panjang daripada {0} aksara.",
+  "simplelang.ph.added": "{0} telah ditambah untuk {1}: {2}",
+  "simplelang.ph.updated": "{0} telah dikemas kini untuk {1}: {2}",
+  "simplelang.ph.no_text": "{0} tidak mempunyai teks untuk {1}.",
+  "simplelang.ph.no_tag": "Tiada placeholder {0}.",
+  "simplelang.ph.removed_lang": "Teks {0} bagi {1} telah dibuang.",
+  "simplelang.ph.removed_tag": "{0} telah dibuang dalam semua bahasa.",
+  "simplelang.ph.list_empty": "Belum ada placeholders. Tambah satu dengan /lang placeholder add <tag> <bahasa> <teks>.",
+  "simplelang.ph.list_head": "Placeholders (gunakan /lang placeholder list <tag> untuk teks):"
 }

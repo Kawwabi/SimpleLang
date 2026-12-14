@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Μόνο οι παίκτες μπορούν να επιλέξουν γλώσσα.",
   "simplelang.auto.ok": "Η γλώσσα σας ακολουθεί πλέον τις ρυθμίσεις του παιχνιδιού ({0}).",
   "simplelang.reload.ok": "Φορτώθηκαν ξανά {0} αρχεία γλώσσας.",
-  "simplelang.reload.denied": "Δεν έχετε άδεια να φορτώσετε ξανά τις γλώσσες."
+  "simplelang.reload.denied": "Δεν έχετε άδεια να φορτώσετε ξανά τις γλώσσες.",
+  "simplelang.ph.denied": "Χρειάζεστε την άδεια simplelang:admin για να διαχειριστείτε τα placeholders.",
+  "simplelang.ph.bad_tag": "Μη έγκυρη ετικέτα: {0}.",
+  "simplelang.ph.unknown_lang": "Άγνωστη γλώσσα «{0}». Δείτε /lang list.",
+  "simplelang.ph.text_empty": "Το κείμενο είναι κενό.",
+  "simplelang.ph.text_long": "Αυτό το κείμενο είναι μεγαλύτερο από {0} χαρακτήρες.",
+  "simplelang.ph.added": "Προστέθηκε {0} για {1}: {2}",
+  "simplelang.ph.updated": "Ενημερώθηκε {0} για {1}: {2}",
+  "simplelang.ph.no_text": "Το {0} δεν έχει κείμενο για {1}.",
+  "simplelang.ph.no_tag": "Δεν υπάρχει placeholder {0}.",
+  "simplelang.ph.removed_lang": "Το κείμενο {0} του {1} καταργήθηκε.",
+  "simplelang.ph.removed_tag": "Το {0} διαγράφηκε σε κάθε γλώσσα.",
+  "simplelang.ph.list_empty": "Δεν υπάρχουν placeholders ακόμα. Προσθέστε ένα με /lang placeholder add <ετικέτα> <γλώσσα> <κείμενο>.",
+  "simplelang.ph.list_head": "Placeholders (χρησιμοποιήστε /lang placeholder list <ετικέτα> για τα κείμενα):"
 }

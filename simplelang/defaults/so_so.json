@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Keliya ciyaartooyda ayaa la tartami karaa luqad.",
   "simplelang.auto.ok": "Luqaddaada waa ku raacdaya desdeerada ciyaarahaaga ({0}).",
   "simplelang.reload.ok": "{0} luqad document(s) dib u soo rogay.",
-  "simplelang.reload.denied": "Adigu ma leh ogolaansho si luqado dib loogu soo rogo."
+  "simplelang.reload.denied": "Adigu ma leh ogolaansho si luqado dib loogu soo rogo.",
+  "simplelang.ph.denied": "Waxaad u baahan tahay oggolaanshaha simplelang:admin si aad u maamusho placeholders.",
+  "simplelang.ph.bad_tag": "Sumad aan sax ahayn: {0}.",
+  "simplelang.ph.unknown_lang": "Luqad aan la garanayn \"{0}\". Eeg /lang list.",
+  "simplelang.ph.text_empty": "Qoraalku waa madhan yahay.",
+  "simplelang.ph.text_long": "Qoraalkaasi wuu ka dheer yahay {0} xaraf.",
+  "simplelang.ph.added": "Waxaa lagu daray {0} ee {1}: {2}",
+  "simplelang.ph.updated": "Waxaa la cusboonaysiiyay {0} ee {1}: {2}",
+  "simplelang.ph.no_text": "{0} ma laha qoraal loogu talagalay {1}.",
+  "simplelang.ph.no_tag": "Ma jiro placeholder {0}.",
+  "simplelang.ph.removed_lang": "Waxaa laga saaray qoraalka {0} ee {1}.",
+  "simplelang.ph.removed_tag": "{0} waa laga tirtiray luqad kasta.",
+  "simplelang.ph.list_empty": "Weli ma jiraan placeholders. Ku dar mid adigoo adeegsanaya /lang placeholder add <sumad> <luqad> <qoraal>.",
+  "simplelang.ph.list_head": "Placeholders (isticmaal /lang placeholder list <sumad> si aad u aragto qoraallada):"
 }

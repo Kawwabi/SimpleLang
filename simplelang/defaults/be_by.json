@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Выбіраць мову могуць толькі гульцы.",
   "simplelang.auto.ok": "Цяпер ваша мова вызначаецца наладамі гульні ({0}).",
   "simplelang.reload.ok": "Перазагружана файлаў мовы: {0}.",
-  "simplelang.reload.denied": "У вас няма дазволу перазагружаць мовы."
+  "simplelang.reload.denied": "У вас няма дазволу перазагружаць мовы.",
+  "simplelang.ph.denied": "Вам патрэбны дазвол simplelang:admin для кіравання плэйсхолдэрамі.",
+  "simplelang.ph.bad_tag": "Няправільны тэг: {0}.",
+  "simplelang.ph.unknown_lang": "Невядомая мова “{0}”. Гл. /lang list.",
+  "simplelang.ph.text_empty": "Тэкст пусты.",
+  "simplelang.ph.text_long": "Гэты тэкст даўжэйшы за {0} знакаў.",
+  "simplelang.ph.added": "Дададзена {0} для {1}: {2}",
+  "simplelang.ph.updated": "Абноўлена {0} для {1}: {2}",
+  "simplelang.ph.no_text": "У {0} няма тэксту для {1}.",
+  "simplelang.ph.no_tag": "Плэйсхолдэр {0} не існуе.",
+  "simplelang.ph.removed_lang": "Тэкст {0} для {1} выдалены.",
+  "simplelang.ph.removed_tag": "{0} выдалены ва ўсіх мовах.",
+  "simplelang.ph.list_empty": "Плэйсхолдэраў яшчэ няма. Дадайце адзін з дапамогай /lang placeholder add <тэг> <мова> <тэкст>.",
+  "simplelang.ph.list_head": "Плэйсхолдэры (выкарыстоўвайце /lang placeholder list <тэг> для тэкстаў):"
 }

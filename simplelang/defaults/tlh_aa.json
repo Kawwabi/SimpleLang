@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "rangqI' 'ar bIngme' 'ar jIHu'",
   "simplelang.auto.ok": "qoy' rangqI' wa' 'oH vIjatlh qoy' 'u' ({0})",
   "simplelang.reload.ok": "qIngmoH {0} rangqI' wey'lh",
-  "simplelang.reload.denied": "qoy' 'ar ngeHlo' 'I 'oH"
+  "simplelang.reload.denied": "qoy' 'ar ngeHlo' 'I 'oH",
+  "simplelang.ph.denied": "placeholders SeHmeH simplelang:admin chaw' DaneH.",
+  "simplelang.ph.bad_tag": "qab per: {0}.",
+  "simplelang.ph.unknown_lang": "Hol Sovbe'lu'bogh \"{0}\". /lang list yIlegh.",
+  "simplelang.ph.text_empty": "chIm ghItlh.",
+  "simplelang.ph.text_long": "{0} ngutlh puS law' ghItlhvam puS puS.",
+  "simplelang.ph.added": "{1} vaD {0} chelpu': {2}",
+  "simplelang.ph.updated": "{1} vaD {0} choHpu': {2}",
+  "simplelang.ph.no_text": "{1} vaD ghItlh ghajbe' {0}.",
+  "simplelang.ph.no_tag": "pagh placeholder {0} tu'lu'.",
+  "simplelang.ph.removed_lang": "{1} {0} ghItlh Qaw'pu'.",
+  "simplelang.ph.removed_tag": "Hoch HolmeyDaq {0} Qaw'pu'.",
+  "simplelang.ph.list_empty": "wej placeholders tu'lu'. wa' yIchel /lang placeholder add <per> <Hol> <ghItlh>.",
+  "simplelang.ph.list_head": "Placeholders (ghItlhmeyvaD /lang placeholder list <per> yIlo'):"
 }

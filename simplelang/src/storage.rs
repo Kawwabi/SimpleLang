@@ -19,12 +19,15 @@ pub const BUNDLED: &[(&str, &str)] = &[
     ("ba_ru", include_str!("../defaults/ba_ru.json")),
     ("bar", include_str!("../defaults/bar.json")),
     ("be_by", include_str!("../defaults/be_by.json")),
+    ("be_latn", include_str!("../defaults/be_latn.json")),
     ("bg_bg", include_str!("../defaults/bg_bg.json")),
     ("br_fr", include_str!("../defaults/br_fr.json")),
     ("brb", include_str!("../defaults/brb.json")),
     ("bs_ba", include_str!("../defaults/bs_ba.json")),
     ("ca_es", include_str!("../defaults/ca_es.json")),
+    ("cbk_zam", include_str!("../defaults/cbk_zam.json")),
     ("cs_cz", include_str!("../defaults/cs_cz.json")),
+    ("cv_cu", include_str!("../defaults/cv_cu.json")),
     ("cy_gb", include_str!("../defaults/cy_gb.json")),
     ("da_dk", include_str!("../defaults/da_dk.json")),
     ("de_de", include_str!("../defaults/de_de.json")),
@@ -50,9 +53,13 @@ pub const BUNDLED: &[(&str, &str)] = &[
     ("ga_ie", include_str!("../defaults/ga_ie.json")),
     ("gd_gb", include_str!("../defaults/gd_gb.json")),
     ("gl_es", include_str!("../defaults/gl_es.json")),
+    ("go_fr", include_str!("../defaults/go_fr.json")),
+    ("got_de", include_str!("../defaults/got_de.json")),
+    ("hal_ua", include_str!("../defaults/hal_ua.json")),
     ("haw_us", include_str!("../defaults/haw_us.json")),
     ("he_il", include_str!("../defaults/he_il.json")),
     ("hi_in", include_str!("../defaults/hi_in.json")),
+    ("hn_no", include_str!("../defaults/hn_no.json")),
     ("hr_hr", include_str!("../defaults/hr_hr.json")),
     ("hu_hu", include_str!("../defaults/hu_hu.json")),
     ("hy_am", include_str!("../defaults/hy_am.json")),
@@ -64,12 +71,14 @@ pub const BUNDLED: &[(&str, &str)] = &[
     ("it_it", include_str!("../defaults/it_it.json")),
     ("ja_jp", include_str!("../defaults/ja_jp.json")),
     ("jbo_en", include_str!("../defaults/jbo_en.json")),
+    ("jv_id", include_str!("../defaults/jv_id.json")),
     ("ka_ge", include_str!("../defaults/ka_ge.json")),
     ("kk_kz", include_str!("../defaults/kk_kz.json")),
     ("kn_in", include_str!("../defaults/kn_in.json")),
     ("ko_kr", include_str!("../defaults/ko_kr.json")),
     ("ksh", include_str!("../defaults/ksh.json")),
     ("kw_gb", include_str!("../defaults/kw_gb.json")),
+    ("ky_kg", include_str!("../defaults/ky_kg.json")),
     ("la_la", include_str!("../defaults/la_la.json")),
     ("lb_lu", include_str!("../defaults/lb_lu.json")),
     ("li_li", include_str!("../defaults/li_li.json")),
@@ -94,8 +103,11 @@ pub const BUNDLED: &[(&str, &str)] = &[
     ("pls", include_str!("../defaults/pls.json")),
     ("pt_br", include_str!("../defaults/pt_br.json")),
     ("pt_pt", include_str!("../defaults/pt_pt.json")),
+    ("qcb_es", include_str!("../defaults/qcb_es.json")),
+    ("qid", include_str!("../defaults/qid.json")),
     ("qya_aa", include_str!("../defaults/qya_aa.json")),
     ("ro_ro", include_str!("../defaults/ro_ro.json")),
+    ("rpr", include_str!("../defaults/rpr.json")),
     ("ru_ru", include_str!("../defaults/ru_ru.json")),
     ("ry_ua", include_str!("../defaults/ry_ua.json")),
     ("sah_sah", include_str!("../defaults/sah_sah.json")),
@@ -104,6 +116,7 @@ pub const BUNDLED: &[(&str, &str)] = &[
     ("sl_si", include_str!("../defaults/sl_si.json")),
     ("so_so", include_str!("../defaults/so_so.json")),
     ("sq_al", include_str!("../defaults/sq_al.json")),
+    ("sr_cs", include_str!("../defaults/sr_cs.json")),
     ("sr_sp", include_str!("../defaults/sr_sp.json")),
     ("sv_se", include_str!("../defaults/sv_se.json")),
     ("sxu", include_str!("../defaults/sxu.json")),
@@ -116,11 +129,14 @@ pub const BUNDLED: &[(&str, &str)] = &[
     ("tr_tr", include_str!("../defaults/tr_tr.json")),
     ("tt_ru", include_str!("../defaults/tt_ru.json")),
     ("tzl_tzl", include_str!("../defaults/tzl_tzl.json")),
+    ("tzo_mx", include_str!("../defaults/tzo_mx.json")),
     ("uk_ua", include_str!("../defaults/uk_ua.json")),
+    ("uz_uz", include_str!("../defaults/uz_uz.json")),
     ("val_es", include_str!("../defaults/val_es.json")),
     ("vec_it", include_str!("../defaults/vec_it.json")),
     ("vi_vn", include_str!("../defaults/vi_vn.json")),
     ("vp_vl", include_str!("../defaults/vp_vl.json")),
+    ("vro", include_str!("../defaults/vro.json")),
     ("yi_de", include_str!("../defaults/yi_de.json")),
     ("yo_ng", include_str!("../defaults/yo_ng.json")),
     ("zh_cn", include_str!("../defaults/zh_cn.json")),
@@ -280,6 +296,40 @@ pub fn load_prefs(base: &Path) -> HashMap<String, String> {
     }
 }
 
+fn placeholders_path(base: &Path) -> PathBuf {
+    base.join("placeholders.json")
+}
+
+/// `placeholders.json`: `{ "tag": { "language": "text" } }`. Admins may edit it by hand
+/// (then `/lang reload`); bad tags are skipped with a warning.
+pub fn load_placeholders(base: &Path) -> crate::placeholders::Map {
+    let raw: crate::placeholders::Map = match fs::read_to_string(placeholders_path(base)) {
+        Ok(s) => serde_json::from_str(&s).unwrap_or_else(|e| {
+            warn!("placeholders.json is invalid, ignoring it: {e}");
+            Default::default()
+        }),
+        Err(_) => return Default::default(), // first run
+    };
+    let mut out = crate::placeholders::Map::new();
+    for (tag, langs) in raw {
+        match crate::placeholders::clean_tag(&tag) {
+            Ok(clean) => {
+                let entry = out.entry(clean).or_default();
+                for (lang, text) in langs {
+                    entry.insert(crate::lang::normalize(&lang), text);
+                }
+            }
+            Err(e) => warn!("placeholders.json: skipping \"{tag}\": {e}"),
+        }
+    }
+    out
+}
+
+pub fn save_placeholders(base: &Path, map: &crate::placeholders::Map) -> Result<(), String> {
+    let json = serde_json::to_string_pretty(map).map_err(|e| e.to_string())?;
+    fs::write(placeholders_path(base), json).map_err(|e| e.to_string())
+}
+
 pub fn save_prefs(base: &Path, prefs: &HashMap<String, String>) -> Result<(), String> {
     let json = serde_json::to_string_pretty(prefs).map_err(|e| e.to_string())?;
     fs::write(prefs_path(base), json).map_err(|e| e.to_string())
@@ -289,9 +339,11 @@ pub fn save_prefs(base: &Path, prefs: &HashMap<String, String>) -> Result<(), St
 
 /// Written on first start so admins can find the setting. `_help` is ignored by the loader.
 const DEFAULT_CONFIG: &str = r#"{
-  "_help": "default_language: what players see until they pick one with /lang. \"auto\" follows each player's game language; or give a language such as \"pt_br\" or \"portuguese\". supported_languages: \"all\", or a list such as [\"en_us\", \"pt_br\", \"es_es\"] to limit the languages players can choose. Run /lang reload after editing.",
+  "_help": "default_language: what players see until they pick one with /lang. \"auto\" follows each player's game language; or give a language such as \"pt_br\" or \"portuguese\". supported_languages: \"all\", or a list such as [\"en_us\", \"pt_br\", \"es_es\"] to limit the languages players can choose. placeholders: which tag styles are replaced: braces is {tag}, percent is %tag% (PlaceholderAPI style). chat: what happens to tags typed in chat (off by default; each_player: everyone sees their own language; sender: expanded once in the sender's language). commands: which typed commands get their tags expanded: true (say, me, msg, tell, w, teammsg, tm, title), false (none) or a list of command names. Commands that store text for another plugin must NOT be listed: that plugin should expand the tag itself when it shows the text. ops_can_admin: let full operators (permission level 4) manage placeholders and reload without the simplelang:admin permission; off by default. Run /lang reload after editing.",
   "default_language": "auto",
-  "supported_languages": "all"
+  "supported_languages": "all",
+  "placeholders": { "braces": true, "percent": false, "chat": "off", "commands": true },
+  "ops_can_admin": false
 }
 "#;
 
@@ -309,6 +361,58 @@ pub struct Config {
     pub default_language: String,
     #[serde(default = "all_languages")]
     pub supported_languages: SupportedSetting,
+    #[serde(default)]
+    pub placeholders: PlaceholderConfig,
+    /// Full operators may use admin commands without `simplelang:admin`. Off by default.
+    #[serde(default)]
+    pub ops_can_admin: bool,
+}
+
+#[derive(serde::Deserialize)]
+pub struct PlaceholderConfig {
+    #[serde(default = "yes")]
+    pub braces: bool,
+    #[serde(default)]
+    pub percent: bool,
+    /// "off" (default), "each_player" or "sender"
+    #[serde(default = "chat_off")]
+    pub chat: String,
+    /// Which typed commands get their `{tags}` expanded: `true` (the default message commands),
+    /// `false` (none), or a list of command names.
+    #[serde(default)]
+    pub commands: CommandsSetting,
+}
+
+#[derive(serde::Deserialize)]
+#[serde(untagged)]
+pub enum CommandsSetting {
+    Flag(bool),
+    List(Vec<String>),
+}
+
+impl Default for CommandsSetting {
+    fn default() -> Self {
+        Self::Flag(true)
+    }
+}
+
+fn chat_off() -> String {
+    "off".to_string()
+}
+
+fn yes() -> bool {
+    true
+}
+
+impl Default for PlaceholderConfig {
+    fn default() -> Self {
+        Self {
+            braces: true,
+            percent: false,
+            chat: chat_off(),
+            commands: CommandsSetting::default(),
+        }
+    }
 }
 
 fn all_languages() -> SupportedSetting {
@@ -341,6 +445,8 @@ impl Default for Config {
         Self {
             default_language: auto_string(),
             supported_languages: all_languages(),
+            placeholders: PlaceholderConfig::default(),
+            ops_can_admin: false,
         }
     }
 }
@@ -390,8 +496,51 @@ pub fn apply_config(store: &mut crate::lang::Store, config: &Config) -> Vec<Stri
         );
     }
 
+    store
+        .placeholders_mut()
+        .set_syntax(crate::placeholders::Syntax {
+            braces: config.placeholders.braces,
+            percent: config.placeholders.percent,
+        });
+    store.set_ops_can_admin(config.ops_can_admin);
+    store.placeholders_mut().set_commands(match &config.placeholders.commands {
+        CommandsSetting::Flag(true) => crate::placeholders::default_commands(),
+        CommandsSetting::Flag(false) => Vec::new(),
+        CommandsSetting::List(names) => names.clone(),
+    });
+    match crate::placeholders::ChatMode::parse(&config.placeholders.chat) {
+        Some(mode) => store.placeholders_mut().set_chat(mode),
+        None => problems.push(format!(
+            "placeholders.chat: \"{}\" is not one of off, each_player, sender; using off",
+            config.placeholders.chat
+        )),
+    }
+    if !config.placeholders.braces && !config.placeholders.percent {
+        problems.push("placeholders: both braces and percent are off, so placeholders do nothing".to_string());
+    }
+
     if let Err(e) = store.set_server_default(&config.default_language) {
         problems.push(format!("default_language: {e}; keeping the previous setting"));
     }
     problems
+}
+
+#[cfg(test)]
+mod config_tests {
+    use super::*;
+
+    fn commands(json: &str) -> CommandsSetting {
+        let cfg: Config = serde_json::from_str(json).unwrap();
+        cfg.placeholders.commands
+    }
+
+    #[test]
+    fn commands_setting_accepts_bool_or_list_and_defaults_on() {
+        assert!(matches!(commands(r#"{}"#), CommandsSetting::Flag(true)));
+        assert!(matches!(commands(r#"{"placeholders":{"commands":false}}"#), CommandsSetting::Flag(false)));
+        match commands(r#"{"placeholders":{"commands":["say","announce"]}}"#) {
+            CommandsSetting::List(l) => assert_eq!(l, vec!["say", "announce"]),
+            _ => panic!("expected a list"),
+        }
+    }
 }

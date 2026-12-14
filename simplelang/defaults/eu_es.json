@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Jokalariek bakarrik aukera dezakete hizkuntza.",
   "simplelang.auto.ok": "Zure hizkuntzak jokoaren ezarpenak jarraitzen ditu orain ({0}).",
   "simplelang.reload.ok": "{0} hizkuntza-fitxategi birkargatu dira.",
-  "simplelang.reload.denied": "Ez duzu hizkuntzak birkargatzeko baimenik."
+  "simplelang.reload.denied": "Ez duzu hizkuntzak birkargatzeko baimenik.",
+  "simplelang.ph.denied": "simplelang:admin baimena behar duzu placeholders kudeatzeko.",
+  "simplelang.ph.bad_tag": "Etiketa baliogabea: {0}.",
+  "simplelang.ph.unknown_lang": "Hizkuntza ezezaguna: “{0}”. Ikusi /lang list.",
+  "simplelang.ph.text_empty": "Testua hutsik dago.",
+  "simplelang.ph.text_long": "Testu hori {0} karaktere baino luzeagoa da.",
+  "simplelang.ph.added": "{0} gehitu da {1} hizkuntzarako: {2}",
+  "simplelang.ph.updated": "{0} eguneratu da {1} hizkuntzarako: {2}",
+  "simplelang.ph.no_text": "{0}(e)k ez du testurik {1} hizkuntzarako.",
+  "simplelang.ph.no_tag": "Ez dago {0} placeholderrik.",
+  "simplelang.ph.removed_lang": "{1}(e)n {0} testua kendu da.",
+  "simplelang.ph.removed_tag": "{0} hizkuntza guztietatik ezabatu da.",
+  "simplelang.ph.list_empty": "Oraindik ez dago placeholderrik. Gehitu bat /lang placeholder add <etiketa> <hizkuntza> <testua> komandoarekin.",
+  "simplelang.ph.list_head": "Placeholders (erabili /lang placeholder list <etiketa> testuak ikusteko):"
 }

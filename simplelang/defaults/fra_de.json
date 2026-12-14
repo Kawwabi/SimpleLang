@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Nu de Spułärer ken Schprechi uswählen.",
   "simplelang.auto.ok": "Di Schprechi folgt nu de Spuł-Einstellung ({0}).",
   "simplelang.reload.ok": "{0} Schprechi-Dadie gundelaad.",
-  "simplelang.reload.denied": "Du hob nu kene Vollmacht, Schprechi z gundelaad."
+  "simplelang.reload.denied": "Du hob nu kene Vollmacht, Schprechi z gundelaad.",
+  "simplelang.ph.denied": "Du brauchsd die simplelang:admin-Berechtichung, um Platzhalter zu verwaldn.",
+  "simplelang.ph.bad_tag": "Ungüldigs Tag: {0}.",
+  "simplelang.ph.unknown_lang": "Unbekannte Schprechi „{0}\". Gugg bei /lang list.",
+  "simplelang.ph.text_empty": "Der Text is leer.",
+  "simplelang.ph.text_long": "Des Text is länger wie {0} Zeichn.",
+  "simplelang.ph.added": "{0} für {1} dazugfüchd: {2}",
+  "simplelang.ph.updated": "{0} für {1} aktualisierd: {2}",
+  "simplelang.ph.no_text": "{0} hod kan Text für {1}.",
+  "simplelang.ph.no_tag": "Es gibd kan Platzhalter {0}.",
+  "simplelang.ph.removed_lang": "Der {0}-Text vo {1} is entfernt worn.",
+  "simplelang.ph.removed_tag": "{0} is in jeder Schprechi glöschd worn.",
+  "simplelang.ph.list_empty": "No kane Platzhalter. Füch an dazu mid /lang placeholder add <Tag> <Schprechi> <Text>.",
+  "simplelang.ph.list_head": "Platzhalter (nimm /lang placeholder list <Tag> für die Text):"
 }

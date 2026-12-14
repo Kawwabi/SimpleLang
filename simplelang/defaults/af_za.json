@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Net spelers kan 'n taal kies.",
   "simplelang.auto.ok": "Jou taal volg nou jou speletjie-instellings ({0}).",
   "simplelang.reload.ok": "{0} taallêer(s) herlaai.",
-  "simplelang.reload.denied": "Jy het nie toestemming om tale te herlaai nie."
+  "simplelang.reload.denied": "Jy het nie toestemming om tale te herlaai nie.",
+  "simplelang.ph.denied": "Jy het die simplelang:admin-toestemming nodig om plekhouers te bestuur.",
+  "simplelang.ph.bad_tag": "Ongeldige etiket: {0}.",
+  "simplelang.ph.unknown_lang": "Onbekende taal “{0}”. Sien /lang list.",
+  "simplelang.ph.text_empty": "Die teks is leeg.",
+  "simplelang.ph.text_long": "Daardie teks is langer as {0} karakters.",
+  "simplelang.ph.added": "{0} bygevoeg vir {1}: {2}",
+  "simplelang.ph.updated": "{0} bygewerk vir {1}: {2}",
+  "simplelang.ph.no_text": "{0} het geen teks vir {1} nie.",
+  "simplelang.ph.no_tag": "Daar is geen plekhouer {0} nie.",
+  "simplelang.ph.removed_lang": "Die {0}-teks van {1} is verwyder.",
+  "simplelang.ph.removed_tag": "{0} is in elke taal verwyder.",
+  "simplelang.ph.list_empty": "Nog geen plekhouers nie. Voeg een by met /lang placeholder add <etiket> <taal> <teks>.",
+  "simplelang.ph.list_head": "Plekhouers (gebruik /lang placeholder list <etiket> vir die tekste):"
 }

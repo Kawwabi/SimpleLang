@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "பயிற்சியாளர்கள் மட்டுமே மொழியைத் தேர்ந்தெடுக்க முடியும்.",
   "simplelang.auto.ok": "உங்கள் மொழி இனி உங்கள் கேம் அமைப்புகளைப் பின்பற்றுகிறது ({0}).",
   "simplelang.reload.ok": "{0} மொழி கோப்புறுப்பு(கள்) மீளொன்றிக்கப்பட்டன.",
-  "simplelang.reload.denied": "மொழிகளை மீளொன்றிக்க உங்களுக்கு அனுமதி இல்லை."
+  "simplelang.reload.denied": "மொழிகளை மீளொன்றிக்க உங்களுக்கு அனுமதி இல்லை.",
+  "simplelang.ph.denied": "Placeholder-களை நிர்வகிக்க simplelang:admin அனுமதி தேவை.",
+  "simplelang.ph.bad_tag": "தவறான டேக்: {0}.",
+  "simplelang.ph.unknown_lang": "தெரியாத மொழி \"{0}\". /lang list ஐப் பார்க்கவும்.",
+  "simplelang.ph.text_empty": "உரை காலியாக உள்ளது.",
+  "simplelang.ph.text_long": "இந்த உரை {0} எழுத்துகளை விட நீளமானது.",
+  "simplelang.ph.added": "{1} க்காக {0} சேர்க்கப்பட்டது: {2}",
+  "simplelang.ph.updated": "{1} க்காக {0} புதுப்பிக்கப்பட்டது: {2}",
+  "simplelang.ph.no_text": "{0} இல் {1} க்கான உரை இல்லை.",
+  "simplelang.ph.no_tag": "{0} என்ற placeholder இல்லை.",
+  "simplelang.ph.removed_lang": "{1} இன் {0} உரை நீக்கப்பட்டது.",
+  "simplelang.ph.removed_tag": "{0} அனைத்து மொழிகளிலும் நீக்கப்பட்டது.",
+  "simplelang.ph.list_empty": "இன்னும் placeholders இல்லை. /lang placeholder add <டேக்> <மொழி> <உரை> மூலம் ஒன்றைச் சேர்க்கவும்.",
+  "simplelang.ph.list_head": "Placeholders (உரைகளுக்கு /lang placeholder list <டேக்> ஐப் பயன்படுத்தவும்):"
 }

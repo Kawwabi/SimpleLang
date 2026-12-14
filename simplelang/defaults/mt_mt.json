@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Isshobtu l-plejers biss jistgħu jagħżlu lingwa.",
   "simplelang.auto.ok": "Il-lingwa tiegħek issa tsegwi s-settings tal-logħba tiegħek ({0}).",
   "simplelang.reload.ok": "Ġew imla mill-ġdid {0} fajl(i) tal-lingwa.",
-  "simplelang.reload.denied": "M'għandekx permessi biex timla lura l-lingwi."
+  "simplelang.reload.denied": "M'għandekx permessi biex timla lura l-lingwi.",
+  "simplelang.ph.denied": "Għandek bżonn tal-permess simplelang:admin biex timmaniġġja placeholders.",
+  "simplelang.ph.bad_tag": "Tikketta invalida: {0}.",
+  "simplelang.ph.unknown_lang": "Lingwa mhux magħrufa \"{0}\". Ara /lang list.",
+  "simplelang.ph.text_empty": "It-test huwa vojt.",
+  "simplelang.ph.text_long": "Dan it-test huwa itwal minn {0} karattru.",
+  "simplelang.ph.added": "Miżjud {0} għal {1}: {2}",
+  "simplelang.ph.updated": "Aġġornat {0} għal {1}: {2}",
+  "simplelang.ph.no_text": "{0} m'għandux test għal {1}.",
+  "simplelang.ph.no_tag": "Ma jeżisti l-ebda placeholder {0}.",
+  "simplelang.ph.removed_lang": "Tneħħa t-test {0} ta' {1}.",
+  "simplelang.ph.removed_tag": "{0} tħassar f'kull lingwa.",
+  "simplelang.ph.list_empty": "Għad m'hemmx placeholders. Żid wieħed b'/lang placeholder add <tikketta> <lingwa> <test>.",
+  "simplelang.ph.list_head": "Placeholders (uża /lang placeholder list <tikketta> għat-testi):"
 }

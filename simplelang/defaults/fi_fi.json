@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Vain pelaajat voivat valita kielen.",
   "simplelang.auto.ok": "Kielesi seuraa nyt pelin asetuksia ({0}).",
   "simplelang.reload.ok": "Ladattiin uudelleen {0} kielitiedostoa.",
-  "simplelang.reload.denied": "Sinulla ei ole lupaa ladata kieliä uudelleen."
+  "simplelang.reload.denied": "Sinulla ei ole lupaa ladata kieliä uudelleen.",
+  "simplelang.ph.denied": "Tarvitset simplelang:admin-oikeuden placeholderien hallitsemiseen.",
+  "simplelang.ph.bad_tag": "Virheellinen tunniste: {0}.",
+  "simplelang.ph.unknown_lang": "Tuntematon kieli ”{0}”. Katso /lang list.",
+  "simplelang.ph.text_empty": "Teksti on tyhjä.",
+  "simplelang.ph.text_long": "Tämä teksti on pidempi kuin {0} merkkiä.",
+  "simplelang.ph.added": "Lisätty {0} kohteelle {1}: {2}",
+  "simplelang.ph.updated": "Päivitetty {0} kohteelle {1}: {2}",
+  "simplelang.ph.no_text": "{0}:lla ei ole tekstiä kielellä {1}.",
+  "simplelang.ph.no_tag": "Placeholderia {0} ei ole olemassa.",
+  "simplelang.ph.removed_lang": "Poistettu {1}:n {0}-teksti.",
+  "simplelang.ph.removed_tag": "{0} poistettu kaikista kielistä.",
+  "simplelang.ph.list_empty": "Ei vielä placeholdereita. Lisää yksi komennolla /lang placeholder add <tunniste> <kieli> <teksti>.",
+  "simplelang.ph.list_head": "Placeholderit (käytä komentoa /lang placeholder list <tunniste> tekstien katseluun):"
 }

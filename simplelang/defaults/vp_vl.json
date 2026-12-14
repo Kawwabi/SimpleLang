@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Vaid mneikäksed saavad valida mneii.",
   "simplelang.auto.ok": "Sin mneii nüüd jukispis tänapäevasesse ({0}).",
   "simplelang.reload.ok": "{0} mneii-fail(e) uuesti laadi.",
-  "simplelang.reload.denied": "Sul ei ' avatik luba uuesti laadimiseks."
+  "simplelang.reload.denied": "Sul ei ' avatik luba uuesti laadimiseks.",
+  "simplelang.ph.denied": "Du hitsuyo simplelang:admin kenri kanri placeholder.",
+  "simplelang.ph.bad_tag": "Nai ii tag: {0}.",
+  "simplelang.ph.unknown_lang": "Nai shiru gengo \"{0}\". Miru /lang list.",
+  "simplelang.ph.text_empty": "Teiksto kara.",
+  "simplelang.ph.text_long": "Kono teiksto nagai yori {0} moji.",
+  "simplelang.ph.added": "Tash {0} fuor {1}: {2}",
+  "simplelang.ph.updated": "Atarashi {0} fuor {1}: {2}",
+  "simplelang.ph.no_text": "{0} nai motsu teiksto fuor {1}.",
+  "simplelang.ph.no_tag": "Nai aru placeholder {0}.",
+  "simplelang.ph.removed_lang": "Kes {0} teiksto kara {1}.",
+  "simplelang.ph.removed_tag": "Kes {0} in minna gengo.",
+  "simplelang.ph.list_empty": "Mada nai placeholder. Tash hitotsu mit /lang placeholder add <tag> <gengo> <teiksto>.",
+  "simplelang.ph.list_head": "Placeholder (tsukau /lang placeholder list <tag> fuor teiksto):"
 }

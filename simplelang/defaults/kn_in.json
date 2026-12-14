@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "ಖೇಲಗಾರರು ಮಾತ್ರ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆ ಮಾಡಬಹುದು.",
   "simplelang.auto.ok": "ನಿಮ್ಮ ಭಾಷೆ ಈಗ ನಿಮ್ಮ ಆಟದ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಅನುಸರಿಸುತ್ತದೆ ({0}).",
   "simplelang.reload.ok": "{0} ಭಾಷೆ ಫೈಲ್(ಗಳು) ಮರುಲೋಡ್ ಆಯಿತು.",
-  "simplelang.reload.denied": "ಭಾಷೆಗಳನ್ನು ಮರುಲೋಡ್ ಮಾಡಲು ನಿಮಗೆ ಅನುಮತಿ ಇಲ್ಲ."
+  "simplelang.reload.denied": "ಭಾಷೆಗಳನ್ನು ಮರುಲೋಡ್ ಮಾಡಲು ನಿಮಗೆ ಅನುಮತಿ ಇಲ್ಲ.",
+  "simplelang.ph.denied": "ಪ್ಲೇಸ್‌ಹೋಲ್ಡರ್‌ಗಳನ್ನು ನಿರ್ವಹಿಸಲು ನಿಮಗೆ simplelang:admin ಅನುಮತಿ ಬೇಕು.",
+  "simplelang.ph.bad_tag": "ಅಮಾನ್ಯ ಟ್ಯಾಗ್: {0}.",
+  "simplelang.ph.unknown_lang": "ತಿಳಿಯದ ಭಾಷೆ \"{0}\". /lang list ನೋಡಿ.",
+  "simplelang.ph.text_empty": "ಪಠ್ಯ ಖಾಲಿ ಇದೆ.",
+  "simplelang.ph.text_long": "ಈ ಪಠ್ಯವು {0} ಅಕ್ಷರಗಳಿಗಿಂತ ಉದ್ದವಾಗಿದೆ.",
+  "simplelang.ph.added": "{1} ಗಾಗಿ {0} ಸೇರಿಸಲಾಗಿದೆ: {2}",
+  "simplelang.ph.updated": "{1} ಗಾಗಿ {0} ನವೀಕರಿಸಲಾಗಿದೆ: {2}",
+  "simplelang.ph.no_text": "{0} ಗೆ {1} ಗಾಗಿ ಪಠ್ಯವಿಲ್ಲ.",
+  "simplelang.ph.no_tag": "{0} ಪ್ಲೇಸ್‌ಹೋಲ್ಡರ್ ಇಲ್ಲ.",
+  "simplelang.ph.removed_lang": "{1} ನ {0} ಪಠ್ಯವನ್ನು ತೆಗೆದುಹಾಕಲಾಗಿದೆ.",
+  "simplelang.ph.removed_tag": "{0} ಅನ್ನು ಎಲ್ಲಾ ಭಾಷೆಗಳಲ್ಲಿ ಅಳಿಸಲಾಗಿದೆ.",
+  "simplelang.ph.list_empty": "ಇನ್ನೂ ಪ್ಲೇಸ್‌ಹೋಲ್ಡರ್‌ಗಳಿಲ್ಲ. /lang placeholder add <ಟ್ಯಾಗ್> <ಭಾಷೆ> <ಪಠ್ಯ> ಬಳಸಿ ಸೇರಿಸಿ.",
+  "simplelang.ph.list_head": "ಪ್ಲೇಸ್‌ಹೋಲ್ಡರ್‌ಗಳು (ಪಠ್ಯಗಳಿಗಾಗಿ /lang placeholder list <ಟ್ಯಾಗ್> ಬಳಸಿ):"
 }

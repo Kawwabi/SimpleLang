@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Solo los jocatores punde eleguer un lengva.",
   "simplelang.auto.ok": "Vostre lengva adora seca vostre settings de juego ({0}).",
   "simplelang.reload.ok": "{0} files de lengva rechargate.",
-  "simplelang.reload.denied": "Vostre non ha permission de recharger lengves."
+  "simplelang.reload.denied": "Vostre non ha permission de recharger lengves.",
+  "simplelang.ph.denied": "Tu necesítas el permissiun simplelang:admin per manexhar placeholders.",
+  "simplelang.ph.bad_tag": "Etiqueta invalide: {0}.",
+  "simplelang.ph.unknown_lang": "Glheþ desconoscite \"{0}\". Videtz /lang list.",
+  "simplelang.ph.text_empty": "El text es vuide.",
+  "simplelang.ph.text_long": "Acest text es pü long che {0} caracteres.",
+  "simplelang.ph.added": "Agiunta {0} per {1}: {2}",
+  "simplelang.ph.updated": "Actualisa {0} per {1}: {2}",
+  "simplelang.ph.no_text": "{0} non ha text per {1}.",
+  "simplelang.ph.no_tag": "Non existet un placeholder {0}.",
+  "simplelang.ph.removed_lang": "Escafát el {0} text da {1}.",
+  "simplelang.ph.removed_tag": "{0} escafát in omni glheþs.",
+  "simplelang.ph.list_empty": "Ancora null placeholders. Agiuntetz ün con /lang placeholder add <etiqueta> <glheþ> <text>.",
+  "simplelang.ph.list_head": "Placeholders (usatz /lang placeholder list <etiqueta> per els texts):"
 }

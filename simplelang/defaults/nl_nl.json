@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Alleen spelers kunnen een taal kiezen.",
   "simplelang.auto.ok": "Uw taal volgt nu uw spelinstellingen ({0}).",
   "simplelang.reload.ok": "{0} taalbestand(en) opnieuw geladen.",
-  "simplelang.reload.denied": "U heeft geen toestemming om talen opnieuw te laden."
+  "simplelang.reload.denied": "U heeft geen toestemming om talen opnieuw te laden.",
+  "simplelang.ph.denied": "Je hebt de simplelang:admin-permissie nodig om placeholders te beheren.",
+  "simplelang.ph.bad_tag": "Ongeldige tag: {0}.",
+  "simplelang.ph.unknown_lang": "Onbekende taal \"{0}\". Zie /lang list.",
+  "simplelang.ph.text_empty": "De tekst is leeg.",
+  "simplelang.ph.text_long": "Deze tekst is langer dan {0} tekens.",
+  "simplelang.ph.added": "{0} toegevoegd voor {1}: {2}",
+  "simplelang.ph.updated": "{0} bijgewerkt voor {1}: {2}",
+  "simplelang.ph.no_text": "{0} heeft geen tekst voor {1}.",
+  "simplelang.ph.no_tag": "Er is geen placeholder {0}.",
+  "simplelang.ph.removed_lang": "De tekst {0} van {1} is verwijderd.",
+  "simplelang.ph.removed_tag": "{0} is verwijderd in elke taal.",
+  "simplelang.ph.list_empty": "Nog geen placeholders. Voeg er één toe met /lang placeholder add <tag> <taal> <tekst>.",
+  "simplelang.ph.list_head": "Placeholders (gebruik /lang placeholder list <tag> voor de teksten):"
 }

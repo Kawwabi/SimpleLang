@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Blots Spelners köönt en Spraak wähln.",
   "simplelang.auto.ok": "Di Spraak fölt nu di Speln-Instelltungen an ({0}).",
   "simplelang.reload.ok": "{0} Spraakdateer(e) an neu laaden.",
-  "simplelang.reload.denied": "Du hest nich de Rechten, Spraken an nee to laaden."
+  "simplelang.reload.denied": "Du hest nich de Rechten, Spraken an nee to laaden.",
+  "simplelang.ph.denied": "Du bruukst dat simplelang:admin-Recht, üm Placeholders to verwalten.",
+  "simplelang.ph.bad_tag": "Ongültig Tag: {0}.",
+  "simplelang.ph.unknown_lang": "Onbekannt Spraak „{0}\". Kiek bi /lang list.",
+  "simplelang.ph.text_empty": "De Text is leddig.",
+  "simplelang.ph.text_long": "Disse Text is länger as {0} Teken.",
+  "simplelang.ph.added": "{0} för {1} toföögt: {2}",
+  "simplelang.ph.updated": "{0} för {1} aktualiseert: {2}",
+  "simplelang.ph.no_text": "{0} hett geen Text för {1}.",
+  "simplelang.ph.no_tag": "Dat gifft keen Placeholder {0}.",
+  "simplelang.ph.removed_lang": "De {0}-Text vun {1} is wegnohmen.",
+  "simplelang.ph.removed_tag": "{0} is in jede Spraak löscht.",
+  "simplelang.ph.list_empty": "Noch keen Placeholders. Föög een to mit /lang placeholder add <Tag> <Spraak> <Text>.",
+  "simplelang.ph.list_head": "Placeholders (bruuk /lang placeholder list <Tag> för de Texten):"
 }

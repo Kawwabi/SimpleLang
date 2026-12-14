@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Sgio i giochadori che hann de ghe s-ciaghi la lengua.",
   "simplelang.auto.ok": "La toa lengua la seghiraa ora i toai parametri di gioch ({0}).",
   "simplelang.reload.ok": "Gavada {0} file de lengua.",
-  "simplelang.reload.denied": "Ti gh'hai minga la autorizzaziun de ri-gavà le lengue."
+  "simplelang.reload.denied": "Ti gh'hai minga la autorizzaziun de ri-gavà le lengue.",
+  "simplelang.ph.denied": "Te serviss el permess simplelang:admin per gestì i placeholder.",
+  "simplelang.ph.bad_tag": "Eticheta minga valida: {0}.",
+  "simplelang.ph.unknown_lang": "Lengua minga cognossuda \"{0}\". Varda /lang list.",
+  "simplelang.ph.text_empty": "El test a l'è voeud.",
+  "simplelang.ph.text_long": "Quel test chì a l'è pussee longh de {0} carater.",
+  "simplelang.ph.added": "Jontaa {0} per {1}: {2}",
+  "simplelang.ph.updated": "Agiornaa {0} per {1}: {2}",
+  "simplelang.ph.no_text": "{0} el gh'ha minga de test per {1}.",
+  "simplelang.ph.no_tag": "A gh'è minga el placeholder {0}.",
+  "simplelang.ph.removed_lang": "Toluu via el test {0} de {1}.",
+  "simplelang.ph.removed_tag": "{0} a l'è staa scancellaa in tucc i lengov.",
+  "simplelang.ph.list_empty": "Ancamò nissun placeholder. Jonten vun con /lang placeholder add <eticheta> <lengua> <test>.",
+  "simplelang.ph.list_head": "Placeholder (drova /lang placeholder list <eticheta> per i test):"
 }

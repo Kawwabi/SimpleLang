@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "只有玩家可以揀語言。",
   "simplelang.auto.ok": "你嘅語言而家跟住你嘅遊戲設定（{0}）。",
   "simplelang.reload.ok": "重新載入咗 {0} 個語言檔案。",
-  "simplelang.reload.denied": "你冇權限重新載入語言。"
+  "simplelang.reload.denied": "你冇權限重新載入語言。",
+  "simplelang.ph.denied": "管理佔位符需要 simplelang:admin 權限。",
+  "simplelang.ph.bad_tag": "無效的標籤: {0}。",
+  "simplelang.ph.unknown_lang": "唔知係咩語言「{0}」。請參閱 /lang list。",
+  "simplelang.ph.text_empty": "文本為空。",
+  "simplelang.ph.text_long": "呢段文字超過 {0} 個字元。",
+  "simplelang.ph.added": "已為 {1} 新增 {0}: {2}",
+  "simplelang.ph.updated": "已更新 {0} 到 {1}: {2}",
+  "simplelang.ph.no_text": "{0} 沒有 {1} 的文本。",
+  "simplelang.ph.no_tag": "唔存在佔位符 {0}。",
+  "simplelang.ph.removed_lang": "已移除 {1} 的 {0} 文字。",
+  "simplelang.ph.removed_tag": "{0} 在所有語言中已被刪除。",
+  "simplelang.ph.list_empty": "暫時未有佔位符。請用 /lang placeholder add <標籤> <語言> <文字> 新增一個。",
+  "simplelang.ph.list_head": "佔位符（請用 /lang placeholder list <標籤> 查看文字）:"
 }

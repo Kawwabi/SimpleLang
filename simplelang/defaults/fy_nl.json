@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Allin spilers kinne in taal kieze.",
   "simplelang.auto.ok": "Dyn taal folget no dyn spylinstellingen ({0}).",
   "simplelang.reload.ok": "{0} taalfyls werladen.",
-  "simplelang.reload.denied": "Dyn hat gjin tastimming om talen wer te laden."
+  "simplelang.reload.denied": "Dyn hat gjin tastimming om talen wer te laden.",
+  "simplelang.ph.denied": "Do hast it simplelang:admin-rjocht nedich om placeholders te behearen.",
+  "simplelang.ph.bad_tag": "Unjildich label: {0}.",
+  "simplelang.ph.unknown_lang": "Unbekende taal \"{0}\". Sjoch /lang list.",
+  "simplelang.ph.text_empty": "De tekst is leech.",
+  "simplelang.ph.text_long": "Dizze tekst is langer as {0} tekens.",
+  "simplelang.ph.added": "{0} tafoege foar {1}: {2}",
+  "simplelang.ph.updated": "{0} bywurke foar {1}: {2}",
+  "simplelang.ph.no_text": "{0} hat gjin tekst foar {1}.",
+  "simplelang.ph.no_tag": "Der is gjin placeholder {0}.",
+  "simplelang.ph.removed_lang": "De {0}-tekst fan {1} is fuorthelle.",
+  "simplelang.ph.removed_tag": "{0} is yn elke taal fuorthelle.",
+  "simplelang.ph.list_empty": "Noch gjin placeholders. Foegje ien ta mei /lang placeholder add <label> <taal> <tekst>.",
+  "simplelang.ph.list_head": "Placeholders (brûk /lang placeholder list <label> foar de teksten):"
 }

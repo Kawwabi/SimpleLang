@@ -11,5 +11,18 @@
   "simplelang.set.players_only": "Yalnız oyunçular dil seçə bilər.",
   "simplelang.auto.ok": "Dilin indi oyun ayarlarını izləyir ({0}).",
   "simplelang.reload.ok": "{0} dil faylı yenidən yükləndi.",
-  "simplelang.reload.denied": "Dilləri yenidən yükləmək üçün icazən yoxdur."
+  "simplelang.reload.denied": "Dilləri yenidən yükləmək üçün icazən yoxdur.",
+  "simplelang.ph.denied": "Placeholderləri idarə etmək üçün simplelang:admin icazəsinə ehtiyacınız var.",
+  "simplelang.ph.bad_tag": "Yanlış teq: {0}.",
+  "simplelang.ph.unknown_lang": "Naməlum dil “{0}”. /lang list əmrinə baxın.",
+  "simplelang.ph.text_empty": "Mətn boşdur.",
+  "simplelang.ph.text_long": "Bu mətn {0} simvoldan uzundur.",
+  "simplelang.ph.added": "{1} üçün {0} əlavə edildi: {2}",
+  "simplelang.ph.updated": "{1} üçün {0} yeniləndi: {2}",
+  "simplelang.ph.no_text": "{0} üçün {1} mətni yoxdur.",
+  "simplelang.ph.no_tag": "{0} adlı placeholder yoxdur.",
+  "simplelang.ph.removed_lang": "{1} üçün {0} mətni silindi.",
+  "simplelang.ph.removed_tag": "{0} bütün dillərdə silindi.",
+  "simplelang.ph.list_empty": "Hələ placeholder yoxdur. /lang placeholder add <teq> <dil> <mətn> ilə əlavə edin.",
+  "simplelang.ph.list_head": "Placeholderlər (mətnlər üçün /lang placeholder list <teq> yazın):"
 }
