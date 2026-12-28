@@ -202,8 +202,8 @@ dependencies = [
 
 [[package]]
 name = "pumpkin-plugin-api"
-version = "0.3.0+26.4-26.70"
-source = "git+https://github.com/Pumpkin-MC/Pumpkin?tag=0.3.0%2B26.4-26.70#6f6321a824462476d958f854b29c11bf005e6993"
+version = "0.3.1+26.4.1-26.70"
+source = "git+https://github.com/Pumpkin-MC/Pumpkin?tag=0.3.1%2B26.4.1-26.70#07c5eb107981e8d8128d55bffa96ed9d1b480b6d"
 dependencies = [
  "postcard",
  "serde_json",
@@ -287,7 +287,7 @@ dependencies = [
 
 [[package]]
 name = "simplelang"
-version = "0.3.0"
+version = "0.3.1"
 dependencies = [
  "pumpkin-plugin-api",
  "serde",
